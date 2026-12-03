@@ -1,0 +1,6 @@
+model,R2,RMSE_N
+Linear regression,0.889,37.942
+Random Forest,0.874,40.327
+Gradient boosting,0.886,38.413
+k-NN,0.866,41.553
+MLP,0.888,38.018
