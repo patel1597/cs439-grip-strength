@@ -1,0 +1,7 @@
+features,model,R2_mean,R2_std,RMSE_N
+body,ridge,0.481,0.077,16.444
+body,random_forest,0.426,0.097,17.268
+body+key_hand,ridge,0.507,0.075,16.038
+body+key_hand,random_forest,0.495,0.091,16.198
+body+all_hand,ridge,0.505,0.053,16.108
+body+all_hand,random_forest,0.517,0.063,15.886
