@@ -1,0 +1,727 @@
+PublishID,Study_Date,Hand_Image_Published,Age,Sex,Dominant_Hand,Height_cm,Weight_kg,Grip_Strength_N,Pinch_Strength_N,Hand_Length_cm,Hand_Width_cm,Race_Ethnicity,Asian_Subregions,African_Subregions,Latin_Subregions,MiddleEastern_Subregions,PacificIslander_Subregions,Caucasian_Subregions,NativeAmerican_Subregions,Currently_have_or_have_been_previously_diagnosed_with_any_of_these_conditions,"Family_history_of_osteoporosis,_osteoarthritis,_or_pain_in_their_hand_or_arm","List any hobbies or activities you have previously or are currently participating in that require you to train your hand/wrist (tennis, guitar, video games, basketball, sculpting, etc.).",What are you current or previous occupations? List all if possible.,Enter any extra information relevant to the study or participant here:
+B001,4_2024,No,19,Male,Right,177.8,72,339.22,115.44,19.7,9.4,Asian,Bangladeshi,nan,nan,nan,,nan,nan,nan,No,guitar,student,nan
+B002,4_2024,No,20,Female,Right,172.72,54.45,205.57,66.6,18.2,8,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,"badminton, typing at work",communications assistant,nan
+B003,8_2023,Yes,21,Male,Right,193.04,92.25,723.72,146.52,19.1,9.6,White,nan,nan,nan,nan,,German;Russian,nan,nan,No,"baseball, spikeball, volleyball",Fast food manager,nan
+B004,7_2023,Yes,23,Female,Right,170.18,58.5,367.19,88.8,17.4,8,White,nan,nan,nan,nan,,French;Irish;Italian,nan,nan,osteoarthritis,Cheerleading ,Graduate student ,nan
+B005,4_2022,Yes,20,Male,Right,170.18,69.75,429.35,93.24,19,8.7,White,nan,nan,nan,nan,,English;Irish;Romanian,nan,nan,osteoarthritis,"Video Games, Violin",Student,nan
+B006,7_2023,Yes,23,Female,Right,162.56,65.25,369.85,97.68,18.5,8.1,White,nan,nan,nan,nan,,English,nan,nan,osteoarthritis,"coding, painting, writing, typing, disc golf, volleyball, softball, etc.",Graduate student,nan
+B007,3_2022,Yes,21,Male,Right,175.26,,212.68,75.48,19.5,9,Asian,Nepalese,nan,nan,nan,,nan,nan,nan,No,"Typing , drawing, using prayer beads, texting",Supermarket stocker,nan
+B008,8_2022,Yes,23,Male,Right,193.04,83.25,509.71,111,21,10,White,nan,nan,nan,nan,,English;German;Polish,nan,nan,No,"Basketball, video games ",Student ,nan
+B009,6_2024,Yes,24,Male,Left,177.8,82.35,488.4,102.12,18.4,9,White,nan,nan,nan,nan,,English,nan,nan,No,"pickleball, working out, guitar, videogames",strength and analytics intern,nan
+B010,9_2023,No,25,Female,Right,157.48,51.75,261.07,57.72,17,8,"Hispanic, Latino, or Spanish;White",nan,nan,Cuban,nan,,Prefer not to answer,nan,Osteogenesis imperfecta,No,"pickleball, dance","dance instructor, grad student",fractured wrist multiple times in the past.
+B011,3_2022,Yes,23,Male,Left,162.56,69.3,354.76,113.22,18.8,9.3,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,Painting  Video games   Coding  ,Graduate student ,nan
+B012,8_2022,Yes,24,Female,Right,175.26,83.25,508.82,111,18.5,9,White,nan,nan,nan,nan,,French;Italian,nan,nan,osteoporosis,"piano, olympic weightlifting ","researcher, barista",nan
+B013,6_2024,Yes,26,Female,Right,160.02,60.75,241.09,71.04,16.4,7.9,White,nan,nan,nan,nan,,Irish;Italian,nan,nan,No,crochet,PhD student,nan
+B014,7_2024,No,36,Female,Right,170.18,99,495.06,137.64,19.7,9,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,nan,Teacher,nan
+B015,10_2023,Yes,55,Male,Right,193.04,97.2,653.57,113.22,20.6,10,White,nan,nan,nan,nan,,English,nan,nan,osteoarthritis,"baseball,football, tennis  , basketball  ,    ",sales,nan
+B016,1_2023,Yes,57,Female,Right,160.02,60.3,243.76,82.14,16.3,8,White,nan,nan,nan,nan,,Russian,nan,nan,No,"computer, tie in fairy hair.",Events,nan
+B017,11_2022,Yes,61,Female,Right,167.64,90,317.02,102.12,18.5,8,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,computer games,"certified nurses asst,",nan
+B018,7_2024,Yes,64,Female,Left,167.64,90,226.88,82.14,19.1,9.5,White,nan,nan,nan,nan,,Norwegian,nan,Osteoarthritis,osteoarthritis;hand or arm pain,(computer ,retired,double carpal tunnel release 
+B019,8_2024,Yes,64,Female,Right,152.4,49.05,233.54,62.16,17.4,7.3,White,nan,nan,nan,nan,,English;German,nan,Osteoporosis;Vitamin D deficiency,No,House and yard work,"Registered Nurse,  Home Education Teacher ","bilateral trigger thumbs, predominantly left hand"
+B020,11_2022,Yes,63,Male,Right,187.96,85.5,504.38,102.12,21.5,9.4,White,nan,nan,nan,nan,,German,nan,nan,No,nan,"TEACHER, NAVY RETIRED",nan
+B021,5_2024,No,67,Male,Right,177.8,69.3,342.32,66.6,19.8,8,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,nan,research,nan
+B022,11_2022,Yes,67,Female,Left,157.48,48.6,299.26,53.28,17,7.5,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,"Tennis, writing, exercise",nan,"osteopenia, dupuytren in family history"
+B023,7_2024,Yes,71,Female,Right,160.02,49.5,230.44,57.72,16.8,7.6,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,nan,"court reporter, secretary, proofreader, painter, receptionist",nan
+B024,1_2023,Yes,71,Female,Right,167.64,68.4,200.69,44.4,19.3,7.8,White,nan,nan,nan,nan,,English;Irish,nan,Osteoporosis,osteoporosis,nan,teacher ,nan
+B025,nan,No,73,Male,Right,172.72,76.5,362.3,93.24,17.5,8.6,White,nan,nan,nan,nan,,German,nan,Vitamin D deficiency,No,PC mouse,"chemist, teacher, computer work",nan
+B026,nan,No,75,Male,Right,185.42,81,287.71,75.48,19.5,9,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,nan,nan,nan
+B027,7_2024,Yes,77,Male,Right,171.45,78.75,493.28,142.08,18.7,9,White,nan,nan,nan,nan,,Scottish,nan,nan,No,racquetball electronics machine work consttruction,electrical engiineer,nan
+B028,2_2023,Yes,79,Male,Right,177.8,81,439.56,93.24,20.5,10.5,White,nan,nan,nan,nan,,Norwegian,nan,nan,osteoarthritis;hand or arm pain,"stained glass, wood working, painting, playing drums, online word puzzles",research psychologist,nan
+B029,2_2023,Yes,82,Female,Right,168.275,76.275,140.75,42.18,18.5,8,White,nan,nan,nan,nan,,Scottish,nan,Osteoporosis;Osteoarthritis,No,pottery,Foreign Service Officer,errosive osteoarthritis 
+B030,11_2022,Yes,85,Female,Right,157.48,62.55,159.84,44.4,18.3,8.2,White,nan,nan,nan,nan,,English;Irish;Italian,nan,Vitamin D deficiency,osteoarthritis,beading c00king g0lf,"travel agent,secretary,21 dealer,waitress,ski instructor,personal chef","Osteopenia, carpal tunnel, plate in wrist 6 years ago"
+P001,4_2022,Yes,18,Male,Right,175.26,65.25,363.64,75.48,17.9,8.9,Asian,Cambodian,nan,nan,nan,,nan,nan,Vitamin D deficiency,No,"Video games, guitar",Student,nan
+P002,3_2022,Yes,18,Female,Right,152.4,56.25,340.99,62.16,17,9,White,nan,nan,nan,nan,,English,nan,nan,No,Lifting,Student,nan
+P003,1_2023,Yes,18,Male,Right,157.48,78.75,439.56,115.44,21,10.5,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,"basketball,video games",nan,nan
+P004,3_2022,No,18,Female,Right,162.56,58.5,371.63,79.92,18,9,"Hispanic, Latino, or Spanish;White",nan,nan,Cuban;Ecuadorian;Guatemalan,nan,,Polish,nan,Gastric surgery,osteoporosis;osteoarthritis;hand or arm pain,Gym,nan,nan
+P005,3_2022,Yes,18,Male,Right,177.8,62.1,410.7,124.32,18.5,9.5,White,nan,nan,nan,nan,,English;French,nan,nan,No,Piano,Lifeguard,nan
+P006,3_2022,Yes,18,Female,Right,170.18,56.25,235.76,53.28,17.5,8.5,White,nan,nan,nan,nan,,not listed,nan,nan,No,"Piano, tennis, ping pong, Krav Maga",Undergraduate student,nan
+P007,3_2022,Yes,18,Male,Right,170.18,56.25,404.04,79.92,18.5,9,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,Band and percussion,nan,nan
+P008,3_2022,Yes,18,Female,Right,157.48,47.25,309.02,62.16,17,8,White,nan,nan,nan,nan,,English,nan,nan,osteoporosis,Weightlifting,Civil Engineering Intern,nan
+P009,3_2022,No,18,Female,Right,157.48,72,338.33,71.04,18,9,"Hispanic, Latino, or Spanish",nan,nan,Honduran,nan,,nan,nan,nan,No,Badminton   Racquetball ,Waitress  ,nan
+P010,4_2022,No,18,Female,Right,160.02,51.75,281.05,48.84,16.2,7.5,Asian,Chinese,nan,nan,nan,,nan,nan,nan,No,"Guitar, piano","Front of house employee (waitress, server, busser) at a restaurant",nan
+P011,3_2022,No,18,Female,Right,170.18,58.5,320.57,62.16,18.2,9.4,White,nan,nan,nan,nan,,French;German;Irish;Polish,nan,nan,No,Typing,nan,nan
+P012,4_2022,Yes,18,Female,Right,162.56,51.75,275.72,73.26,17.2,8.2,Asian;White,Thai,nan,nan,nan,,Russian,nan,nan,No,nan,nan,nan
+P013,3_2022,No,18,Male,Right,165.1,56.7,316.57,66.6,19,9.5,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,"Tennis, basketball and piano",Sandwich maker,nan
+P014,3_2022,Yes,18,Male,Right,172.72,85.5,448,97.68,18.4,9.6,White,nan,nan,nan,nan,,Irish,nan,nan,No,Video games and stocking shelves ,"Grocery clerk, kitchen manager, fast food customer service",nan
+P015,3_2022,No,18,Female,Right,165.1,78.75,278.83,66.6,18,9,White,nan,nan,nan,nan,,Scottish,nan,nan,No,dance,nan,nan
+P016,3_2022,No,18,Male,Right,170.18,67.5,444,113.22,19,9.5,"Hispanic, Latino, or Spanish",nan,nan,Belizean,nan,,nan,nan,nan,No,Video games,nan,nan
+P017,3_2022,Yes,18,Female,Left,162.56,42.75,234.88,62.16,18,8.5,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,"Tennis, piano, painting",Barista,nan
+P018,3_2022,Yes,18,Male,Right,170.18,63,475.08,115.44,19.5,10,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,Video games,nan,nan
+P019,3_2022,Yes,18,Female,Right,157.48,65.25,219.78,79.92,18,9,"Hispanic, Latino, or Spanish",nan,nan,Cuban;Ecuadorian,nan,,nan,nan,nan,No,Volleyball,"Gym, school, Barista",nan
+P020,3_2022,No,18,Male,Left,180.34,83.25,528.8,88.8,19.7,10.8,"Hispanic, Latino, or Spanish",nan,nan,Cuban;Guatemalan,nan,,nan,nan,nan,No,Tennis ,Student ,nan
+P021,3_2022,Yes,19,Female,Right,162.56,47.25,339.22,79.92,16,7.5,White,nan,nan,nan,nan,,Russian,nan,Aneroxia nervosa,No,"Knitting, piano, crochet",Food service worker,nan
+P022,3_2022,Yes,19,Female,Right,170.18,53.1,298.37,75.48,17.5,8,Asian;White,Thai,nan,nan,nan,,not listed;German,nan,Calcium deficiency,No,nan,Student,nan
+P023,4_2022,No,19,Female,Right,165.1,72,328.56,71.04,17.3,8.2,"Hispanic, Latino, or Spanish",nan,nan,Belizean,nan,,nan,nan,nan,No,Computer ,Student,nan
+P024,3_2022,No,19,Male,Right,177.8,76.5,546.56,79.92,20,10.5,White,nan,nan,nan,nan,,English,nan,nan,hand or arm pain;No,nan,nan,nan
+P025,3_2022,Yes,19,Male,Right,187.96,65.25,303.25,93.24,20.5,11,White,nan,nan,nan,nan,,not listed;Italian,nan,nan,No,Typing,Audio technician ,nan
+P026,3_2022,Yes,19,Female,Right,170.18,57.6,287.27,66.6,18.5,8,White,nan,nan,nan,nan,,Polish;Russian,nan,nan,No,"Friendship bracelet making, biking","Student, camp counselor",nan
+P027,3_2022,Yes,19,Male,Right,175.26,69.75,579.86,106.56,19.1,9.5,"Hispanic, Latino, or Spanish",nan,nan,Bolivian;Belizean,nan,,nan,nan,nan,No,Guitar,nan,nan
+P028,3_2022,No,19,Female,Left,160.02,51.75,189.14,57.72,15.9,7.6,White,nan,nan,nan,nan,,Dutch;English;not listed;German;Italian;Polish,nan,nan,No,nan,Cashier,nan
+P029,3_2022,Yes,19,Female,Left,167.64,54,247.31,62.16,17,5,White,nan,nan,nan,nan,,English,nan,nan,osteoarthritis,"Video games, typing, writing,drawing ",Batista ,nan
+P030,3_2022,Yes,19,Female,Left,163.83,64.8,168.28,79.92,17.5,8.5,White,nan,nan,nan,nan,,not listed,nan,nan,No,"Video games, instruments ",Academic tutor,nan
+P031,3_2022,Yes,19,Male,Right,175.26,81,304.58,93.24,19.3,8.5,White,nan,nan,nan,nan,,Russian,nan,nan,No,"A bit of guitar, a bit of piano, goalie in soccer, some personal weightlifting","Cashier, bagger (groceries)",nan
+P032,3_2022,Yes,19,Female,Right,154.94,65.25,328.12,79.92,16.7,7.6,White,nan,nan,nan,nan,,not listed;German,nan,nan,No,"Video games  Crocheting  Guitar  Schoolwork (writing, typing)  Color guard",Student,nan
+P033,3_2022,No,19,Female,Right,154.94,52.2,273.06,71.04,16.5,8.5,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,nan,nan,nan
+P034,3_2022,Yes,19,Female,Right,154.94,45,230.44,71.04,16.5,8,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,nan,nan,nan
+P035,3_2022,Yes,19,Female,Right,162.56,51.75,208.24,48.84,17.5,8.5,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,Badminton   ,Students ,nan
+P036,3_2022,Yes,19,Male,Right,190.5,112.5,575.87,93.24,21,11,White,nan,nan,nan,nan,,English;Italian,nan,nan,No,Weightlifting ,nan,nan
+P037,3_2022,No,19,Female,Right,172.72,58.5,213.12,53.28,18.5,8.5,White,nan,nan,nan,nan,,English;German;Irish,nan,nan,No,nan,Student  ,nan
+P038,3_2022,No,19,Male,Right,167.64,58.5,332.11,97.68,17.3,8.4,"Hispanic, Latino, or Spanish",nan,nan,Bolivian,nan,,nan,nan,nan,No,Writing,Stadium Employee,nan
+P039,3_2022,No,19,Male,Right,139.7,65.25,281.05,84.36,19,9.5,"Hispanic, Latino, or Spanish;White",nan,nan,Bolivian,nan,,English,nan,nan,No,School,Student ,nan
+P040,3_2025,Yes,19,Female,Right,160.02,54,295.26,91.02,15.5,7.9,White,nan,nan,nan,nan,,Polish,nan,Vitamin D deficiency,No,nan,nan,spironolactone 
+P041,3_2022,No,19,Male,Right,177.8,100.35,606.06,99.9,18.5,11,"Hispanic, Latino, or Spanish;White",nan,nan,Dominican,nan,,English,nan,nan,No,Weightlifting,Supermarket front service clerk,nan
+P042,3_2022,Yes,19,Female,Right,147.32,85.5,352.09,71.04,17.1,8.4,Asian,Asian Indian;Indonesian,nan,nan,nan,,nan,nan,nan,hand or arm pain,"Painting, speech and debate (writing)","Spa assistant, cashier, student",nan
+P043,4_2022,No,19,Female,Left,154.94,63,297.48,66.6,16.4,7.9,White,nan,nan,nan,nan,,Polish;Russian,nan,nan,No,nan,nan,nan
+P044,3_2022,No,19,Male,Right,177.8,56.25,394.27,79.92,19.5,9.5,White,nan,nan,nan,nan,,Irish;Italian,nan,nan,No,Typing,nan,nan
+P045,3_2022,No,19,Male,Right,177.8,72.9,624.26,88.8,19,10,Asian;White,Asian Indian,nan,nan,nan,,Russian,nan,nan,No,"Gymnastics, martial arts",nan,nan
+P046,4_2002,Yes,19,Female,Right,167.64,72,277.94,57.72,19.8,8.2,White,nan,nan,nan,nan,,English,nan,nan,No,"Gymnastics, diving, swimming",I am a full time student,nan
+P047,3_2022,Yes,19,Female,Right,162.56,65.25,278.39,62.16,17,9,White,nan,nan,nan,nan,,not listed,nan,nan,No,Video games and lifting weights,Barista,nan
+P048,10_2022,Yes,19,Female,Right,172.72,55.35,295.26,57.72,17,7.5,White,nan,nan,nan,nan,,German,nan,nan,No,"volleyball,lacrosse",student,nan
+P049,3_2022,Yes,19,Female,Right,162.56,58.5,241.54,106.56,16.6,7.8,"Hispanic, Latino, or Spanish",nan,nan,Cuban;Ecuadorian,nan,,nan,nan,Aneroxia nervosa,hand or arm pain,"Dance, weight lifting",nan,nan
+P050,3_2022,No,19,Male,Right,190.5,103.5,452.88,102.12,20,10,White,nan,nan,nan,nan,,English,nan,nan,osteoarthritis,"Video games, basketball, weight lifting",nan,nan
+P051,3_2022,No,19,Female,Right,160.02,59.4,338.77,79.92,17.5,9,"Hispanic, Latino, or Spanish",nan,nan,Bolivian,nan,,nan,nan,nan,No,Gym,nan,nan
+P052,3_2003,No,19,Male,Right,152.4,81,577.2,124.32,18.5,10,"Hispanic, Latino, or Spanish",nan,nan,Honduran,nan,,nan,nan,nan,No,Working out. Xbox,nan,nan
+P053,7_2022,Yes,19,Male,Right,185.42,74.25,386.28,84.36,20.4,9.5,White,nan,nan,nan,nan,,German;Irish;Italian;Norwegian;Polish,nan,nan,No,"Basketball, football ",Library assistant,nan
+P054,3_2022,No,19,Female,Left,152.4,74.25,380.06,93.24,17.5,9,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,Tennis,Cashier,nan
+P055,3_2022,No,19,Female,Right,162.56,62.1,273.95,62.16,15.3,7.8,"Hispanic, Latino, or Spanish",nan,nan,Honduran,nan,,nan,nan,nan,No,"Volleyball, drawing, painting, softball, writting","Legal assistant, babysitter",nan
+P056,3_2022,No,19,Female,Right,162.56,60.75,187.81,57.72,15.5,8.5,"Hispanic, Latino, or Spanish;White",nan,nan,Honduran,nan,,Russian,nan,nan,No,nan,nan,nan
+P057,3_2022,Yes,19,Female,Right,157.48,49.5,339.22,62.16,17.5,9,Asian;White,Cambodian,nan,nan,nan,,not listed,nan,nan,No,nan,nan,nan
+P058,3_2022,No,19,Male,Right,182.88,65.25,461.32,102.12,19.5,9.2,White,nan,nan,nan,nan,,English,nan,nan,No,"Kickboxing, programming",Research assistant,nan
+P059,3_2022,Yes,19,Female,Right,162.56,67.5,365.86,66.6,16.9,8,White,nan,nan,nan,nan,,not listed,nan,nan,No,"Tennis, video games","Tennis coach, research assistant ",nan
+P060,3_2022,Yes,19,Female,Left,160.02,65.25,271.73,73.26,17.5,7.9,"Hispanic, Latino, or Spanish",nan,nan,Cuban;Guatemalan,nan,,nan,nan,nan,No,Weightlifting and Piano,Student ,nan
+P061,3_2022,Yes,19,Female,Left,165.1,65.25,275.28,75.48,16.1,8.5,White,nan,nan,nan,nan,,German,nan,nan,hand or arm pain,"Lacrosse, writing, weight lifting, baking, video games, violin, guitar hero, typing, basketball, gymnastics, cheerleading, tennis, hockey",Student athlete,nan
+P062,3_2022,No,19,Male,Right,162.56,58.5,392.94,97.68,18.4,8.9,White,nan,nan,nan,nan,,English,nan,nan,No,"Programming, gaming",nan,nan
+P063,4_2022,Yes,20,Male,Right,198.12,103.5,446.22,95.9,22.5,9.9,"Black, African American, or African",nan,African American;Caribbean;Haitian,nan,nan,,nan,nan,nan,No,"Guitar, weightlifting, etc","Mover, Security, etc...",nan
+P064,3_2022,Yes,20,Male,Right,177.8,78.75,524.36,88.8,18.2,9,White,nan,nan,nan,nan,,Irish;Polish,nan,nan,No,"Video games, basketball","Stadium Crew Member , Fast Food Crew Member",nan
+P065,3_2022,No,20,Female,Left,180.34,67.5,337.44,77.7,17.5,8.5,White,nan,nan,nan,nan,,not listed,nan,nan,No,Volleyball,Student,nan
+P066,3_2022,No,20,Male,Right,160.02,67.5,479.08,115.44,18,10,White,nan,nan,nan,nan,,Irish,nan,nan,hand or arm pain,Gymnastics competitive ,Personal trainer,nan
+P067,4_2024,Yes,20,Female,Right,165.1,63,328.12,84.36,17.3,7.3,Asian,Bangladeshi;Pakistani,nan,nan,nan,,nan,nan,nan,No,Tennis,Student,nan
+P068,4_2022,No,20,Female,Right,172.72,56.25,356.98,97.68,18.8,8,"Hispanic, Latino, or Spanish;White",nan,nan,Ecuadorian,nan,,English;Irish;Romanian,nan,nan,No,nan,Sales Associate,nan
+P069,3_2022,No,20,Female,Right,160.02,45.9,300.14,75.48,16.5,7.8,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,"Tennis, dance",Student,nan
+P070,3_2022,Yes,20,Female,Left,165.1,60.75,288.16,88.8,17.5,8.5,White,nan,nan,nan,nan,,English;Irish,nan,nan,No,nan,nan,nan
+P071,3_2022,Yes,20,Male,Right,167.64,65.25,478.63,99.9,17.5,8.5,"Hispanic, Latino, or Spanish",nan,nan,Guatemalan;Honduran,nan,,nan,nan,nan,No,"Swimming, guitar, coding",Undergraduate Studemt,nan
+P072,3_2022,Yes,20,Female,Right,152.4,57.6,267.29,62.16,16.2,8,Middle Eastern or North African;White,nan,nan,nan,Iraqi,,German;Polish,nan,nan,No,"Singing, reading, Crocheting, sewing, cycling, gym activity","Waitress, Receptionist, Doctors Assistant, Sales Associate",nan
+P073,3_2022,Yes,20,Female,Right,160.02,60.75,364.97,57.72,16.8,8,White,nan,nan,nan,nan,,German;Polish,nan,nan,No,"Gymnastics, Weightlifting, Sewing, Lots of handwriting",Work at Health and Fitness Center,nan
+P074,12_2001,Yes,20,Female,Right,160.02,67.5,268.62,84.36,17,9,White,nan,nan,nan,nan,,Polish,nan,nan,osteoporosis,nan,Student,nan
+P075,3_2022,Yes,20,Female,Right,170.18,47.25,276.17,71.04,17.2,8.5,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,Lifting,Research lab,nan
+P076,3_2022,Yes,20,Female,Right,165.1,63,264.18,66.6,17.5,8.5,"Hispanic, Latino, or Spanish;White",nan,nan,Ecuadorian,nan,,Russian,nan,nan,No,Volleyball,nan,nan
+P077,7_2022,Yes,20,Female,Right,152.4,49.5,268.62,84.36,15.4,7.3,White,nan,nan,nan,nan,,Russian,nan,nan,No,"Hand writing, painting, typing, touch screen","Customer service - retail, secretary, student ",nan
+P078,3_2025,Yes,20,Female,Right,162.56,72,332.56,66.6,15.1,8.1,White,nan,nan,nan,nan,,Italian,nan,nan,No,"Pickleball, volleyball, calligraphy","student, research lab member, bartender",nan
+P079,3_2022,Yes,20,Female,Right,157.48,51.75,387.17,88.8,17.5,9,"Asian;Hispanic, Latino, or Spanish",Cambodian,nan,Belizean;Guatemalan,nan,,nan,nan,nan,osteoporosis,"Oboe, percussion, calligraphy","Student, fast food worker",nan
+P080,3_2022,Yes,20,Female,Right,160.02,58.5,298.37,55.94,16,7.8,"Hispanic, Latino, or Spanish",nan,nan,Bolivian,nan,,nan,nan,nan,No,nan,"Full time student, Engineering Teaching Assistant ",nan
+P081,3_2022,No,20,Female,Right,165.1,51.75,255.3,67.49,16,7.7,"Hispanic, Latino, or Spanish",nan,nan,Belizean;Ecuadorian,nan,,nan,nan,nan,No,Volleyball,nan,nan
+P082,3_2022,Yes,20,Female,Right,165.1,57.6,289.93,71.04,18,9,"Hispanic, Latino, or Spanish;White",nan,nan,Bolivian,nan,,Russian,nan,nan,No,Guitar gym pottery origami,Guitar gym,nan
+P083,3_2021,Yes,20,Male,Right,175.26,83.25,296.15,79.92,18.6,8.9,Asian;White,Asian Indian,nan,nan,nan,,English;French,nan,nan,No,"Video games, drawing",nan,nan
+P084,3_2022,Yes,20,Female,Left,170.18,58.5,240.65,75.48,16.9,7.4,"Hispanic, Latino, or Spanish;White",nan,nan,Ecuadorian,nan,,English,nan,nan,No,"Tennis, piano","Student, tennis assistant instructor, lifeguard",nan
+P085,7_2022,Yes,20,Female,Right,162.56,67.5,243.76,75.48,16.5,7.5,White,nan,nan,nan,nan,,English;Irish;Italian,nan,nan,No,Writing notes,"Student, waitress",nan
+P086,3_2021,Yes,20,Male,Right,170.18,72,285.94,75.48,19,9.5,Asian,Cambodian;Chinese,nan,nan,nan,,nan,nan,nan,No,"Guitar, video games, weight lifting","Kayak/paddleboard guide, Tae-kwon-do instructor, lab assistant ",nan
+P087,2_2022,Yes,20,Female,Right,167.64,48.15,273.95,66.6,17.5,7.5,Asian,Asian Indian,nan,nan,nan,,nan,nan,Vitamin D deficiency,osteoporosis,"Painting, drawing, playing ukulele, video games",Undergrad student,nan
+P088,2_2022,No,20,Male,Left,177.8,60.75,406.7,88.8,,,White,nan,nan,nan,nan,,Italian;Russian,nan,nan,No,PC gaming,"Barista,pizza cook","Ambidextrous 109.0 grip for right, 24 pinch"
+P089,3_2022,No,20,Male,Right,185.42,87.75,618.49,102.12,20.2,9.1,White,nan,nan,nan,nan,,Dutch;German;Italian;Polish,nan,nan,No,Ukulele and weightlifting ,Lifeguard and retail ,nan
+P090,3_2022,No,20,Male,Right,177.8,78.75,545.68,59.94,20,11,White,nan,nan,nan,nan,,not listed,nan,nan,No,Video games,"Tutor, construction worker",nan
+P091,3_2022,Yes,20,Male,Right,171.45,87.75,454.21,99.9,18.8,8.9,White,nan,nan,nan,nan,,English,nan,nan,No,I work as a transcriptionist and play video games. Also recently started playing rugby,I'm a transcriptionist. I used to work in a pizza place.,nan
+P092,3_2022,Yes,20,Female,Left,162.56,54,257.52,55.5,17.5,9,"Hispanic, Latino, or Spanish;White",nan,nan,Belizean,nan,,French;German,nan,nan,No,"Figure skating, tennis, runn8ng, swimming, weightlifting",Figure skating coach,nan
+P093,1_2022,Yes,20,Female,Right,162.56,45,336.55,79.92,16.5,7.5,"Asian;Hispanic, Latino, or Spanish",Cambodian,nan,Honduran,nan,,nan,nan,nan,hand or arm pain,"Guitar, video games (computer).",Undergraduate student/ undergraduate researcher.,nan
+P094,3_2022,Yes,20,Female,Right,162.56,63,314.8,62.16,17,8.5,White,nan,nan,nan,nan,,not listed,nan,nan,hand or arm pain,"Embroidery, piano","Fast food worker, student",nan
+P095,3_2022,Yes,20,Female,Right,167.64,57.15,325.01,66.6,18.5,9,"Hispanic, Latino, or Spanish",nan,nan,Belizean,nan,,nan,nan,nan,No,Writing,Server,nan
+P096,3_2022,Yes,21,Male,Right,175.26,74.25,528.36,111,19.3,10,White,nan,nan,nan,nan,,Russian,nan,nan,No,"Guitar, piano, drumming, bass guitar, typing/writing for school",nan,nan
+P097,3_2022,No,21,Female,Right,172.72,63,271.28,75.48,16.3,7.2,White,nan,nan,nan,nan,,French,nan,nan,No,nan,nan,nan
+P098,3_2022,Yes,21,Female,Right,162.56,66.15,206.9,58.61,16.5,7.8,"Hispanic, Latino, or Spanish",nan,nan,Guatemalan,nan,,nan,nan,nan,No,nan,Studehynt,nan
+P099,4_2022,Yes,21,Male,Right,190.5,76.5,379.18,77.7,20.1,9.4,"Asian;Black, African American, or African",Nepalese,Jamaican,nan,nan,,nan,nan,nan,No,"Guitar , track, video games","Grocery clerk, bakery clerk",nan
+P100,7_2022,Yes,21,Female,Right,165.1,70.65,288.16,71.04,15.6,7.5,"Hispanic, Latino, or Spanish",nan,nan,Belizean,nan,,nan,nan,nan,No,Lifting ,Server and assistant  ,nan
+P101,3_2022,Yes,21,Female,Right,152.4,53.1,325.9,57.72,15.6,8,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,Gymnastics (uneven bars)  Painting,Substitute Teacher  Tutor,nan
+P102,7_2022,Yes,21,Female,Right,157.48,67.5,262.85,55.06,15.9,7.7,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,hand or arm pain,Video games,Student,nan
+P103,4_2022,Yes,21,Male,Right,157.48,67.5,185.59,48.84,15.8,8.4,Asian,"Asian, not listed",nan,nan,nan,,nan,nan,nan,No,"Dancing, martial arts",Library Assistant,nan
+P104,2_2022,Yes,21,Male,Right,193.04,130.5,760.13,142.08,19.9,9.4,"Hispanic, Latino, or Spanish",nan,nan,Honduran,nan,,nan,nan,nan,No,Swimming ,Student ,nan
+P105,5_2001,Yes,21,Female,Right,137.16,49.5,372.96,79.92,16.5,8,White,nan,nan,nan,nan,,English,nan,nan,osteoarthritis,play games weight lifting ,unemployed ,nan
+P106,2_2022,Yes,21,Female,Right,157.48,71.1,216.23,51.06,16,8,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,Indian classical dance,I am a student,nan
+P107,1_2022,Yes,21,Male,Right,190.5,92.25,265.96,84.36,19.4,9.5,White,nan,nan,nan,nan,,German;Irish,nan,nan,No,"Basketball, volleyball",nan,nan
+P108,8_2022,No,21,Female,Right,172.0088,76.5,351.2,84.36,17,8.5,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,hand or arm pain,"Guitar, stitching ","Student, lifeguard, physio aide",No
+P109,3_2025,Yes,21,Male,Right,180.34,69.75,525.25,106.56,18.6,8.9,White,nan,nan,nan,nan,,Irish;Polish,nan,nan,No,"tennis, basketball, video games","student, referee",nan
+P110,3_2022,Yes,21,Female,Right,166.37,53.1,402.26,79.92,17.6,7.6,White,nan,nan,nan,nan,,German,nan,nan,No,Pottery throwing and embroidery,barista,nan
+P111,3_2022,No,21,Male,Right,172.72,78.75,310.8,69.26,17.2,7.7,"Hispanic, Latino, or Spanish",nan,nan,Bolivian,nan,,nan,nan,nan,No,Basketball and volleyball ,nan,nan
+P112,3_2022,Yes,21,Female,Right,170.18,60.3,383.62,71.04,18.1,9.4,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,"Video games, tennis,  badminton","LabAssistant, ice cream roller,  operations intern",nan
+P113,3_2022,Yes,21,Male,Right,175.26,67.5,514.6,88.8,18.5,8.5,"Hispanic, Latino, or Spanish;White",nan,nan,Honduran,nan,,Russian,nan,nan,No,"Guitar, gym, video games",Student,nan
+P114,7_2022,Yes,21,Female,Right,152.4,58.95,213.56,71.04,15.3,7.2,"Hispanic, Latino, or Spanish",nan,nan,Bolivian;Belizean,nan,,nan,nan,nan,osteoporosis;osteoarthritis;hand or arm pain,Violin. Cooking. Video games ,Student ,nan
+P115,3_2022,Yes,21,Female,Right,172.72,85.5,291.71,71.04,19,9,White,nan,nan,nan,nan,,Italian,nan,nan,No,Weight lifting,"Materials handling, process engineer",nan
+P116,3_2022,Yes,21,Male,Right,182.88,117,397.38,111,20,10.5,White,nan,nan,nan,nan,,French;German;Irish,nan,nan,No,"Delicate lab work , bass guitar, piano, baseball ","Busses, research assistant ",nan
+P117,3_2022,Yes,21,Female,Right,165.1,76.5,318.35,88.8,17,9,White,nan,nan,nan,nan,,Russian,nan,nan,No,Basketball. Guitar. Band  ,Researcher,nan
+P118,3_2022,No,21,Male,Right,172.72,65.25,467.53,102.12,16.6,8.8,White,nan,nan,nan,nan,,English,nan,nan,hand or arm pain,Hockey,nan,nan
+P119,11_2023,Yes,21,Female,Right,157.48,79.65,313.46,84.36,16.4,8.2,White,nan,nan,nan,nan,,English;German;Irish;Italian;Scottish,nan,nan,No,"Softball, Scuba diving, writing in school",Resident Assistant ,nan
+P120,8_2022,Yes,21,Female,Right,160.02,56.25,325.01,68.82,17,8,White,nan,nan,nan,nan,,not listed;Polish;Russian,nan,nan,No,nan,"student, footwear interned",nan
+P121,3_2022,Yes,21,Female,Right,157.48,51.75,281.5,71.04,16,7,"Hispanic, Latino, or Spanish",nan,nan,Honduran,nan,,nan,nan,nan,No,Weightlifting ,Student,nan
+P122,3_2022,No,21,Male,Right,144.78,,390.28,97.68,18.5,9.5,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,"Guitar, Badminton ",Student,nan
+P123,3_2022,No,21,Male,Right,172.72,65.25,373.4,88.8,19.5,9.5,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,"Video games, swimming, weightlifting",Student,nan
+P124,3_2022,No,21,Female,Right,167.64,54,291.71,79.92,18.5,9,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,Guitar basketball calligraphy ,Student Software engineer,nan
+P125,3_2022,Yes,21,Male,Right,185.42,83.25,574.98,88.8,19.5,10.5,"Hispanic, Latino, or Spanish;White",nan,nan,Bolivian;Belizean,nan,,Russian,nan,nan,No,"Guitar, rock climbing",Student,nan
+P126,3_2022,Yes,21,Male,Right,172.72,85.5,272.62,71.04,16.7,8.5,"Hispanic, Latino, or Spanish",nan,nan,Ecuadorian,nan,,nan,nan,nan,No,"Table tennis, pickleball, videogames, drawing",Learning Assistant,nan
+P127,1_2023,Yes,21,Female,Right,172.72,58.5,264.62,48.84,18,7.5,White,nan,nan,nan,nan,,Polish;Russian,nan,nan,No,"weightlifting, horseback riding, yoga",veterinary assistant ,nan
+P128,4_2022,Yes,21,Male,Right,177.8,65.25,428.9,77.7,18.2,9,White,nan,nan,nan,nan,,German;Irish,nan,nan,No,nan,nan,nan
+P129,4_2022,No,21,Male,Left,170.18,81,416.92,79.92,17.3,9,White,nan,nan,nan,nan,,Scottish,nan,nan,No,nan,CNA,nan
+P130,3_2022,Yes,21,Female,Right,165.1,54.45,316.57,73.26,16,8,"Hispanic, Latino, or Spanish;White",nan,nan,Bolivian,nan,,Russian,nan,nan,No,nan,Student,nan
+P131,8_2022,Yes,21,Female,Right,178.9938,72,402.26,95.46,19.5,8.5,White,nan,nan,nan,nan,,Russian,nan,nan,No,"Volleyball, piano, cello","Retail sales, tutoring, researcher ",nan
+P132,3_2022,Yes,21,Female,Right,149.86,45.45,229.55,55.5,16,7.5,"Hispanic, Latino, or Spanish",nan,nan,Belizean;Guatemalan,nan,,nan,nan,nan,nan,Gym 5 times a week  ,Patient care technician and student ,nan
+P133,3_2022,Yes,21,Male,Right,165.1,85.5,371.18,102.56,19.5,8.5,White,nan,nan,nan,nan,,not listed,nan,nan,No,Video games ,Student,nan
+P134,8_2022,Yes,22,Female,Right,159.004,58.5,367.19,66.6,16,7.4,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,nan,"Student, physio aid, cashier, rehabilitation respite worker, research assistant ",No
+P135,7_2022,Yes,22,Male,Right,185.42,85.5,618.05,124.32,20.3,9,"Asian;Hispanic, Latino, or Spanish;White",Cambodian,nan,Honduran,nan,,German,nan,nan,No,"Saxophone, fishing",Medical student,nan
+P136,4_2022,Yes,22,Female,Right,160.02,49.5,279.28,57.72,17.5,8.5,White,nan,nan,nan,nan,,French;Irish,nan,Vitamin D deficiency,No,Guitar,"Legal intern, baker",nan
+P137,4_2022,Yes,22,Female,Right,165.1,65.25,371.63,53.28,19.3,9.5,White,nan,nan,nan,nan,,Irish,nan,nan,No,Gymnastics and pipetting,"Under grad researchers, quality engineering intern",nan
+P138,8_2022,Yes,22,Male,Right,172.72,73.35,573.65,106.56,19.5,9,Asian,Filipino,nan,nan,nan,,nan,nan,nan,No,"Basketball, video games",nan,nan
+P139,4_2022,Yes,22,Female,Right,157.48,67.5,312.58,65.71,15.1,8.8,"Hispanic, Latino, or Spanish;White",nan,nan,Honduran,nan,,not listed;Italian,nan,nan,No,nan,nan,nan
+P140,7_2022,Yes,22,Female,Right,172.72,72,414.7,79.03,18.5,8.7,White,nan,nan,nan,nan,,English,nan,nan,No,"Gym, writing, typing, swimming, phone usage, typing, paddle ball","Graduate student, swim instructor",nan
+P141,4_2022,No,22,Male,Right,185.42,72,539.46,150.96,19.5,9.4,White,nan,nan,nan,nan,,Dutch;German;Italian,nan,nan,No,"Tennis, climbing",Student,nan
+P142,8_2022,Yes,22,Female,Right,172.72,58.5,298.81,66.6,17.7,8,White,nan,nan,nan,nan,,English;Scottish,nan,nan,hand or arm pain,"Basketball, gymnastics, track and field (long, triple and high jump), running, swimming, volleyball ",Research student,nan
+P143,7_2022,Yes,22,Female,Right,157.48,47.25,243.76,62.16,17.5,8.5,White,nan,nan,nan,nan,,English,nan,nan,No,nan,School,nan
+P144,7_2022,No,22,Female,Right,152.4,51.75,304.14,79.92,15.4,7.6,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,"Tennis, piano, embroidering, sewing, baking",Nurse assistant at shands,nan
+P145,4_2022,Yes,22,Female,Right,160.02,63.9,251.75,57.72,17.1,7.9,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,osteoporosis,"Basketball, hand writing","Student, Botanical Image Analyst, Lab Technician/Assistant ",nan
+P146,8_2022,Yes,22,Male,Left,172.72,79.2,412.92,106.56,17,8.5,"Hispanic, Latino, or Spanish",nan,nan,Ecuadorian,nan,,nan,nan,nan,No,Video games ,grocery store clerk,nan
+P147,7_2022,No,22,Female,Right,157.48,51.75,292.15,75.48,16.4,8.1,White,nan,nan,nan,nan,,Russian,nan,nan,No,"Tennis,  drawing, painting","OT student, artist",nan
+P148,7_2022,No,22,Female,Left,162.56,49.5,294.82,79.92,16.5,8,White,nan,nan,nan,nan,,Russian,nan,nan,osteoarthritis,Weight lifting,"Student, runner, guitar player",nan
+P149,7_2022,Yes,22,Female,Right,170.18,56.25,346.76,73.26,17.5,8.1,White,nan,nan,nan,nan,,English,nan,nan,No,"Guitar, ceramics, lacrosse",Nanny,nan
+P150,7_2022,Yes,22,Female,Right,160.02,54.9,261.96,48.84,15.4,7.5,Asian;White,Vietnamese,nan,nan,nan,,Russian,nan,Vitamin D deficiency,osteoporosis,"Lifting, dentistry, typing",Dentistry,nan
+P151,7_2022,Yes,22,Female,Right,170.18,65.25,340.55,88.8,17.7,9.2,"Hispanic, Latino, or Spanish;White",nan,nan,Honduran,nan,,English,nan,nan,osteoporosis,School working out,Student,nan
+P152,7_2022,Yes,22,Female,Left,177.8,65.25,364.52,88.8,19,9.2,White,nan,nan,nan,nan,,English;German;Irish,nan,nan,No,"Guitar, ukulele, volleyball","Graduate student, tutor",nan
+P153,3_2025,Yes,22,Female,Right,160.02,60.75,336.55,88.8,16.4,8.5,White,nan,nan,nan,nan,,English,nan,nan,No,"running, guitar","grad student, fast food employee",nan
+P154,8_2022,Yes,22,Female,Right,172.72,65.25,397.38,82.14,18,9,White,nan,nan,nan,nan,,English,nan,nan,No,Lifting ,Engineering intern and research assistant ,nan
+P155,7_2022,Yes,22,Female,Right,162.56,47.25,302.36,93.24,17.4,7.7,Middle Eastern or North African,nan,nan,nan,Egyptian,,nan,nan,nan,No,Dentistry,Student,nan
+P156,8_2022,No,22,Female,Right,154.94,49.5,278.83,71.04,15.3,7.8,White,nan,nan,nan,nan,,English,nan,nan,No,"Writing, computing",Graduate student  Server,nan
+P157,3_2022,Yes,22,Male,Right,190.5,101.25,718.39,133.2,20.1,9.8,Middle Eastern or North African;White,nan,nan,nan,Egyptian,,German,nan,Diabetes,No,Amateur bodybuilding ,Medical assistant and phlebotomist,nan
+P158,3_2022,Yes,22,Male,Right,180.34,65.25,372.52,82.14,19,9.7,"Hispanic, Latino, or Spanish;White",nan,nan,Belizean;Guatemalan,nan,,Italian,nan,nan,No,"Soccer, writing, video games ","Bartender, writer, journalist",nan
+P159,3_2022,Yes,22,Female,Right,162.56,59.4,199.8,53.28,17.5,8.7,"Hispanic, Latino, or Spanish",nan,nan,Bolivian,nan,,nan,nan,nan,No,"Writing, coding",Have been an online ESL teacher and currently student ,nan
+P160,3_2022,Yes,22,Female,Right,167.64,74.25,376.07,88.8,17.1,8,White,nan,nan,nan,nan,,English;French;German,nan,nan,No,Horse riding  Art drawing and sculpting  Gaming,Ranch hand 9 years  Receptionist 1 year  Accounting assistant 1 year,nan
+P161,3_2022,Yes,22,Female,Right,149.86,54,321.9,67.49,15.8,7.5,White,nan,nan,nan,nan,,Scottish,nan,nan,No,nan,Student,nan
+P162,8_2022,Yes,22,Male,Left,185.42,101.25,501.28,111,21.5,9.8,White,nan,nan,nan,nan,,English,nan,nan,No,Guitar,"TA, ski coach",nan
+P163,8_2022,No,22,Male,Right,190.5,85.5,350.32,71.04,19.9,8.7,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,"Video games, guitar","Kitchen staff, lifeguarding, research assistant",nan
+P164,3_2022,Yes,22,Female,Right,170.18,53.1,233.1,48.84,16.3,7,White,nan,nan,nan,nan,,Irish,nan,Aneroxia nervosa;Ehlers-Danlos syndrome,nan,"Video games, crochet, sewing (by hand)",Librarian,nan
+P165,3_2022,No,22,Male,Right,175.26,67.95,402.26,84.36,18.5,8.7,White,nan,nan,nan,nan,,English,nan,nan,No,Weightlifting,nan,nan
+P166,1_2023,Yes,22,Female,Right,167.64,52.65,289.49,57.72,17,7.5,White,nan,nan,nan,nan,,English;Irish;Norwegian,nan,nan,osteoarthritis,"Rock climbing, violin, piano, knitting, video games","Library specialist, library assistant, library page",nan
+P167,3_2022,Yes,22,Female,Right,167.64,52.65,223.33,62.16,17,6.5,"Hispanic, Latino, or Spanish",nan,nan,Bolivian,nan,,nan,nan,nan,osteoarthritis,Write and type,Scribe,nan
+P168,3_2022,No,22,Female,Right,170.18,85.5,424.46,115.44,19.5,10,"Black, African American, or African",nan,Nigerian,nan,nan,,nan,nan,nan,No,Model building,"Architecture student, desk assistant ",nan
+P169,3_2022,No,22,Female,Right,144.78,76.5,330.78,79.92,17.5,9.5,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,nan,nan,nan
+P170,3_2022,Yes,22,Female,Right,154.94,54,334.78,93.24,16.5,8,"Hispanic, Latino, or Spanish;White",nan,nan,Honduran,nan,,Russian,nan,nan,No,Dance  ,"Student, customer service, tutor",nan
+P171,3_2022,Yes,22,Female,Right,167.64,63.9,455.99,150.96,17.5,9,White,nan,nan,nan,nan,,German;Irish,nan,nan,No,Na,"Research, cashier",nan
+P172,3_2022,Yes,22,Female,Right,152.4,42.75,243.76,82.14,15.5,7.5,"Hispanic, Latino, or Spanish",nan,nan,Belizean,nan,,nan,nan,nan,hand or arm pain,Weightlifting,"Editor, engineer, student, restaurant hostess ",nan
+P173,3_2022,No,22,Female,Right,165.1,81,373.85,115.44,18,9.7,Asian,Chinese,nan,nan,nan,,nan,nan,nan,No,Na,Restayran5 cashier,nan
+P174,3_2022,No,22,Male,Left,175.26,77.85,195.8,73.26,19.5,10,"Black, African American, or African",nan,Caribbean,nan,nan,,nan,nan,nan,hand or arm pain,Running ,Student ,nan
+P175,10_2022,Yes,22,Female,Right,157.48,47.25,346.32,71.04,16.2,7.1,"Hispanic, Latino, or Spanish",nan,nan,Mexican or Mexican American,nan,,nan,nan,nan,No,Guitar,student,nan
+P176,3_2022,Yes,22,Female,Right,167.64,59.4,218,66.6,16.5,8,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,"Badminton, videogames",nan,nan
+P177,2_2022,Yes,22,Female,Right,159.385,78.75,329.45,75.48,16.5,7.7,White,nan,nan,nan,nan,,English;French;German;Irish;Romanian,nan,nan,No,"Softball, reading","Graduate student research assistant,  undergraduate research assistant, concession stand food server",nan
+P178,8_2022,Yes,22,Male,Right,175.9966,91.8,587.41,115.44,19,9.5,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,Basketball,"Student, Waitresses ",nan
+P179,8_2022,No,22,Female,Left,169.99966,65.25,310.8,79.92,18.4,8,White,nan,nan,nan,nan,,Dutch;French;Irish,nan,nan,No,15 years of basketball,Student,nan
+P180,3_2022,Yes,22,Female,Right,162.56,47.25,292.6,48.84,16.4,8.2,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,"Clarinet, piano, guitar, ukulele, frisbee",nan,nan
+P181,7_2022,Yes,23,Female,Left,172.72,67.5,360.53,79.92,18,9,White,nan,nan,nan,nan,,English,nan,nan,No,Softball,Student,nan
+P182,7_2022,Yes,23,Female,Right,175.26,76.5,435.12,88.8,17.9,8.1,White,nan,nan,nan,nan,,English,nan,nan,No,"Tennis, writing, typing, lifting weights, guitar, phone usage ","Student, waitress, babysitter ",nan
+P183,7_2022,No,23,Female,Right,165.1,56.25,306.36,66.6,18.2,8,White,nan,nan,nan,nan,,English;German;Irish,nan,nan,hand or arm pain,Guitar and volleyball,Dental student ,nan
+P184,8_2022,No,23,Male,Right,180.34,83.25,492.4,88.8,20,9.5,White,nan,nan,nan,nan,,English,nan,nan,No,"Baseball, football, basketball ","Engineer, sales executive ",nan
+P185,2_2022,Yes,23,Female,Right,167.64,53.1,312.58,70.15,16,7.9,Middle Eastern or North African,nan,nan,nan,Egyptian,,nan,nan,nan,No,Weightlifting and muay Thai ,Student (I write a lot). Research scientists (I do a lot of pipetting),nan
+P186,1_2023,Yes,23,Female,Right,165.1,85.5,259.74,84.36,17.5,8,White,nan,nan,nan,nan,,Irish;Russian,nan,Rheumatoid arthritis,No,"guitar, rock climbing, video games","retail worker, library work",RA
+P187,8_2022,Yes,23,Male,Right,170.18,67.5,496.84,102.12,17.1,8.8,White;Native American,nan,nan,nan,nan,,English,None of these fully describe me,nan,osteoarthritis,"Saxophone, weight lifting ",Work in research lab,nan
+P188,7_2022,Yes,23,Male,Right,170.18,72,577.64,122.99,19,9.5,White,nan,nan,nan,nan,,French,nan,Vitamin D deficiency,No,Cooking,Student,nan
+P189,8_2022,Yes,23,Female,Right,149.987,70.2,461.76,84.36,18.3,8,Asian,Chinese,nan,nan,nan,,nan,nan,nan,No,Working out at the gym,"Student, strength coach, pharmacist assistant",nan
+P190,7_2022,Yes,23,Female,Right,157.48,58.5,317.9,53.28,15.9,8.2,"Hispanic, Latino, or Spanish;White",nan,nan,Bolivian,nan,,Russian,nan,nan,No,"Dental school, typing",Dentistry,nan
+P191,3_2022,Yes,23,Female,Right,162.56,58.5,296.15,75.48,18,8.5,White,nan,nan,nan,nan,,English,nan,nan,No,"Weightlifting, pipetting ","Waitress, fitness trainer, graduate research assistant ",nan
+P192,8_2022,Yes,23,Female,Right,162.56,72,350.76,119.88,17.2,8,White,nan,nan,nan,nan,,not listed;German;Irish;Italian,nan,nan,No,Volleyball,Graduate Research Associate,nan
+P193,7_2022,No,23,Female,Right,165.1,66.6,371.18,79.92,17.5,8.7,White,nan,nan,nan,nan,,German;Irish,nan,nan,osteoporosis;osteoarthritis;hand or arm pain,"Piano as a kid, volleyball","Grad student OT, babysitter, lifeguard",nan
+P194,8_2022,Yes,23,Female,Right,180.34,82.35,335.22,71.04,19.05,8.89,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,osteoarthritis,Basketball and piano. ,Student. ,nan
+P195,7_2022,Yes,23,Female,Right,180.34,63,392.5,93.24,17.5,8.5,White,nan,nan,nan,nan,,English,nan,nan,No,Tennis,Student,nan
+P196,3_2022,Yes,23,Female,Right,170.18,81,231.77,82.14,16.7,7.8,White,nan,nan,nan,nan,,Scottish,nan,Vitamin D deficiency,No,Frequent typing at computer,Student ,nan
+P197,7_2022,Yes,23,Intersex,Right,165.1,56.25,373.85,79.92,16.8,7.4,White,nan,nan,nan,nan,,English,nan,nan,No,Previous softball player,"Pilates, school, ",nan
+P198,8_2022,Yes,23,Male,Left,175.9966,92.7,432.46,102.12,19.3,9.6,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,hand or arm pain,"Video games, volleyball","Horticulturalist, grad student ",nan
+P199,7_2022,Yes,23,Female,Left,154.94,51.75,244.64,84.36,17,8,"Hispanic, Latino, or Spanish;White",nan,nan,Chilean,nan,,Russian,nan,Vitamin D deficiency,hand or arm pain,Cheer,Research analyst ,nan
+P200,9_2023,No,23,Prefer not to answer,Left,182.88,96.75,602.95,93.24,21.3,9,Prefer not to answer,nan,nan,nan,nan,,nan,nan,nan,No,nan,nan,nan
+P201,8_2022,No,23,Female,Right,177.9778,126,353.87,82.14,17.4,8.5,"Hispanic, Latino, or Spanish",nan,nan,Venezuelan,nan,,nan,nan,nan,osteoporosis;osteoarthritis,nan,Bioengineering researcher  MSc Student ,nan
+P202,8_2022,Yes,23,Prefer not to answer,Right,164.9984,54.5625,366.3,82.14,18,8.25,Asian,Chinese,nan,nan,nan,,nan,nan,nan,No,Tennis,Student ,nan
+P203,8_2022,Yes,23,Female,Right,170.18,56.25,377.84,102.12,16.3,8,White,nan,nan,nan,nan,,German;Scottish,nan,nan,No,"Rock climbing, violin",Grad student,nan
+P204,3_2022,Yes,23,Male,Right,182.88,65.25,394.27,88.8,20,10,White,nan,nan,nan,nan,,English;Irish,nan,nan,No,"Video games, drawing, gardening",Gardening work,nan
+P205,9_1999,Yes,23,Male,Right,170.18,63,618.05,115.44,19.2,9.5,White,nan,nan,nan,nan,,not listed,nan,nan,No,"Video games, wrestling","Activities assisted living, receptionist",nan
+P206,1_2023,Yes,23,Female,Left,175.26,69.75,348.1,82.14,16.9,7.5,"Hispanic, Latino, or Spanish;White",nan,nan,Mexican or Mexican American,nan,,English,nan,nan,No,"running, rock climbing, video games, crocheting ",library assistant ,nan
+P207,8_2022,Yes,23,Female,Right,170.18,55.35,277.06,66.6,17.6,7.3,Asian,Chinese,nan,nan,nan,,nan,nan,nan,No,"Violin, Snare Drum",nan,nan
+P208,8_2022,Yes,23,Female,Right,171.45,58.5,371.63,77.7,18.5,8,White,nan,nan,nan,nan,,not listed;German;Irish;Italian,nan,nan,No,Climbing,"Research scientist, graduate research assistant",nan
+P209,3_2022,Yes,23,Male,Right,193.04,76.5,511.49,93.24,19.5,9.2,White,nan,nan,nan,nan,,English,nan,nan,hand or arm pain,Basketball ,Na,nan
+P210,8_2022,Yes,23,Male,Right,180.34,74.25,463.54,115.44,17.8,8.8,White,nan,nan,nan,nan,,English,nan,nan,No,nan,nan,nan
+P211,5_1999,Yes,23,Female,Right,170.18,90,437.78,79.92,18.5,9.5,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,"Assignment, badminton sometimes",Student ,nan
+P212,4_2022,Yes,23,Female,Right,167.64,60.75,280.16,66.6,18.1,7.5,"Hispanic, Latino, or Spanish",nan,nan,Belizean,nan,,nan,nan,nan,No,"Video games, cooking, ukulele, art",Student,nan
+P213,6_2022,No,23,Female,Right,170.18,65.25,254.86,71.04,16,7.6,White,nan,nan,nan,nan,,English;Irish,nan,Malnutrition or malabsorption syndromes;Gastric surgery,osteoarthritis,Pole dancing,Teacher,nan
+P214,8_2022,Yes,23,Male,Right,165.989,60.75,438.23,62.16,18.75,8,Asian,Vietnamese,nan,nan,nan,,nan,nan,nan,No,"Embroidery, painting, ukulele, badminton, games",Graduate Research Assistant  Grocery Store Cashier,nan
+P215,7_2022,No,23,Female,Right,167.64,72,261.96,88.8,18,8.5,Middle Eastern or North African,nan,nan,nan,None of these fully describe me,,nan,nan,nan,hand or arm pain,Dental school,Math tutor,nan
+P216,7_2022,Yes,23,Male,Right,177.8,65.25,479.52,106.56,17.9,8.5,White,nan,nan,nan,nan,,Irish;Italian,nan,nan,No,"Drumming, fishing, video games, guitar","Batista, medical student",nan
+P217,8_2022,No,23,Female,Right,152.4,61.65,322.79,75.48,15.75,8,White,nan,nan,nan,nan,,Italian,nan,Aneroxia nervosa,No,Lifting,Student,nan
+P218,8_2022,Yes,23,Male,Right,147.32,67.5,459.54,86.58,19,9,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,Badminton,Researcher,nan
+P219,8_2022,Yes,23,Male,Right,187.96,90,404.48,106.56,20.6,9,Asian,Pakistani,nan,nan,nan,,nan,nan,nan,No,Tennis and basketball,Student,nan
+P220,4_2024,Yes,23,Female,Right,162.56,49.5,233.99,59.94,16.6,7.5,Asian,Pakistani,nan,nan,nan,,nan,nan,nan,No,"Drawing, painting, guitar, sewing, embroidery ",Student,nan
+P221,8_2022,Yes,23,Female,Right,151.9936,51.75,318.35,66.6,15.3,7.2,Asian;White,Chinese,nan,nan,nan,,English;Irish,nan,nan,No,"Tennis, guitar, piano, golf ,badminton, racquetball ","Masters student, personal support worker, grass cutting",No
+P222,11_2023,Yes,23,Female,Right,165.1,105.75,410.26,88.8,17.6,9.3,"Black, African American, or African;White;Native American",nan,Haitian;Jamaican,nan,nan,,Irish,Cherokee,nan,hand or arm pain,Makeup artist (holding brushes)   Poetry (holding pencils and pens),Administration Assistant   Kitchen and bath design consultant,nan
+P223,3_2022,Yes,23,Female,Right,165.1,60.75,347.21,75.48,16.4,7.6,White,nan,nan,nan,nan,,Scottish,nan,nan,hand or arm pain,Weightlifting,nan,nan
+P224,1_2023,Yes,24,Female,Right,152.4,90,388.5,79.92,16.1,7.6,"Hispanic, Latino, or Spanish;White",nan,nan,Puerto Rican,nan,,English;German;Irish,nan,nan,osteoarthritis,"weight lifting, rock climbing","secretary for law firm, children's librarian ",nan
+P225,8_2022,Yes,24,Female,Right,167.64,60.75,362.3,84.36,18,7.5,White,nan,nan,nan,nan,,English,nan,nan,No,nan,"Masters student, assistant kinesiologist, cook, waterpark supervisor ",nan
+P226,8_2022,Yes,24,Female,Right,180.34,105.75,375.18,79.92,19.9,8.7,White,nan,nan,nan,nan,,English;German,nan,nan,No,nan,"Graduate student,nanny, hospital volunteer",nan
+P227,8_2022,Yes,24,Male,Left,181.991,108.9,587.41,97.68,18.75,10,White,nan,nan,nan,nan,,Polish;Russian,nan,nan,No,nan,Mechanic ,nan
+P228,7_2022,No,24,Female,Right,157.48,58.5,337.44,84.36,16.8,8.5,White,nan,nan,nan,nan,,Russian,nan,nan,hand or arm pain,Weightlifting,"Cash handling, grocery store ",nan
+P229,5_1998,No,24,Male,Right,182.88,81,582.53,108.78,19,8.75,Middle Eastern or North African,nan,nan,nan,Syrian,,nan,nan,nan,No,"Cycling, gym",Engineering student,nan
+P230,8_2022,No,24,Female,Right,162.56,46.35,416.92,88.8,16.5,8,Asian;White,Asian Indian,nan,nan,nan,,Prefer not to answer,nan,nan,No,nan,Machine operator  Mechanical engineer ,nan
+P231,8_2022,Yes,24,Male,Right,180.34,78.75,630.04,133.2,18.5,9.5,White,nan,nan,nan,nan,,English,nan,nan,No,nan,Graduate student/researcher  Teaching assistant  Personal trainer  Fitness instructor  Events coordinator  Camp counselor   Grocery store deli clerk,nan
+P232,7_2022,No,24,Female,Right,167.64,54,338.77,71.04,18,8,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,Knitting  Typing,Student,nan
+P233,7_2022,Yes,24,Female,Right,167.64,60.75,323.68,84.36,18,8.5,"Black, African American, or African;White",nan,African American,nan,nan,,Russian,nan,nan,hand or arm pain,"Video games, roller skating,eating  ",Dental administrative assistant  Employee at fast foor restuarant   Researcher ,nan
+P234,8_2022,Yes,24,Male,Left,175.26,78.75,446.22,115.44,19.5,8.75,White,nan,nan,nan,nan,,English,nan,nan,No,Baseball,Construction  General labour,nan
+P235,8_2022,Yes,24,Male,Right,185.42,94.5,617.16,119.88,20.1,9.8,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,"Gaming, fencing, vball, weight lifting",PhD student,nan
+P236,8_2022,No,24,Male,Right,183.9976,69.444,386.28,88.8,19.2,8.8,White,nan,nan,nan,nan,,French,nan,nan,No,bass playing  drawing  gaming,full-time student,nan
+P237,6_2022,No,24,Female,Right,157.48,67.5,301.03,93.24,17.6,9.1,"Hispanic, Latino, or Spanish",nan,nan,Honduran,nan,,nan,nan,nan,hand or arm pain,"Guitar, piano",Teacher,nan
+P238,8_1997,Yes,24,Male,Right,170.18,69.75,403.15,93.24,18.2,8.3,White,nan,nan,nan,nan,,Italian,nan,Vitamin D deficiency,No,"Video games, computer programming",Student,nan
+P239,4_2022,Yes,24,Female,Right,162.56,56.25,340.99,61.72,16.7,8.6,White,nan,nan,nan,nan,,not listed;Polish,nan,nan,No,Volleyball,"Teacher, student ",nan
+P240,4_2022,No,24,Female,Right,162.56,49.5,248.2,66.6,17.5,8,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,nan,nan,nan
+P241,3_2022,No,24,Female,Right,157.48,72,337.44,75.48,16.5,7.6,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,Gym workout,Research assistant ,nan
+P242,3_2022,No,24,Male,Right,175.26,63,389.39,97.68,17.5,8.6,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,nan,nan,nan
+P243,7_2022,No,24,Male,Right,182.88,80.1,422.69,111,19,9.2,"Hispanic, Latino, or Spanish;White",nan,nan,Belizean,nan,,German,nan,nan,No,nan,nan,nan
+P244,3_2022,No,24,Male,Right,167.64,54,430.24,84.36,19,9,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,"Typing, writing",SOFTWARE DEVELOPER,nan
+P245,8_2022,Yes,24,Female,Right,157.48,60.75,390.28,88.8,17.1,8,White,nan,nan,nan,nan,,English;Irish;Italian;Polish,nan,nan,No,Gymnastics ,Student ,nan
+P246,8_2022,Yes,24,Male,Right,175.26,81.45,529.25,119.88,18.5,9.3,"Hispanic, Latino, or Spanish",nan,nan,Mexican or Mexican American,nan,,nan,nan,nan,osteoarthritis,"Baseball, video games, soccer goalkeeper","Graduate assistant, delivery driver",nan
+P247,3_2022,Yes,24,Male,Right,165.1,58.5,398.71,75.48,18.1,8.2,White,nan,nan,nan,nan,,English,nan,nan,osteoporosis;osteoarthritis,"Video games, rock climbing, swimming, lab bench work (pipetting, etc.)","Undergraduate, PhD student",nan
+P248,3_2022,Yes,24,Female,Right,167.64,60.75,364.52,84.36,17.1,8,White,nan,nan,nan,nan,,English;Irish,nan,nan,No,"Pippetting, weight lifting","Wet lab research, camp counselor, barista",nan
+P249,3_2022,Yes,24,Female,Right,162.56,58.5,350.32,88.8,16.5,8,White,nan,nan,nan,nan,,English;German;Irish,nan,nan,osteoarthritis,Pipetting,Graduate student,nan
+P250,2_2022,Yes,24,Male,Right,193.04,92.25,568.32,115.44,20,10,White,nan,nan,nan,nan,,English;not listed;Italian,nan,nan,osteoarthritis,"Video games, biking, drumming, guitar","Lab tech, applied machine learning, programming",nan
+P251,3_2022,No,24,Male,Right,175.26,72.9,451.55,97.68,20,10.5,White,nan,nan,nan,nan,,not listed,nan,nan,No,Gaming,Student,nan
+P252,8_2022,Yes,24,Male,Right,175.26,78.3,513.26,106.56,19.5,9.5,White,nan,nan,nan,nan,,English;Irish;Polish,nan,nan,No,"Video games, rock climbing",Graduate student,nan
+P253,8_2022,Yes,24,Female,Right,157.48,63,369.41,75.48,17.5,8.5,White,nan,nan,nan,nan,,English;not listed;Irish,nan,nan,osteoarthritis,Weight lifting ,PhD student ,nan
+P254,7_2022,Yes,24,Female,Right,160.02,55.8,255.74,73.26,16.3,7.4,Asian,Nepalese,nan,nan,nan,,nan,nan,Vitamin D deficiency,osteoarthritis;hand or arm pain,Lifting weights ,Graduate student ,nan
+P255,7_2022,Yes,24,Male,Right,172.72,74.25,432.46,95.46,20,9.3,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,"Tennis, swimming, pickleball, piano",Dental student,nan
+P256,8_2022,Yes,24,Female,Right,165.1,51.75,313.02,75.48,15.7,6.8,White,nan,nan,nan,nan,,English;German;Scottish,nan,nan,No,Rock climbing,Student/Graduate Researcher ,nan
+P257,8_2022,Yes,24,Female,Right,160.02,63,368.52,79.92,16.7,7.5,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,hand or arm pain,Rock climbing   Gardening,Student  Soccer referee  ,No
+P258,7_2022,Yes,24,Female,Left,157.48,67.5,340.1,67.49,16.9,8.7,White,nan,nan,nan,nan,,German;Irish;Romanian,nan,nan,osteoporosis,"Softball, trumpet, sewing, special effects makeup, dentistry ",Dental student ,nan
+P259,7_2022,Yes,24,Female,Right,170.18,58.5,360.53,61.27,18.5,8.5,White,nan,nan,nan,nan,,English,nan,nan,No,"Volleyball, computer use, video games (some), yoga","Yoga, volleyball, computer use and typing, video games",nan
+P260,8_2022,Yes,24,Male,Right,170.0022,69.444,388.94,75.48,19,8.4,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,nan,nan,No
+P261,7_2022,Yes,24,Female,Right,152.4,56.25,290.38,71.04,16.2,6.9,Asian,Asian Indian,nan,nan,nan,,nan,nan,Vitamin D deficiency,osteoporosis;osteoarthritis;hand or arm pain,"Dentistry , drawing ",nan,nan
+P262,7_2022,No,24,Female,Right,175.26,68.4,364.97,75.48,18.1,8.4,White,nan,nan,nan,nan,,Russian,nan,nan,No,Dental profession ,Dentist,nan
+P263,8_2022,Yes,24,Male,Right,172.9994,69.75,530.58,106.56,18.5,8.8,White,nan,nan,nan,nan,,Italian,nan,nan,No,"Bouldering, tennis, hockey",Student,nan
+P264,7_2022,Yes,24,Female,Right,162.56,105.75,353.42,73.26,16.5,8.5,Middle Eastern or North African;White,nan,nan,nan,Syrian,,English;French;German;Irish;Romanian,nan,nan,No,"Dentistry , ukulele",Dental student,nan
+P265,8_2022,Yes,24,Female,Right,160.02,54.9,432.46,82.14,15.875,8.128,Asian,Chinese,nan,nan,nan,,nan,nan,nan,No,"Climbing, some lifting",Student ,Have some swelling in my fourth finger
+P266,8_2022,No,25,Female,Right,162.56,56.25,241.98,71.04,17.6,7.6,Asian,Vietnamese,nan,nan,nan,,nan,nan,nan,No,nan,nan,nan
+P267,8_2022,Yes,25,Female,Right,177.8,68.85,350.76,57.72,17.6,7.7,White,nan,nan,nan,nan,,Irish,nan,nan,hand or arm pain,Volleyball,Student,nan
+P268,8_2022,Yes,25,Female,Right,165.1,51.75,301.48,68.82,18.5,8.5,White,nan,nan,nan,nan,,German,nan,nan,osteoarthritis,nan,PhD Student,nan
+P269,8_2022,Yes,25,Male,Right,175.26,60.75,463.54,93.24,20.5,9.5,Asian;White,Vietnamese,nan,nan,nan,,not listed;Scottish,nan,nan,No,"Guitar, karate, drawing, swimming",Programmer,"Left hand used for writing and finer motor skills but right hand is used for most physical activities eg. Tennis, etc"
+P270,8_2022,Yes,25,Female,Right,172.72,63,333.44,79.92,16.6,7.8,White,nan,nan,nan,nan,,German;Irish,nan,nan,No,"Basketball,lacrosse,typing",Research Assistant ,nan
+P271,8_2022,Yes,25,Female,Right,171.45,67.5,388.5,79.92,18,8.4,White,nan,nan,nan,nan,,Dutch;French;German,nan,nan,No,nan,Student,No
+P272,12_1996,Yes,25,Female,Right,154.94,54,318.79,75.48,17.4,7.7,White,nan,nan,nan,nan,,German;Italian,nan,Vitamin D deficiency,No,"Piano, golf, guitar","Golf, piano and guitar",nan
+P273,5_1997,Yes,25,Male,Right,182.88,83.25,523.92,115.44,20,10,White,nan,nan,nan,nan,,English,nan,nan,hand or arm pain,"Video games, golf, ice hockey, pickleball ","Regional Account Manager, Sports Scientist",nan
+P274,8_2022,Yes,25,Female,Left,162.56,54,395.16,79.92,19,8.5,White,nan,nan,nan,nan,,English,nan,nan,hand or arm pain,"Previous rock climber, type a lot, gym workout",Student,nan
+P275,8_2022,Yes,25,Male,Right,177.8,69.75,519.04,88.8,18.6,9,Asian;White,"Asian, not listed",nan,nan,nan,,not listed,nan,nan,No,Tennis,Student,nan
+P276,8_2022,Yes,25,Male,Right,172.72,85.5,645.13,106.56,18.6,9,White,nan,nan,nan,nan,,Prefer not to answer,nan,nan,No,Crossfire training,Crossfire coach and graduate student,nan
+P277,8_2022,Yes,25,Female,Right,165.1,67.5,257.08,79.92,18,7.75,White,nan,nan,nan,nan,,English;Irish,nan,nan,No,nan,Nanny  Graduate Student,nan
+P278,8_2022,Yes,25,Male,Right,196.0118,74.4075,517.7,115.44,21,10,White,nan,nan,nan,nan,,French,nan,nan,No,"Basketball, tennis, volleyball, video games, computer work",PhD student,nan
+P279,8_2022,Yes,25,Female,Right,162.56,51.75,314.35,54.61,16,7.8,White,nan,nan,nan,nan,,French;German,nan,nan,No,Gymnastics,Graduate student and gymnastics coach,nan
+P280,1_2022,Yes,25,Female,Right,170.18,94.5,367.63,97.68,17.7,8.5,White,nan,nan,nan,nan,,German;Irish,nan,nan,No,"Cheerleading, piano, flute, weight lifting ","Student, manufacturing engineer, retail/customer service, cashier",nan
+P281,7_2022,No,25,Female,Right,152.4,58.5,225.11,66.6,17.3,8.2,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,hand or arm pain,nan,nan,nan
+P282,4_1997,Yes,25,Male,Right,180.34,,677.99,111,21.5,10.5,White,nan,nan,nan,nan,,English,nan,Vitamin D deficiency,osteoporosis;osteoarthritis;hand or arm pain,"Guitar, rock climbing, weightlifting, video games, sculpting, painting","Dental student, batista, ice cream sales dude",nan
+P283,7_2022,No,25,Male,Right,185.42,75.6,471.97,102.12,18.6,8.6,White,nan,nan,nan,nan,,English;German;Italian,nan,nan,No,"Violin, dentistry","Dental student, violinist",nan
+P284,7_2022,Yes,25,Female,Right,170.18,54,351.2,85.25,16,8.2,White,nan,nan,nan,nan,,Irish;Italian,nan,nan,osteoarthritis,Dentistry,Dental student,nan
+P285,4_2022,Yes,25,Male,Right,187.96,87.3,531.91,93.68,18.3,9.4,White,nan,nan,nan,nan,,not listed,nan,nan,No,"Tennis, martial arts, weightlifting","Graduate student, student, batista ",nan
+P286,7_2022,No,25,Female,Right,152.4,67.5,308.58,75.48,17.6,7.7,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,Video games,Retail work,nan
+P287,7_2022,Yes,25,Male,Left,172.72,78.75,603.4,111,18.5,9.2,Asian;White,Indonesian,nan,nan,nan,,not listed,nan,nan,No,"Video games, soccer goalkeeper, ice hockey, carpentry","Sales, food service, medica, student",nan
+P288,7_2022,Yes,25,Female,Right,165.1,60.75,326.34,95.46,17.8,7.6,White,nan,nan,nan,nan,,Russian,nan,nan,osteoporosis,"Violin, piano",Medical student ,nan
+P289,3_2022,Yes,25,Male,Right,167.64,79.2,701.08,119.88,19.5,9.8,"Hispanic, Latino, or Spanish;Middle Eastern or North African",nan,nan,Guatemalan,Jordanian,,nan,nan,Thalassemia,No,Gymnastics,PhD Student,nan
+P290,7_2022,No,25,Female,Right,170.18,47.25,201.58,66.6,17,8,Asian,Thai,nan,nan,nan,,nan,nan,nan,No,nan,nan,nan
+P291,8_2022,No,25,Female,Right,167.64,63.9,342.32,68.82,18.25,8,White,nan,nan,nan,nan,,Dutch;English;French,nan,nan,No,"video games, digital art/painting",Student,nan
+P292,3_2022,No,25,Male,Right,157.48,45,332.56,84.36,19,9,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,nan,nan,nan
+P293,7_2022,Yes,25,Male,Right,193.04,90,546.12,106.56,19.8,9.3,White,nan,nan,nan,nan,,not listed;German;Irish;Italian,nan,nan,No,"Piano, cooking, ",Dentistry ,nan
+P294,3_2022,No,25,Male,Right,172.72,67.5,212.23,97.68,19.6,9.5,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,Soccer ,Student,nan
+P295,12_1996,No,25,Male,Right,165.1,50.4,419.14,88.8,19,9.5,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,Playing keyboard video games,Student,nan
+P296,3_2022,No,25,Male,Right,165.1,58.5,449.33,79.92,17.5,9.5,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,Tennis,Student,nan
+P297,7_2022,No,25,Female,Right,157.48,49.5,221.11,57.72,15,7.5,White,nan,nan,nan,nan,,English,nan,nan,No,Student (typing),Student,nan
+P298,3_2022,Yes,25,Female,Right,165.1,50.85,340.55,71.04,18.4,7.3,"Hispanic, Latino, or Spanish",nan,nan,Honduran,nan,,nan,nan,nan,No,Video games,Graduate student,nan
+P299,1_2023,No,25,Female,Right,162.56,50.4,246.42,66.6,16.5,7.4,"Hispanic, Latino, or Spanish;White",nan,nan,Peruvian,nan,,German,nan,nan,No,guitar,"Event staff, student, library assistant ",nan
+P300,7_2022,Yes,25,Female,Right,160.02,58.5,344.54,80.81,16.7,8,White,nan,nan,nan,nan,,not listed;Romanian,nan,nan,No,Orange theory strength training,"Student, reading, working out",nan
+P301,6_1997,Yes,25,Female,Right,162.56,52.65,335.22,93.24,17.2,7.6,White,nan,nan,nan,nan,,Polish,nan,nan,No,nan,Medical school,nan
+P302,7_2022,Yes,25,Female,Left,157.48,67.5,312.13,79.92,15.5,7.8,White,nan,nan,nan,nan,,English,nan,nan,osteoarthritis;hand or arm pain,"Weightlifting, former musician ",Student ,nan
+P303,7_2022,Yes,25,Male,Right,187.96,81,547.9,119.88,19.6,9.5,White,nan,nan,nan,nan,,Russian,nan,nan,No,"Guitar, basketball, weightlifting ","OTD student, work at fitness center",nan
+P304,7_2022,Yes,25,Male,Left,182.88,83.25,540.35,84.36,18.9,9.5,White,nan,nan,nan,nan,,Russian,nan,nan,No,"Weight lifting, ultimate Frisbee, lacrosse","Nursing student, patient transporter, staff pyrotechnician, cashier",nan
+P305,8_2022,Yes,26,Male,Right,187.96,89.1,710.84,117.66,21,10,White,nan,nan,nan,nan,,Italian;Polish,nan,nan,No,"Golf, Baseball, climbing, weight training",Airport line service technician  Graduate teaching assistant,nan
+P306,8_2022,Yes,26,Female,Right,152.4,49.5,272.17,62.16,16,7.5,"Hispanic, Latino, or Spanish;White",nan,nan,Ecuadorian,nan,,French,nan,Vitamin D deficiency,osteoporosis,Yoga,Graduate student,nan
+P307,7_2022,No,26,Male,Right,180.34,87.75,686.87,115.44,18.7,7.9,White,nan,nan,nan,nan,,Dutch;French,nan,nan,No,"Tennis for 10years (stopped 8 years ago), computer work and video games, weightlifting, drawing.",PhD student ,nan
+P308,10_2022,No,26,Male,Left,182.88,76.5,457.76,111,18.2,9.6,White,nan,nan,nan,nan,,German;Irish,nan,nan,No,"Painting, drawing",Enrichment coordinator ,Essential tremors in hands since a child.
+P309,8_2022,Yes,26,Male,Right,175.26,81,563.44,93.24,19,9,White,nan,nan,nan,nan,,English;Irish,nan,nan,osteoporosis;osteoarthritis,"Video games, mountain biking, racquetball, squash, climbing, playing trumpet, drawing",Graduate student researcher,nan
+P310,8_2022,Yes,26,Male,Right,182.88,112.5,553.67,111,19,9,Asian;White,Chinese,nan,nan,nan,,English,nan,nan,No,"Video games, weight training",Graduate student,nan
+P311,6_2022,Yes,26,Female,Left,167.64,78.75,162.95,84.36,16.7,8,White,nan,nan,nan,nan,,Dutch;English;German;Irish;Russian,nan,nan,No,"Piano, softball, painting",Teacher,nan
+P312,4_2022,Yes,26,Male,Left,187.96,88.65,486.62,106.56,19.7,9.3,White,nan,nan,nan,nan,,not listed;Polish,nan,nan,No,Guitar and video games,Accountant and Researcher,nan
+P313,8_2022,Yes,26,Female,Right,157.48,49.95,347.21,84.36,18,7.5,White,nan,nan,nan,nan,,Polish,nan,nan,osteoarthritis,nan,Student,nan
+P314,3_2022,No,26,Female,Right,157.48,54,344.99,77.7,15,8,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,nan,Server,nan
+P315,8_2022,Yes,26,Male,Right,180.34,65.25,516.37,88.8,20.5,9,White,nan,nan,nan,nan,,English;not listed;Scottish,nan,nan,osteoarthritis,nan,Research associate ,nan
+P316,8_2022,Yes,26,Male,Left,177.8,74.25,409.37,87.69,19.5,9.5,White,nan,nan,nan,nan,,Dutch;English;French;Irish,nan,nan,No,Guitar (although it has been many years since I've played!),Graduate student  Landscaping  Farmhand,nan
+P317,3_2022,Yes,26,Male,Right,185.42,76.5,517.26,106.56,19.6,8.4,White,nan,nan,nan,nan,,English,nan,nan,No,Video games,"Graduate student, lifeguard",nan
+P318,8_2022,Yes,26,Male,Right,190.5,108,596.29,84.36,21,10,White,nan,nan,nan,nan,,Dutch;English;German;Polish;None of these fully describe me,nan,nan,No,Martial arts,PhD student  Martial arts instructor  Youth fitness instructor,nan
+P319,3_2022,Yes,26,Female,Right,170.18,63,255.3,62.16,16.8,8.4,"Hispanic, Latino, or Spanish;White",nan,nan,Cuban;Guatemalan,nan,,Dutch;English;German;Polish,nan,nan,No,Mandolin.  Fire spinning. Drawing. ,Student,nan
+P320,8_2022,Yes,26,Female,Right,160.02,72,361.86,84.36,16.8,7.4,White,nan,nan,nan,nan,,English,nan,nan,No,Use to play D2 College tennis now recreational player,Hand occupational therapist,nan
+P321,8_2022,Yes,26,Female,Right,170.18,63,316.13,79.92,16.8,8.3,White,nan,nan,nan,nan,,English,nan,nan,osteoarthritis,Guitar,"Server, receptionist, research assistant, sales support associate,  research coordinator. ",nan
+P322,8_2022,Yes,26,Male,Right,169.3926,80.3565,466.2,97.68,18,9,"Hispanic, Latino, or Spanish",nan,nan,None of these fully describe me,nan,,nan,nan,nan,No,"Guitar, squash, motocross","Research assistant , PhD student",Broken wrist in 2017 (no surgery) and I'm originally from Brazil.
+P323,8_2022,No,26,Male,Right,177.8,65.25,436.9,79.92,20,9,White,nan,nan,nan,nan,,English,nan,nan,No,nan,Teaching,nan
+P324,7_2022,Yes,26,Female,Right,149.86,50.85,342.77,75.48,16.3,8.1,White,nan,nan,nan,nan,,Russian,nan,nan,osteoporosis;osteoarthritis;hand or arm pain,Tennis,Dental student,nan
+P325,8_2022,Yes,26,Male,Left,178.0032,70.2405,453.77,97.68,18.7,8.5,White,nan,nan,nan,nan,,English,nan,nan,No,"Climbing, martial arts (judo)",Graduate students ,nan
+P326,8_2022,Yes,26,Male,Right,170.18,78.75,537.68,99.9,18.4,9.2,White,nan,nan,nan,nan,,English;French;German,nan,nan,hand or arm pain,"Baseball, resistance training, video games",Graduate research assistant,nan
+P327,7_2022,Yes,26,Female,Right,,58.05,278.83,66.6,15.5,6.9,White,nan,nan,nan,nan,,English,nan,nan,hand or arm pain,Gymnastics and cheerleading,"Current nursing student . Previously CNA, waitress, medical assistant .",nan
+P328,8_2022,Yes,26,Female,Right,162.56,83.25,429.79,77.7,18.5,8.5,White,nan,nan,nan,nan,,English;Scottish;None of these fully describe me,nan,nan,No,"Curling, weight lifting ","Strength and conditioning coach, masters student",nan
+P329,8_2022,No,26,Female,Right,160.02,55.35,320.12,79.92,17,7.5,White,nan,nan,nan,nan,,Prefer not to answer,nan,nan,nan,"Rock climbing, Frisbee ",Student,nan
+P330,8_2022,Yes,26,Female,Right,177.8,89.1,486.62,88.8,20.2,9,White,nan,nan,nan,nan,,Irish;Polish;Russian,nan,nan,No,Rock climbing ,Graduate student ,nan
+P331,8_2022,Yes,27,Female,Left,165.1,67.5,391.61,75.48,17,7.5,White,nan,nan,nan,nan,,English;German;Irish;Scottish,nan,nan,osteoarthritis,"Video games, typing",Researcher,nan
+P332,8_2022,Yes,27,Male,Right,190.5,94.5,611.83,159.84,19.4,9.5,White,nan,nan,nan,nan,,English;German,nan,nan,No,Weight lifting,Grad student,nan
+P333,8_2022,No,27,Male,Right,167.64,60.75,270.4,73.26,18,8.5,White,nan,nan,nan,nan,,English,nan,nan,No,Guitar,nan,nan
+P334,3_2025,Yes,27,Female,Right,175.26,65.25,380.95,106.56,18.4,8.6,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,exercise and skating,graduate student,nan
+P335,8_2022,Yes,27,Female,Right,157.48,58.5,290.82,73.26,17.5,7.5,White,nan,nan,nan,nan,,Irish;Scottish,nan,nan,No,Clarinet/bass clarinet player age 10-18  Drawing/painting age 13-19,Graduate research assistant (mostly computer work),nan
+P336,8_2022,Yes,27,Male,Right,172.72,81,465.31,102.12,20.25,9,"Black, African American, or African",nan,Ghanian,nan,nan,,nan,nan,nan,No,"Basketball, Volleyball",Teaching and research assistant,nan
+P337,7_2022,Yes,27,Female,Right,157.48,96.66,354.31,97.68,18,9,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,Dental student,nan,nan
+P338,8_2022,Yes,27,Male,Right,175.26,112.5,542.12,113.22,19,9.7,White,nan,nan,nan,nan,,English,nan,nan,No,Lifting weights,Grocery clerk  Research Assistant ,nan
+P339,8_2022,Yes,27,Male,Right,185.42,90,517.7,93.24,20.5,9,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,osteoarthritis,Table tennis ,Researcher ,nan
+P340,8_2022,Yes,27,Male,Right,180.34,77.4,437.34,113.22,21.5,8.75,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,"Rock climbing, badminton, typing ",Researcher ,nan
+P341,8_2022,Yes,27,Male,Right,175.26,81,650.02,124.32,19,10,White,nan,nan,nan,nan,,English;German;Irish,nan,nan,No,"Mountain biking, powerlifting ",Graduate Student,nan
+P342,8_2022,Yes,27,Prefer not to answer,Right,170.18,78.75,424.02,73.26,18.5,8.5,White,nan,nan,nan,nan,,Irish;None of these fully describe me,nan,nan,osteoarthritis,"Electric bass, clarinet, alto sax, snare drum, wakeboard","Grad student, camp counselor ",nan
+P343,3_2022,No,27,Male,Right,180.34,83.25,497.28,97.68,18.6,9.6,White,nan,nan,nan,nan,,French;Italian,nan,nan,hand or arm pain,Video games,"Graduate student, researcher",nan
+P344,3_2022,Yes,27,Female,Right,172.72,74.25,334.33,88.8,19.4,8.6,"Black, African American, or African",nan,Nigerian,nan,nan,,nan,nan,nan,No,Running and strength training ,Graduate student ,nan
+P345,8_2022,Yes,27,Male,Left,185.42,90,529.69,119.88,20,9,White,nan,nan,nan,nan,,English;not listed;German;Scottish,nan,nan,osteoporosis;osteoarthritis;hand or arm pain,"Guitar, weightlifting","Graduate student, landscaper, ranch hand",nan
+P346,2_2022,Yes,27,Female,Right,167.64,63,359.2,75.48,18,8,White,nan,nan,nan,nan,,Scottish,nan,nan,osteoarthritis,nan,Student,nan
+P347,8_2022,Yes,27,Male,Right,170.18,85.5,513.71,88.8,17.5,8.5,White,nan,nan,nan,nan,,English;German;Italian;Scottish,nan,nan,No,Novice guitar,Research assistant ,nan
+P348,3_2025,Yes,27,Male,Right,180.34,72.45,409.37,115.44,19.9,9.7,"Hispanic, Latino, or Spanish;White",nan,nan,Colombian;Puerto Rican,nan,,English;Irish,nan,nan,No,"guitar, cross stitch, baking",surgical assistant ,nan
+P349,8_2022,Yes,28,Female,Right,162.56,56.25,321.46,79.92,16.1,7.7,White,nan,nan,nan,nan,,English,nan,nan,No,nan,"Graduate student, Design Engineer",nan
+P350,8_2022,Yes,28,Male,Right,193.04,76.5,467.09,124.32,21,9.5,White,nan,nan,nan,nan,,not listed;German,nan,nan,No,"Tennis, piano",Research engineer,nan
+P351,8_2022,Yes,28,Male,Right,172.9994,81,730.82,119.88,20,10,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,nan,Student,nan
+P352,8_2022,Yes,28,Female,Right,170.18,67.5,317.46,66.6,17.2,7.7,White,nan,nan,nan,nan,,English;Scottish,nan,nan,No,Rock climbing,Bartender,nan
+P353,8_2022,Yes,28,Male,Right,185.42,101.25,673.99,115.44,20.1,9.5,White,nan,nan,nan,nan,,English;French;German,nan,nan,No,"Painting, motorcycling ","Lab rat, grad student, GTA, and now a manager of biomechanics for an industry company ",nan
+P354,1_2022,Yes,28,Male,Right,172.72,67.5,416.03,102.12,18,9,Middle Eastern or North African;White,nan,nan,nan,Syrian,,Irish;Russian,nan,nan,hand or arm pain,"Tennis, guitar, grappling, skate boarding, surfing, video games","Engineer, researcher, retail sales",nan
+P355,8_2022,Yes,28,Female,Right,180.34,71.1,485.29,84.36,18.2,8.2,White,nan,nan,nan,nan,,English,nan,nan,No,Weightlifting ,"Student, biomechanist, engineer, data scientist",nan
+P356,8_2022,Yes,28,Male,Right,185.42,90,548.78,106.56,19.3,8.6,White,nan,nan,nan,nan,,English,nan,nan,No,Lacrosse,"Lifeguard, lab technician, research assistant",Long running tremor
+P357,1_2023,Yes,28,Male,Right,170.18,72,428.02,102.12,17.5,8.1,White,nan,nan,nan,nan,,English;Norwegian;None of these fully describe me,nan,nan,No,"guitar, video games, drawing, typing","Warehouse packer, pizza maker, library worker",nan
+P358,8_2022,Yes,28,Female,Right,165.1,58.5,237.54,48.84,17,8,"Hispanic, Latino, or Spanish;White",nan,nan,Mexican or Mexican American;Uruguayan,nan,,German,nan,nan,osteoarthritis,Knitting  ,Grad student/researcher,nan
+P359,8_2022,Yes,28,Female,Right,170.18,59.4,384.5,86.58,18,8.4,White,nan,nan,nan,nan,,English,nan,nan,osteoporosis,"Golf, weight lifting, pickleball ",Post Doctoral Researcher ,nan
+P360,8_2022,Yes,28,Male,Right,177.8,105.75,553.22,93.24,20.5,10,White,nan,nan,nan,nan,,German,nan,nan,No,Video games  CrossFit ,Graduate student   Affiliate marketing   Circuit board manufacturing ,nan
+P361,8_2022,No,28,Female,Right,165.1,58.5,384.95,79.92,18.3,7.4,White,nan,nan,nan,nan,,German,nan,nan,No,"Tennis, volleyball, climbing ",PhD student ,nan
+P362,8_2022,Yes,28,Female,Right,172.0088,62.5005,318.79,84.36,18.1,7.7,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,"Volleyball, bouldering, poledance",Development and clinical researcher,No
+P363,9_2023,Yes,28,Female,Right,167.64,56.25,297.04,66.6,16.3,7.5,White,nan,nan,nan,nan,,English,nan,Vitamin D deficiency,No,yoga,occupational therapist,nan
+P364,8_2022,Yes,28,Female,Right,170.18,67.5,387.61,79.92,18,8,White,nan,nan,nan,nan,,English;not listed,nan,nan,No,"Tennis, piano, pottery",Research,nan
+P365,8_2022,Yes,28,Female,Right,165.1,60.75,396.05,102.12,15.8,7.8,"Hispanic, Latino, or Spanish;White",nan,nan,Spanish,nan,,French,nan,nan,No,Rock climbing,Engineer ,nan
+P366,6_2022,Yes,28,Female,Left,160.02,54,229.55,66.6,15.8,8,Asian,Japanese,nan,nan,nan,,nan,nan,nan,No,Flute,Teacher,nan
+P367,8_2022,Yes,28,Female,Right,153.924,47.61,238.43,55.5,15,7.2,Middle Eastern or North African,nan,nan,nan,Iranian,,nan,nan,nan,No,"Squash, piano",Student ,nan
+P368,8_2022,Yes,28,Female,Left,167.64,58.5,368.96,62.16,18.5,8,White,nan,nan,nan,nan,,English;French;German;Italian,nan,nan,No,Powerlifting,Student/graduate research assistant,Believes nondominant hand is stronger
+P369,8_2022,Yes,28,Male,Right,185.42,76.5,499.94,106.56,19.5,9,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,nan,nan,nan
+P370,8_2022,Yes,28,Female,Left,165.1,72,384.95,66.6,18,8.5,White,nan,nan,nan,nan,,German;Irish,nan,nan,No,"Knitting , rock climbing, crochet ","R&D engineer, graduate research assistant ",nan
+P371,4_2022,No,28,Female,Right,172.9994,59.4,297.48,82.14,18.3,9.5,Asian,Cambodian,nan,nan,nan,,nan,nan,nan,No,nan,Ss,nan
+P372,8_2022,Yes,28,Female,Left,172.72,72,330.34,93.24,19,8.5,White,nan,nan,nan,nan,,English,nan,nan,No,nan,Biomechanist at hospital.  Current PhD student,No
+P373,11_2023,Yes,29,Female,Right,152.4,72,324.12,48.84,16.2,8,"Black, African American, or African",nan,Caribbean,nan,nan,,nan,nan,nan,No,tennis,faculty,nan
+P374,8_2022,Yes,29,Male,Right,182.88,94.5,630.48,95.46,20.75,10,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,hand or arm pain,Resistance training ,Graduate Student,nan
+P375,8_2022,Yes,29,Female,Right,156.9974,43.65,188.26,57.72,17.5,7.9,Asian,Thai,nan,nan,nan,,nan,nan,nan,No,nan,Student ,nan
+P376,8_2022,Yes,29,Female,Right,157.48,63.9,291.71,68.82,16.5,7.5,"Hispanic, Latino, or Spanish",nan,nan,Mexican or Mexican American,nan,,nan,nan,nan,No,"Guitar, video games",Graduate student ,nan
+P377,1_2023,Yes,29,Female,Right,177.8,74.25,398.27,95.46,18.7,8.2,White,nan,nan,nan,nan,,English;German;Irish,nan,Vitamin D deficiency,osteoarthritis,"Crafting (many different crafts), art, video games, quidditch (past, full contact sport); basketball, gymnastics and soccer (in childhood); marching band (percussion instruments), ","Current is Library Assistant , previous: figure model (for art), lab technician in microbiology lab, technician in chemical production plant, transcriptionist (typing)",nan
+P378,9_2023,Yes,29,Male,Right,205.74,116.1,756.13,146.52,21.5,10.8,White,nan,nan,nan,nan,,English;German;Irish;Scottish,nan,nan,osteoarthritis;hand or arm pain,"Basketball, occupational therapy, lifting weights,   ",Mover and then Pediatric occupational therapy,nan
+P379,9_2023,Yes,29,Male,Right,177.8,72,426.24,79.92,19.5,9,White,nan,nan,nan,nan,,Italian,nan,nan,No,tennis,physician,nan
+P380,1_2023,No,29,Male,Right,167.64,78.75,290.82,79.92,19.4,8,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,"video games, drawing",ebay seller,nan
+P381,1_2023,Yes,29,Female,Right,167.64,67.5,283.27,62.16,17,7,White,nan,nan,nan,nan,,English;German,nan,nan,No,"yoga, climbing, lifting ","tax accountant, librarian ",nan
+P382,11_2023,Yes,29,Female,Left,157.48,71.1,283.27,62.16,16.3,8.5,White,nan,nan,nan,nan,,English,nan,Vitamin D deficiency,osteoarthritis;hand or arm pain,"embroidery, pipetting",biomedical scientist,nan
+P383,8_2022,Yes,29,Male,Right,185.42,81,566.99,88.8,23,10,White,nan,nan,nan,nan,,English,nan,nan,No,"Volleyball, baseball, video games, pickelball ",Sport scientist,nan
+P384,8_2022,Yes,29,Male,Right,167.64,63,523.03,111,18.25,8.25,Asian,Korean,nan,nan,nan,,nan,nan,nan,No,Guitar,Research assistant,nan
+P385,4_1993,Yes,29,Female,Right,174.625,72.9,387.61,82.14,18.5,8,White,nan,nan,nan,nan,,German,nan,nan,No,No,Retail customer service  Graduate student  ,"Dx of thoracic outlet for 8 plus years, I don't think it affects my strength or function in my hand or wrist but idk "
+P386,8_2022,Yes,29,Male,Right,167.005,64.485,434.23,75.48,19.5,8.5,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,hand or arm pain,Baseball  Office work / typing,PhD student,nan
+P387,3_2022,Yes,29,Female,Right,160.02,47.25,,,,,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,nan,nan,nan
+P388,8_2022,No,29,Male,Left,178.0032,85.5,527.03,124.32,19,9.5,Middle Eastern or North African,nan,nan,nan,Iranian,,nan,nan,nan,No,nan,nan,nan
+P389,8_2022,Yes,29,Female,Right,160.02,58.5,323.68,79.92,16.5,7.4,White,nan,nan,nan,nan,,Polish,nan,nan,No,"Water skiing, strength training ",Student,Jammed thumb a few months ago and still hurts a little
+P390,8_2022,Yes,29,Female,Left,172.72,74.25,413.81,62.16,18.5,8.75,White,nan,nan,nan,nan,,English,nan,Ehlers-Danlos syndrome,No,Olympic weight lifting ,Faculty ,nan
+P391,8_2022,Yes,29,Female,Right,167.64,56.25,345.88,57.72,16.4,7.4,White,nan,nan,nan,nan,,English;German;Polish,nan,nan,No,Crocheting,Student,No
+P392,8_2022,Yes,29,Male,Right,170.18,108.9,544.79,111,19,9.5,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,Strength training,Strength and conditioning coach,N0
+P393,6_2022,Yes,29,Female,Right,160.02,74.25,174.49,93.24,16,7.6,"Hispanic, Latino, or Spanish;White",nan,nan,Cuban,nan,,English;German,nan,nan,osteoarthritis,"Gardening, typing and writing on a white board","Teacher, office manager, banking sales, teller, retail ",nan
+P394,7_2022,Yes,29,Male,Right,182.88,74.25,606.95,115.44,19.2,9.1,Native American,nan,nan,nan,nan,,nan,nan,nan,No,Exercise,"Ocean lifeguard, IT professional, medical student",nan
+P395,6_2022,Yes,29,Female,Right,162.56,81,186.04,93.24,17.4,8.3,White,nan,nan,nan,nan,,Russian,nan,nan,No,"Cooking, video gaming, yard work, typing,  driving",Elementary Teacher ,nan
+P396,3_2022,No,29,Female,Right,175.26,65.25,200.69,44.4,16.7,8.3,Asian,Asian Indian,nan,nan,nan,,nan,nan,Vitamin D deficiency,No,Gym,Process engineer,nan
+P397,9_2023,Yes,30,Male,Right,182.88,112.5,491.95,146.52,20.5,11.5,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,Florida football ,Fbi ,nan
+P398,8_2022,Yes,30,Male,Right,185.42,108,547.01,84.36,19.5,9,White,nan,nan,nan,nan,,English,nan,nan,No,"Video games, baking/cooking",Graduate student,nan
+P399,7_2022,No,30,Female,Right,160.02,58.5,308.58,79.92,15.6,8.2,Asian,Japanese,nan,nan,nan,,nan,nan,nan,hand or arm pain,nan,"Tutor, nursing assistant, currently a student",nan
+P400,11_2023,No,30,Female,Right,172.72,76.5,325.01,88.8,18,7.5,White,nan,nan,nan,nan,,Polish,nan,nan,osteoarthritis,"pipetting, typing",PhD student,nan
+P401,nan,No,30,Female,Right,172.72,117,412.92,104.34,19.2,8.5,White,nan,nan,nan,nan,,German,nan,nan,No,Bowling,Dental assistant,nan
+P402,8_2022,Yes,30,Female,Right,167.64,72,466.64,84.36,17.5,9,White,nan,nan,nan,nan,,Russian,nan,nan,No,"Tennis, video games, piano",Biomechanical engineer,No
+P403,8_2022,No,30,Female,Right,180.34,90,399.16,93.24,19.5,9,White,nan,nan,nan,nan,,English;French;Scottish,nan,nan,No,Crossfit and piano,Postdoc,"Ambidextrous, lots of prior elbow injury "
+P404,8_2022,Yes,30,Female,Right,159.9946,61.5105,214.9,62.16,17,8,Middle Eastern or North African,nan,nan,nan,Iranian,,nan,nan,nan,No,Playing table tennis. Typing.,"Research associate, Research Assistant, Teaching assistant, R&D and Design Engineer.",My hands and fingers shake a lot while picking up small stuff or just while relaxing. I don't know if it would be relevant.
+P405,8_2022,Yes,30,Female,Right,158.75,63,407.15,97.68,17,8.1,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,Vitamin D deficiency,osteoarthritis,"Salsa dancing and partnered dancing, previously volleyball ",Clinical Research Cancer,No
+P406,8_2022,Yes,30,Male,Left,182.88,75.6,449.33,106.56,21,9.5,White,nan,nan,nan,nan,,German;Norwegian;Russian,nan,nan,No,Rockclimbing,Professor,nan
+P407,1_2023,Yes,30,Female,Right,162.56,96.3,328.12,108.78,17.4,7.5,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,"Video games (PC and Console), Violin, Drawing/Painting",Library Specialist,nan
+P408,8_2022,Yes,30,Male,Right,187.96,115.2,492.84,97.68,20.5,10,White,nan,nan,nan,nan,,Irish,nan,nan,No,"Video games, basketball, rowing, flute, piano","Consultant, graduate student",nan
+P409,8_2022,Yes,30,Female,Left,160.02,68.4,417.36,79.92,17.5,8.5,"Black, African American, or African;White",nan,African American,nan,nan,,English,nan,Osteoarthritis,osteoarthritis,Previously-gymnastics,Postdoctoral research fellow  Graduate research fellow  Research biomedical engineer  Research assistant  Ice skating instructor  ,"PARTIALLY AMBIDEXTROUS,  60 TO 70 LEFT HANDED"
+P410,11_2023,No,30,Female,Right,175.26,75.6,408.48,102.12,18.2,8.5,"Hispanic, Latino, or Spanish",nan,nan,Mexican or Mexican American,nan,,nan,nan,Vitamin D deficiency,hand or arm pain,"video games, basketball, painting, pippeting, texting, sculpting.","chemist, lab tech.",nan
+P411,8_2022,No,31,Male,Right,175.006,82.8045,465.76,111,20,9.5,Middle Eastern or North African,nan,nan,nan,Iranian,,nan,nan,nan,No,Watching YouTube by iPad mini,Researcher,nan
+P412,8_2022,Yes,31,Female,Right,172.72,92.25,455.99,82.14,20,9,White,nan,nan,nan,nan,,English,nan,nan,No,"Ukulele, softball",Professor  Lab manager,nan
+P413,6_2022,No,31,Female,Right,172.72,65.25,122.54,88.8,16.4,7.3,White,nan,nan,nan,nan,,Dutch;German;Irish,nan,nan,No,"Guitar, kayak, rock climbing",Teacher,nan
+P414,8_2022,Yes,31,Female,Right,180.34,67.5,395.6,93.24,16.9,8,White,nan,nan,nan,nan,,Prefer not to answer,nan,nan,No,"Colorguard, flute, racquetball","Engineer, student",nan
+P415,8_2022,Yes,31,Male,Right,180.34,102.6,686.42,142.08,19.3,9.2,White,nan,nan,nan,nan,,English;German;Irish,nan,nan,No,"Golf, ice hockey, rock climbing, guitar",Clinical applications manager,nan
+P416,8_2022,Yes,31,Male,Right,182.88,72,473.75,62.16,20.5,9.25,White,nan,nan,nan,nan,,English,nan,Chronic liver disease,No,"Video games, rock climbing, jewelry making","Lifeguard, biomechanist",nan
+P417,8_2022,Yes,31,Female,Right,152.9842,57.5415,319.24,71.04,17,8,White,nan,nan,nan,nan,,English,nan,nan,No,Rock climbing ,Senior product manager ,Tendon lengthening in hand - nerve ulnar damage connects into my little finger 
+P418,8_2022,Yes,31,Male,Right,175.26,87.3,401.82,91.02,18.5,9.1,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,nan,Academic research,nan
+P419,1_2023,Yes,31,Female,Right,162.56,63.9,298.81,79.92,18.2,8.3,"Black, African American, or African;White",nan,African American,nan,nan,,French,nan,nan,No,"piano, video games",Librarian ,Disgraphia
+P420,8_2022,Yes,31,Male,Right,182.88,78.75,602.06,111,20,10,"Hispanic, Latino, or Spanish",nan,nan,Peruvian,nan,,nan,nan,nan,No,"Guitar, bicycle mechanics, rock climbing ","PhD student, bike mechanic ",nan
+P421,8_2022,Yes,32,Female,Right,167.64,60.75,397.82,79.92,18,8,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,Piano,Postdoc ,nan
+P422,8_2022,Yes,32,Female,Right,162.56,72,354.76,71.04,17,8,Middle Eastern or North African,nan,nan,nan,Iranian,,nan,nan,nan,No,Crossfit,Science policy fellow,Hypermobile thumb
+P423,1_2023,No,32,Female,Right,165.1,120.15,344.1,88.8,17.8,8.4,White,nan,nan,nan,nan,,English;French;German;Irish,nan,Vitamin D deficiency,No,"Shot put, Discus, Bowling, Archery",Student assistant in library  Library page  Library Specialist  Customer Service  Library Services Supervisor,nan
+P424,1_2024,Yes,32,Female,Right,175.26,94.5,348.1,73.26,19.5,8.3,White,nan,nan,nan,nan,,English;French;German;Irish;Norwegian;Scottish,nan,Osteoarthritis;Chronic liver disease;Vitamin D deficiency;Gastric surgery,osteoarthritis;hand or arm pain,"Art (painting and drawing) and weight training/gym, writing","Vital statistics, framer, customer service, kennel technician ",nan
+P425,1_2023,Yes,32,Female,Right,162.56,49.5,270.84,75.48,18,7.5,White,nan,nan,nan,nan,,Irish;Polish,nan,Vitamin D deficiency,No,"Sewing, drawing, writing, video games","Library worker, waitress (previously)",broke middle proximal IP join
+P426,11_2023,No,32,Female,Right,162.56,55.35,207.35,66.6,16.8,7.4,White,nan,nan,nan,nan,,not listed,nan,nan,osteoarthritis,"playing a musical instrument  , playing ping pong",researcher,nan
+P427,11_2023,Yes,32,Female,Right,162.56,67.5,396.49,79.92,18,8.5,White,nan,nan,nan,nan,,Prefer not to answer,nan,nan,No,yoga,science researcghh0,nan
+P428,11_2023,No,32,Male,Right,177.8,112.5,329.45,111,18.6,9.8,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,mobile surfing,none,nan
+P429,8_2022,Yes,32,Male,Right,185.42,74.25,451.1,82.14,20.4,9.2,White,nan,nan,nan,nan,,English,nan,nan,hand or arm pain,"Baseball, basketball, rock climbing ",Academic research,nan
+P430,8_2022,Yes,32,Male,Right,190.5,83.25,546.56,119.88,21.5,9.5,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,nan,Graduate teaching associate ,nan
+P431,8_2022,Yes,33,Male,Right,170.18,73.8,445.33,97.68,18.2,8.6,"Hispanic, Latino, or Spanish",nan,nan,Mexican or Mexican American,nan,,nan,nan,nan,No,"Videogames, working on computers ",Graduate student ,nan
+P432,8_2022,Yes,33,Female,Right,163.068,62.505,266.84,73.26,17.5,8.5,Asian,"Asian, not listed",nan,nan,nan,,nan,nan,nan,No,nan,Student,nan
+P433,8_2022,Yes,33,Male,Left,185.42,75.6,473.3,79.92,20,9.5,White,nan,nan,nan,nan,,German;Irish,nan,nan,osteoarthritis;hand or arm pain,nan,Student,nan
+P434,9_2023,Yes,33,Male,Right,182.88,126,526.58,119.88,18.4,9.2,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,"video games,football",nan,nan
+P435,8_2022,Yes,33,Male,Right,185.42,87.75,397.38,102.12,21.5,9.5,White,nan,nan,nan,nan,,English,nan,nan,No,nan,Engineer,nan
+P436,8_2022,Yes,33,Male,Right,187.96,74.25,439.56,124.32,19,9,White,nan,nan,nan,nan,,English,nan,nan,No,"Tennis, throwing sports, video games, weightlifting ","Academic research grad school to research scientist, landscaping summer jobs in youth",nan
+P437,8_2022,Yes,33,Male,Right,173.99,67.5,453.77,93.24,19,9,White,nan,nan,nan,nan,,English;French;Irish;Polish;Scottish,nan,nan,No,nan,Student  Clinical Kinesiologist  Shoe salesman,nan
+P438,8_2022,Yes,34,Female,Right,167.64,81,348.1,102.12,17.1,8.5,White,nan,nan,nan,nan,,German,nan,Ehlers-Danlos syndrome,No,Mountain biking and rock climbing ,"Professor, excessive typing and use of track ball mouse ","Ambidextrous, small avulsion fracture on thumb from ski crash"
+P439,7_2022,No,34,Male,Right,177.8,78.3,644.24,124.32,20.2,9.8,White,nan,nan,nan,nan,,German;Polish,nan,nan,No,"Rock climbing (previous) tennis, dental school, construction, automotive repair",Dental school student,nan
+P440,8_2022,Yes,34,Male,Right,182.88,90,767.68,142.08,19.5,10.5,Asian,Chinese,nan,nan,nan,,nan,nan,nan,No,"Tennis, piano, computer gaming, weight lifting","Researcher, expert witness, faculty",nan
+P441,10_2022,Yes,34,Female,Right,160.02,73.35,325.9,79.92,17.9,7.5,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,nan,Director of memory care,nan
+P442,8_2022,No,34,Male,Right,177.8,83.25,561.66,95.46,20.5,10,Asian,"Asian, not listed",nan,nan,nan,,nan,nan,nan,No,"Badminton,  cycling ",Professor ,nan
+P443,8_2022,Yes,34,Female,Right,157.48,49.5,199.8,66.6,16.7,7.1,Asian,Korean,nan,nan,nan,,nan,nan,nan,No,"Squash, working with a mouse",Student,No
+P444,8_2022,Yes,34,Male,Right,177.8,74.25,564.77,108.78,18.7,9.2,White,nan,nan,nan,nan,,English,nan,nan,No,Weight lifting,"Researcher, Army officer",nan
+P445,8_2022,Yes,34,Female,Left,170.18,76.5,293.93,57.72,17.5,7.7,White,nan,nan,nan,nan,,English,nan,nan,No,"Video game, ",Engineer,nan
+P446,8_2022,Yes,34,Male,Right,177.0126,79.65,486.62,91.02,19,10,nan,nan,nan,nan,nan,,nan,nan,nan,No,Cricket,Research fellow,nan
+P447,8_2022,Yes,35,Male,Right,154.94,130.5,510.6,115.44,19,9.6,White,nan,nan,nan,nan,,English;Norwegian,nan,nan,No,Drums ,Professor ,nan
+P448,11_2023,Yes,35,Female,Right,165.1,92.25,281.94,75.48,16.3,7.2,"Hispanic, Latino, or Spanish",nan,nan,Colombian,nan,,nan,nan,nan,No,"Crocheting , volleyball, knitting, cooking ","wet lab researcher, professor, tutor",slight tremors
+P449,nan,No,35,Female,Right,172.72,80.55,380.51,97.68,18.5,9.5,"Hispanic, Latino, or Spanish",nan,nan,Colombian;Dominican,nan,,nan,nan,nan,No,"gardening, baking",physician assistant,nan
+P450,8_2022,Yes,35,Female,Right,165.1,51.75,241.09,59.94,17.5,7.3,White,nan,nan,nan,nan,,English;French;Italian,nan,nan,No,nan,Professor ,nan
+P451,2_2023,No,35,Female,Right,165.1,78.75,362.3,71.04,20,9.5,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,nan,nan,nan
+P452,8_2022,Yes,35,Male,Right,167.64,85.5,339.22,102.12,19,9,Middle Eastern or North African,nan,nan,nan,None of these fully describe me,,nan,nan,nan,No,Typing,Assistant Professor,nan
+P453,8_2022,Yes,36,Female,Right,160.02,77.4,344.99,84.36,17.5,8,White,nan,nan,nan,nan,,English;not listed;Russian,nan,nan,osteoarthritis,"Piano, typing, musical instument",Biomechanist,nan
+P454,7_2022,Yes,36,Female,Right,162.56,75.15,365.86,73.26,17.5,7.7,White,nan,nan,nan,nan,,English;German,nan,nan,No,nan,Speech pathologist  PhD student  Post doc   ,nan
+P455,1_2024,Yes,36,Male,Right,185.42,99,561.66,91.02,20,8.9,White,nan,nan,nan,nan,,German;Irish;Scottish,nan,Vitamin D deficiency,No,video games,program coordinator,nan
+P456,3_2021,Yes,36,Female,Right,170.18,63.9,182.93,53.28,17.8,7.9,White,nan,nan,nan,nan,,English,nan,nan,No,Tango,nan,nan
+P457,8_2022,Yes,36,Female,Right,160.02,83.25,363.64,91.02,16.5,9.5,White,nan,nan,nan,nan,,English,nan,nan,No,nan,Assistant professor,nan
+P458,8_2022,Yes,36,Male,Right,170.0022,65.4795,517.26,104.34,17.7,8.8,Asian,"Asian, not listed",nan,nan,nan,,nan,nan,nan,No,Wall climbing,Graduate student,nan
+P459,3_2022,Yes,36,Male,Right,172.72,67.5,417.36,106.56,20.7,8.6,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,Rock climbing. Video games. Typing. Pipetting ,Biological scientist,nan
+P460,8_2022,Yes,36,Male,Right,185.928,87.84,586.08,102.12,20,9.3,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,"Tennis, ultimate",Post doc,nan
+P461,11_2023,No,37,Female,Right,160.02,49.5,210.01,71.04,16.8,7.7,Asian,Chinese,nan,nan,nan,,nan,nan,nan,No,"hiking, phone use",professor,nan
+P462,8_2022,Yes,37,Female,Right,152.4,53.1,297.48,88.8,16.5,8.5,White,nan,nan,nan,nan,,German;Russian,nan,nan,No,"Rock climbing, swimming, paddling","Professor, swimming coach",nan
+P463,11_2023,Yes,37,Female,Right,170.18,71.1,383.17,71.04,19.5,8.4,White,nan,nan,nan,nan,,English;German,nan,Osteoarthritis;Vitamin D deficiency,osteoporosis;osteoarthritis;hand or arm pain,"knitting, pickleball, clarinet",administrative assistant ,nan
+P464,8_2022,Yes,37,Male,Left,180.34,96.75,590.52,106.56,19,9.75,White,nan,nan,nan,nan,,German;Italian,nan,nan,No,nan,Professor   Grad student   Postdoc,nan
+P465,1_2024,Yes,37,Male,Left,175.26,90,590.08,102.12,19.2,9.1,White,nan,nan,nan,nan,,Irish,nan,nan,No,"guitar, rowing, golfing, instrumentation, calisthenics, video games, handyman ","Distributed Computer Systems Specialist, Warehouse Manager, Ordnance Technician",nan
+P466,8_2022,Yes,37,Male,Right,175.26,92.25,611.39,128.76,18.3,9.1,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,hand or arm pain,nan,nan,nan
+P467,6_2022,Yes,37,Female,Left,175.26,122.4,212.23,97.68,19.5,8,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,WRITING,TEACHER,nan
+P468,3_2025,No,37,Prefer not to answer,Right,154.94,51.75,153.62,53.28,16.2,7.1,Prefer not to answer,nan,nan,nan,nan,,nan,nan,Diabetes,No,na,na,nan
+P469,8_2022,Yes,38,Male,Right,175.006,64.485,398.71,82.14,17.5,9,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,nan,"Barista, student, research associate",nan
+P470,1_2023,Yes,38,Male,Right,172.72,83.25,432.01,111,18,9,White,nan,nan,nan,nan,,English;Irish,nan,nan,No,"Video games (console and PC), Piano, Handbells","Librarian, Teacher, Secretary",nan
+P471,8_2022,Yes,38,Male,Left,172.72,70.2,558.11,106.56,18.4,9.5,White,nan,nan,nan,nan,,Italian;Polish,nan,nan,No,Wood carving,Professor,No
+P472,8_2022,Yes,38,Female,Right,170.18,63,378.73,84.36,19.5,8.5,White,nan,nan,nan,nan,,English;Scottish,nan,nan,No,"Mountain biking, pickleball",Sales engineer ,nan
+P473,8_2022,Yes,38,Female,Right,165.1,72,326.34,79.92,19,8.2,White,nan,nan,nan,nan,,English,nan,nan,No,nan,nan,nan
+P474,8_2022,Yes,38,Female,Left,167.64,57.6,260.18,73.26,19,7.5,White,nan,nan,nan,nan,,English;German,nan,nan,No,"Basketball, amateur piano","Engineer, professor, clerical and secretarial work",Catches ball with right for softball
+P475,3_2025,Yes,39,Female,Left,165.1,60.75,301.92,73.26,16.5,9,White,nan,nan,nan,nan,,Prefer not to answer,nan,nan,No,"climbing, video games",professor,nan
+P476,8_2022,No,39,Male,Right,190.5,144,673.99,137.64,20.2,8.7,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,Diabetes;Vitamin D deficiency,No,"Computer use, phone,",Student,nan
+P477,8_2022,Yes,39,Male,Right,181.991,79.3665,408.48,117.66,20.2,9,White,nan,nan,nan,nan,,Russian,nan,nan,No,Triathlon,Manager,nan
+P478,3_2025,Yes,39,Female,Right,167.64,81,418.25,111,18.5,8.5,White,nan,nan,nan,nan,,Polish,nan,nan,No,nan,homeschooling educator ,nan
+P479,12_2023,Yes,39,Male,Right,190.5,96.75,600.29,106.56,21.3,10,White,nan,nan,nan,nan,,Dutch;English;German;Irish;Scottish,nan,nan,No,"Video games, lifting weights/exercise, tennis, volleyball, guitar, working on my car. ","Framer (build pictures that hang on walls), customer service representative, operations analyst. ",nan
+P480,8_2022,Yes,40,Male,Right,187.96,103.5,759.24,155.4,20.8,9.8,White,nan,nan,nan,nan,,English,nan,nan,No,Guitar,University faculty  Machinist  Landscaping sales,nan
+P481,3_2025,Yes,40,Male,Right,165.1,72,473.3,133.2,17.1,8,Asian,Prefer not to answer,nan,nan,nan,,nan,nan,Chronic liver disease,No,"gym, weight lifting",faculty,nan
+P482,12_2023,Yes,40,Female,Right,177.8,67.5,332.56,84.36,18.1,8.2,White,nan,nan,nan,nan,,English;German;Irish;Scottish,nan,nan,No,"guitar, volleyball, pickle ball",program manager,nan
+P483,8_2022,Yes,40,Female,Right,157.48,55.0575,203.8,51.06,16.3,7.5,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,nan,PhD student ,nan
+P484,3_2025,Yes,40,nan,Right,165.1,78.75,363.19,79.92,17.2,8.2,Prefer not to answer,nan,nan,nan,nan,,nan,nan,nan,No,tennis weightlifting  ,admin,nan
+P485,3_2025,Yes,40,Female,Right,162.56,80.55,355.64,79.92,17.5,9,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,Work on computer,Director of marketing and communications,nan
+P486,12_2023,Yes,40,Female,Right,182.88,68.85,403.15,84.36,20,8.2,"Hispanic, Latino, or Spanish;White",nan,nan,Spanish,nan,,None of these fully describe me,nan,nan,osteoarthritis,Volleyball,Program Manager  Licensed Mental Health Counselor,nan
+P487,1_2023,No,41,Male,Right,180.34,99,369.41,111,19.1,9.1,"Hispanic, Latino, or Spanish",nan,nan,Prefer not to answer,nan,,nan,nan,nan,hand or arm pain,biking ride  ,scientist research ,"Brazilian,  fractured distal radial and ulrna bones"
+P488,nan,No,41,Male,Right,190.5,101.25,678.43,168.72,20.9,10,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,cell phone,nan,nan
+P489,8_2022,Yes,41,Male,Right,170.18,80.1,360.53,91.02,17.3,8.5,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,Recreational tennis,Faculty ,nan
+P490,3_2025,Yes,41,Male,Right,170.18,72,488.4,106.56,17.5,9.3,Asian,Asian Indian,nan,nan,nan,,nan,nan,Vitamin D deficiency,No,"tennis, weight lifting   ",computer engineering ,nan
+P491,6_2022,No,41,Female,Left,175.26,123.75,237.98,86.58,18.7,9,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,"Typing,writing, cooking, gripping objects",Teacher,nan
+P492,8_2022,No,41,Male,Right,182.88,77.4,525.25,88.8,19.8,9.6,White,nan,nan,nan,nan,,English;German,nan,nan,osteoarthritis,Weightlifting ,Professor ,nan
+P493,1_2024,Yes,41,Female,Right,175.26,77.4,417.36,95.46,18.5,8.3,White,nan,nan,nan,nan,,English,nan,nan,No,Wildlife Rescue,Data entry ,nan
+P494,12_2023,Yes,41,Male,Right,185.42,85.5,534.13,124.32,20.9,9.6,White,nan,nan,nan,nan,,German;Norwegian,nan,nan,No,"baseball, computer typing, tennis",consultant,nan
+P495,1_2023,No,42,Female,Right,160.02,99,288.16,93.24,18.5,8,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,Gastric surgery,No,nan,Librarian ,nan
+P496,8_2022,Yes,42,Male,Right,185.42,93.15,409.37,111,20,9,White,nan,nan,nan,nan,,Italian,nan,nan,No,nan,Professor ,nan
+P497,3_2025,Yes,42,Female,Right,162.56,61.2,326.78,75.48,18.3,8.4,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,no,extension professor in past  from last 4 years cworking on computers as BA,nan
+P498,8_2022,Yes,42,Female,Right,165.1,58.5,168.72,57.72,18.5,8,Asian,Korean,nan,nan,nan,,nan,nan,nan,No,Tennis piano,Professor,N0
+P499,9_2023,Yes,42,Male,Right,185.42,87.75,655.79,133.2,21.5,9.5,White,nan,nan,nan,nan,,English,nan,nan,No,soccer tennis,attorney,nan
+P500,11_2023,No,42,Female,Right,152.4,59.4,299.7,57.72,15.3,8,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,gymming   ,postdoc Associate ,nan
+P501,8_2022,Yes,42,Male,Left,190.5,87.75,584.3,119.88,19.6,9.5,White,nan,nan,nan,nan,,English;German,nan,nan,No,DIY projects,"Applications engineer, production equipment technician, electronics technician",nan
+P502,8_2022,Yes,43,Male,Right,190.5,82.35,702.41,159.84,22,10,White,nan,nan,nan,nan,,German;Polish,nan,nan,No,"Origami, typing (work, etc)","Professor, Engineer ",nan
+P503,9_2023,No,43,Female,Right,162.56,50.4,241.54,93.24,18,9,"Black, African American, or African",nan,African American;Prefer not to answer,nan,nan,,nan,nan,nan,nan,nan,nan,nan
+P504,8_2022,Yes,43,Female,Right,168.9862,57.5415,338.33,75.48,17.5,8.4,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,nan,Previously dentist  Currently university professor,nan
+P505,1_2024,Yes,43,Male,Right,185.42,110.25,523.48,115.44,19.6,9.5,White,nan,nan,nan,nan,,German;Irish;Polish;Scottish,nan,nan,No,racquetball ,IT Director,nan
+P506,3_2025,Yes,43,Female,Right,160.02,85.5,426.68,93.24,16.8,8.1,White,nan,nan,nan,nan,,Prefer not to answer,nan,nan,osteoporosis,working out,athletic trainer   personal trainer,nan
+P507,2_2023,Yes,44,Female,Right,165.1,153,299.26,115.44,18,7.5,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,Calcium deficiency,No,nan,nan,nan
+P508,1_2024,Yes,44,Female,Right,160.02,58.5,269.06,84.36,16.8,7.5,White,nan,nan,nan,nan,,not listed;Irish;Polish,nan,nan,osteoporosis;hand or arm pain,nan,Nurse,nan
+P509,8_2022,Yes,44,Male,Right,170.18,94.05,607.84,115.44,20,9.5,"Hispanic, Latino, or Spanish;White",nan,nan,Cuban;None of these fully describe me,nan,,not listed,nan,Diabetes,No,Krav Maga? Home improvement? ,Scientific program manager. Biomechanics researcher.,nan
+P510,8_2022,Yes,44,Male,Right,172.72,72,471.53,117.66,18.5,8.5,"Black, African American, or African;White",nan,Caribbean;Jamaican,nan,nan,,French,nan,nan,No,Saxophone,Professor,nan
+P511,8_2022,Yes,44,Female,Right,154.94,69.75,378.29,88.8,16,18.5,"Hispanic, Latino, or Spanish;White",nan,nan,Mexican or Mexican American,nan,,Polish,nan,nan,No,Tennis,Associate professor,nan
+P512,8_2022,Yes,44,Female,Right,154.94,65.7,284.6,66.6,17,8.5,"Hispanic, Latino, or Spanish;White",nan,nan,Panamanian,nan,,English;French;German;Scottish,nan,nan,osteoporosis,nan,Professor,nan
+P513,11_2023,Yes,44,Male,Right,180.34,83.25,518.15,111,20.5,9.8,White,nan,nan,nan,nan,,English;German;Irish;Polish,nan,nan,No,golf,professor,nan
+P514,8_2022,Yes,44,Female,Left,157.48,48.6,307.25,53.28,17,7.6,White,nan,nan,nan,nan,,English;Irish;Scottish,nan,nan,No,nan,College professor,"Ambidextrous. Write and do fine motor tasks mostly with left hand but do a lot of gross motor tasks with right hand, like hair brushing, teeth brushing, throwing a ball, etc."
+P515,3_2025,No,45,Male,Right,185.42,85.5,582.53,164.28,17.4,9.4,White,nan,nan,nan,nan,,English,nan,Rheumatoid arthritis,No,biking,it,nan
+P516,11_2023,Yes,45,Female,Right,167.64,74.25,279.28,84.36,18.6,8,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,"weightlifting, typing",professor,nan
+P517,8_2022,Yes,45,Male,Right,187.96,99,505.72,104.34,18.5,9.5,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,Guitar ,Science,nan
+P518,2_2023,No,46,Male,Right,182.88,63.9,354.31,88.8,18,8,White,nan,nan,nan,nan,,Irish,nan,nan,No,"drawing, tennis, cheerleading",Supermarket,nan
+P519,11_2023,No,46,Female,Right,160.02,65.25,190.92,55.5,15.5,8.2,"Hispanic, Latino, or Spanish",nan,nan,Cuban,nan,,nan,nan,nan,hand or arm pain,Pipetting ,Lab manager,nan
+P520,3_2025,No,46,Female,Right,154.94,53.1,289.04,66.6,16.5,7,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,No,nan,nan,nan
+P521,8_2022,Yes,47,Female,Right,160.02,99,303.7,66.6,19,8.5,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,Osteoarthritis,No,nan,Professor ,nan
+P522,1_2024,Yes,47,Female,Right,160.02,54,250.42,62.16,16.8,8,White,nan,nan,nan,nan,,Prefer not to answer,nan,nan,osteoporosis;osteoarthritis,nan,RN,nan
+P523,1_2024,Yes,47,Female,Right,149.86,99,304.58,62.16,17,8.2,"Hispanic, Latino, or Spanish",nan,nan,Puerto Rican,nan,,nan,nan,Diabetes,No,Writing ,Administrative assistant II,"carpal tunnel, nerve tunnels"
+P524,nan,No,47,Female,Right,160.02,117.9,297.04,73.26,15.7,8.5,White,nan,nan,nan,nan,,Dutch;French;German;Irish;Scottish,nan,nan,hand or arm pain,"phone, computer",nan,nan
+P525,11_2023,No,47,Male,Right,180.34,99,428.46,93.24,18.6,9.4,Asian,Chinese,nan,nan,nan,,nan,nan,nan,No,"tennis, roller hockey, guitar, typing, writing, cooking",academic advisor,nan
+P526,nan,No,48,Male,Right,177.8,83.25,561.66,106.56,20,10,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,Hvac tech,Hvac tech,nan
+P527,1_2023,Yes,48,Female,Right,172.72,74.25,284.16,66.6,18.5,8.3,White,nan,nan,nan,nan,,Russian,nan,nan,No,computer,Research,nan
+P528,8_2022,Yes,48,Male,Right,177.8,92.25,445.33,97.68,20.5,10,Asian,Asian Indian,nan,nan,nan,,nan,nan,nan,osteoporosis;osteoarthritis;hand or arm pain,"Piano, saxophone, basketball","Biomechanist, professor",nan
+P529,1_2023,No,48,Male,Right,172.72,45,381.4,84.36,18.8,8.5,White,nan,nan,nan,nan,,English,nan,nan,No,bowling and writing ,nan,unsure of weight
+P530,3_2025,No,49,Male,Right,167.64,80.1,422.24,95.46,18.2,8.8,White,nan,nan,nan,nan,,English,nan,nan,osteoarthritis,baseball,white collar office worker,nan
+P531,1_2023,No,49,Male,Right,175.26,67.5,404.04,84.36,19.5,9.5,White,nan,nan,nan,nan,,English,nan,nan,No,nan,"system administrator, cashier",nan
+P532,3_2025,Yes,49,Male,Right,182.88,114.75,616.27,113.22,21,11,White,nan,nan,nan,nan,,English;German,nan,nan,osteoarthritis,nan,nan,nan
+P533,8_2022,Yes,49,Male,Right,187.96,126,642.91,133.2,21,10.5,White,nan,nan,nan,nan,,English,nan,nan,No,Flyfishing,Sales,nan
+P534,1_2024,No,50,Female,Right,175.26,65.7,273.06,75.48,18.4,7.9,White,nan,nan,nan,nan,,English,nan,nan,No,nan,Fiscal Assistant 2,nan
+P535,1_2024,Yes,50,Female,Left,149.86,65.25,220.67,79.92,15.4,7.5,White,nan,nan,nan,nan,,English,nan,nan,No,work keyboard,Support Tech,nan
+P536,9_2023,Yes,50,Female,Right,154.94,49.05,309.91,82.14,17,8,White,nan,nan,nan,nan,,Italian,nan,nan,hand or arm pain,nan,nan,nan
+P537,1_2023,Yes,50,Female,Right,162.56,69.75,305.47,79.92,17,8.4,White,nan,nan,nan,nan,,English,nan,nan,No,nan,"Management,  stat at home mom",nan
+P538,1_2024,Yes,50,Female,Right,170.18,61.2,343.66,86.58,17.7,8.4,White,nan,nan,nan,nan,,English;French;German,nan,Vitamin D deficiency,osteoarthritis,nan,RN  APRN  County Commissioner  Office Manager  ,"minor trigger finger digits 4 and 5, bilateral "
+P539,9_2023,Yes,51,Female,Right,177.8,95.85,343.66,97.68,18.5,8.9,White,nan,nan,nan,nan,,Polish,nan,nan,osteoporosis;osteoarthritis,Tennis,Lawyer ,nan
+P540,11_2022,No,51,Female,Right,149.86,108,218.45,88.8,19.2,8.5,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,nan,home health aide,nan
+P541,3_2025,No,51,Female,Right,149.86,56.25,201.58,64.38,15,7.5,"Hispanic, Latino, or Spanish",nan,nan,Peruvian,nan,,nan,nan,Rheumatoid arthritis,hand or arm pain,"gardening, traveling and baking ",analyst,nan
+P542,9_2023,No,51,Male,Right,177.8,86.4,509.27,115.44,18.2,9,White,nan,nan,nan,nan,,English;German;Irish,nan,nan,No,drums,veterinarian,"right middle finger trigger finger, ligament tear in wrist "
+P543,nan,No,51,Female,Right,175.26,81,288.6,79.92,19,8.5,White,nan,nan,nan,nan,,English,nan,nan,No,nan,Accounting,nan
+P544,1_2023,Yes,51,Female,Right,160.02,56.7,199.8,48.84,16.5,7.5,White,nan,nan,nan,nan,,English,nan,Gastric surgery,osteoarthritis;hand or arm pain,reading fish ride bike,unemployed,nan
+P545,8_2022,Yes,51,Male,Right,177.8,67.5,532.36,111,21,9,White,nan,nan,nan,nan,,English,nan,nan,No,Guitar,Professor,nan
+P546,11_2023,No,52,Female,Right,162.56,81,306.8,84.36,17,7.5,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,osteoporosis,nan,marketing,nan
+P547,11_2023,Yes,52,Female,Right,162.56,92.25,358.75,59.94,17.4,9,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,nan,academics,nan
+P548,1_2024,Yes,52,Female,Right,170.18,99,406.26,115.44,18.9,8.5,"Black, African American, or African",nan,African American;Caribbean,nan,nan,,nan,nan,nan,No,nan,Adm. Assistant ,nan
+P549,12_2023,Yes,53,Male,Right,173.99,76.5,500.83,119.88,19.7,9.9,White,nan,nan,nan,nan,,English,nan,nan,No,Disc Golf,nan,trigger finger
+P550,12_2023,Yes,53,Female,Right,162.56,74.25,229.55,71.04,18.2,7.8,"Hispanic, Latino, or Spanish",nan,nan,Peruvian,nan,,nan,nan,nan,hand or arm pain,Gardening,U.S. Navy Officer,"Tennis, yoga, running. "
+P551,1_2024,Yes,53,Female,Right,157.48,108,350.76,75.48,17.5,8.4,White,nan,nan,nan,nan,,Irish;Scottish,nan,nan,No,nan,"RN, Bank teller, Realtor, owner of building supply company, Sales and Marketing Manager, Landscaper",nan
+P552,9_2023,Yes,53,Female,Right,157.48,69.75,229.99,66.6,17,8,"Hispanic, Latino, or Spanish",nan,nan,Dominican,nan,,nan,nan,nan,No,nan,nan,nan
+P553,9_2023,No,53,Female,Right,170.18,62.1,304.58,91.02,18.1,7.9,"Hispanic, Latino, or Spanish;White",nan,nan,Cuban,nan,,English,nan,nan,No,"sports, ride bike, house chores, ",teacher,nan
+P554,8_2022,Yes,53,Male,Right,180.34,87.3,569.65,106.56,21.5,10,White,nan,nan,nan,nan,,French;Irish,nan,Osteoarthritis,No,Hockey,Engineer ,Sprained wrist 3 weeks ago. Hyper extended playing hockey 
+P555,9_2023,Yes,54,Male,Right,175.26,68.4,474.64,71.04,18.6,9.5,"Hispanic, Latino, or Spanish",nan,nan,Cuban,nan,,nan,nan,nan,No,weightlifting ,teacher,nan
+P556,11_2023,No,54,Male,Right,170.18,70.2,432.9,97.68,19.1,9.4,"Hispanic, Latino, or Spanish",nan,nan,Puerto Rican,nan,,nan,nan,nan,osteoarthritis,basketball ,Research administrator,nan
+P557,1_2024,Yes,54,Male,Right,177.8,81,506.16,102.12,20.1,9.4,White,nan,nan,nan,nan,,English,nan,nan,No,nan,RN,nan
+P558,1_2023,Yes,54,Male,Right,149.86,94.5,344.1,99.9,18.7,9.1,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,Tai chi,health care ,"has carpal tunnel, family history of shoulder osteoarthritis and rotator cuff injuries "
+P559,1_2023,Yes,54,Male,Right,182.88,102.6,390.72,102.12,20.1,8.7,White,nan,nan,nan,nan,,English,nan,nan,No,nan,network supervisor ,nan
+P560,8_2022,No,55,Female,Right,165.1,69.75,241.09,62.16,17,8,White,nan,nan,nan,nan,,English,nan,nan,osteoporosis,Typing,Physical therapist,No
+P561,3_2025,Yes,55,Female,Right,167.64,89.55,314.8,71.04,17.7,8.6,White,nan,nan,nan,nan,,None of these fully describe me,nan,Diabetes;Gastric surgery,osteoporosis;osteoarthritis;hand or arm pain,boxing  yoga,ambulatory care operations fed govt,nan
+P562,8_2022,Yes,55,Male,Right,172.72,78.75,406.7,106.56,19,9,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,nan,PROFESSOR ,nan
+P563,12_2023,Yes,55,Female,Right,170.18,53.55,300.14,48.84,16.4,7.5,White,nan,nan,nan,nan,,Irish;Norwegian;None of these fully describe me,nan,Osteoporosis,osteoporosis,nan,teacher,nan
+P564,1_2024,No,56,Female,Right,157.48,63.9,274.39,66.6,17.1,8,White,nan,nan,nan,nan,,English,nan,Vitamin D deficiency,No,na,general services manager,nan
+P565,1_2024,Yes,56,Female,Left,165.1,72,284.16,79.92,18.2,8.2,White,nan,nan,nan,nan,,English;Irish,nan,nan,osteoporosis,"basketball, field hockey, hockey,golf, all racket sports, paddling","orthopedic technologist, swim Instructor And sports coach, health and safety coordinator, government operations consultant II",nan
+P566,1_2024,Yes,56,Female,Right,162.56,54,218,75.48,18,7,"Hispanic, Latino, or Spanish;White",nan,nan,Cuban;Spanish,nan,,None of these fully describe me,nan,nan,osteoporosis,cross stitch,"communications, human resources","osteopenia, hx of broken wrist"
+P567,12_2023,Yes,56,Male,Right,185.42,119.25,514.6,119.88,20.5,10.4,White,nan,nan,nan,nan,,English,nan,nan,No,nan,US Navy,nan
+P568,2_2023,Yes,57,Female,Right,162.56,65.25,303.25,75.48,17.8,7.2,White,nan,nan,nan,nan,,English;Scottish,nan,nan,osteoporosis;osteoarthritis,"guitar, cooking, computer",Library Branch Manager,nan
+P569,1_2024,Yes,57,Female,Left,139.7,58.05,241.09,57.72,19.2,7.7,"Hispanic, Latino, or Spanish",nan,nan,Colombian,nan,,nan,nan,Vitamin D deficiency,osteoporosis;osteoarthritis;hand or arm pain,nan,admin assistant ,osteopenia
+P570,7_2022,No,57,Male,Right,152.4,112.05,483.96,111,20.8,10,"Asian;Black, African American, or African;Middle Eastern or North African",Vietnamese,"African, not listed",nan,None of these fully describe me,,nan,nan,nan,No,"Writing poems and a book ,but that's it.","Security driving in a car.  Customer service, tech support in a call center.  Meat,seafood,deli dept. in supermarket,insurance company   Restaurant manager,cook  Cook at barbecue chain  Cook in state prison",nan
+P571,1_2024,Yes,57,Female,Right,157.48,71.1,198.91,75.48,18.6,7.5,White,nan,nan,nan,nan,,English,nan,nan,No,"racquetball, paddle boarding",Administration ,nan
+P572,12_2023,Yes,57,Female,Right,157.48,60.3,251.3,66.6,18.4,7.6,"Hispanic, Latino, or Spanish",nan,nan,Peruvian,nan,,nan,nan,Osteoporosis;Osteoarthritis,osteoporosis,"Tennis, computer use","Recreational therapist, substitute teacher, reading tutor",nan
+P573,12_2023,No,58,Female,Right,182.88,67.5,284.16,66.6,18.4,7.4,White,nan,nan,nan,nan,,English;French;Irish,nan,nan,osteoporosis;hand or arm pain,gardening ,Attorney ,nan
+P574,1_2024,Yes,58,Female,Left,161.29,60.75,186.92,41.07,17.4,7.6,White;Native American,nan,nan,nan,nan,,English,Cherokee,Osteoporosis,osteoporosis;hand or arm pain,nan,"teacher, secretary, accountant ",trigger thumb
+P575,1_2024,Yes,58,Female,Right,170.18,65.7,298.81,84.36,18.5,8,White,nan,nan,nan,nan,,Irish,nan,nan,osteoarthritis,"pianist, yoga,","Registered nurse, epidemiology",nan
+P576,nan,No,58,Female,Right,172.72,175.5,250.86,79.92,18,9,White,nan,nan,nan,nan,,Norwegian,nan,Diabetes;Rheumatoid arthritis,osteoarthritis;hand or arm pain,drawing,"accountant, tax preparer",kinda ambidextrous
+P577,3_2025,Yes,58,Female,Right,177.8,112.5,321.01,79.92,17.8,9.1,White,nan,nan,nan,nan,,German,nan,nan,No,nan,professor,nan
+P578,3_2025,Yes,58,Male,Right,182.88,112.5,488.84,66.6,18.7,9.7,White,nan,nan,nan,nan,,English;German,nan,nan,No,nan,software engineer,nan
+P579,nan,No,59,Female,Right,147.32,56.25,306.8,57.72,15,7.5,White,nan,nan,nan,nan,,Irish,nan,nan,osteoarthritis,gardening,retired RN,nan
+P580,1_2024,Yes,59,Female,Right,162.56,74.25,296.15,59.94,17,8.1,White,nan,nan,nan,nan,,English;French;German;Scottish,nan,nan,osteoarthritis,nan,RN,nan
+P581,1_2024,Yes,59,Female,Right,177.8,101.7,360.97,88.8,18.1,8.4,White,nan,nan,nan,nan,,English;Irish,nan,Osteoarthritis;Vitamin D deficiency,No,"motorcycle riding, stained glass.","purchasing manager  medical administrative assistant   stockroom attendant, auditor  hotel desk clerk  certified nursing assistant ",nan
+P582,12_2023,Yes,59,Male,Right,182.88,105.75,284.6,102.12,20.4,9.7,White,nan,nan,nan,nan,,English,nan,nan,No,nan,Engineer ,nan
+P583,8_2022,Yes,60,Male,Left,144.78,69.75,396.05,88.8,18,9,White,nan,nan,nan,nan,,Prefer not to answer,nan,nan,No,nan,Researcher,nan
+P584,3_2025,Yes,60,Male,Right,165.1,69.75,420.02,86.58,18.8,8.4,White,nan,nan,nan,nan,,English,nan,nan,No,Tennis racketball foodball,Professor ,nan
+P585,1_2023,Yes,60,Male,Right,172.72,85.5,307.69,93.24,18.3,9,White,nan,nan,nan,nan,,English;German;Irish;Scottish,nan,Gastric surgery,hand or arm pain,nan,nan,nan
+P586,2_2023,No,60,Female,Right,172.72,66.6,196.69,48.84,19,9,White,nan,nan,nan,nan,,English,nan,nan,No,nan,technology instructors ,previously broke 2 bones in hand long time ago
+P587,nan,No,60,Female,Left,172.72,60.75,244.64,59.94,17,7.9,White;Native American,nan,nan,nan,nan,,Irish;Scottish,Cherokee,nan,No,"computers, art, yardwork",construction,Described bilateral joint pain and swelling
+P588,2_2023,No,60,Male,Right,185.42,125.55,321.01,79.92,19,10,White,nan,nan,nan,nan,,Irish;Scottish,nan,Diabetes,hand or arm pain,"reading, walking, cooking","transport driver, security officer, service dispatcher, cashier, dishwasher ",nan
+P589,1_2024,No,61,Male,Right,177.8,63,437.78,106.56,20,9,Asian,Filipino,nan,nan,nan,,nan,nan,nan,No,tennis,facility service specialist,nan
+P590,9_2023,Yes,61,Female,Right,154.94,74.25,234.43,44.4,17.5,8,White,nan,nan,nan,nan,,Irish;Italian,nan,nan,No,nan,nan,nan
+P591,11_2023,Yes,61,Male,Left,149.86,80.1,455.1,93.24,18.6,8.9,White,nan,nan,nan,nan,,English,nan,nan,No,"exercise - pull ups, etc  ",professor,nan
+P592,nan,No,61,Male,Right,190.5,105.75,465.31,111,20,9.5,White,nan,nan,nan,nan,,English,nan,Diabetes,No,Golf Pro,Golf Professional,nan
+P593,11_2022,Yes,62,Female,Right,167.64,88.2,301.48,68.82,18.7,8,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,Osteoarthritis;Vitamin D deficiency;Calcium deficiency,osteoporosis;osteoarthritis,table tennis just a few weeks,retired college professor,nan
+P594,1_2024,Yes,62,Female,Right,137.16,56.25,99.01,38.85,14.1,6.9,White,nan,nan,nan,nan,,English,nan,Osteoporosis;Osteoarthritis;Rheumatoid arthritis,osteoporosis;osteoarthritis;hand or arm pain,Pickle Ball,Registered Nurse,Fused wrist and thumb
+P595,1_2023,Yes,62,Female,Right,162.56,55.8,215.78,71.04,16.5,8.5,White,nan,nan,nan,nan,,English,nan,Vitamin D deficiency,osteoarthritis,typing on computer ,media sales  travel writing,nan
+P596,nan,No,62,Male,Right,187.96,125.1,516.82,137.64,21,9.5,White;Native American,nan,nan,nan,nan,,None of these fully describe me,Sioux,Diabetes,No,nan,Truck Driver,nan
+P597,9_2023,No,62,Male,Right,187.96,101.25,403.15,99.9,21.9,10,White,nan,nan,nan,nan,,Italian,nan,nan,No,"golf, chainsaw",construction,Arthritis
+P598,1_2024,Yes,63,Male,Right,154.94,81,393.38,102.12,19,9.3,"Hispanic, Latino, or Spanish",nan,nan,Venezuelan,nan,,nan,nan,nan,No,"Tennis, whittling ",Programmer. Analyst,nan
+P599,1_2023,No,63,Male,Right,170.18,72,308.58,102.12,18.4,9,White,nan,nan,nan,nan,,French;Scottish,nan,Diabetes,No,nan,nan,nan
+P600,2_2023,No,63,Female,Right,170.18,95.85,180.26,68.82,19.7,8.5,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,Osteoarthritis,osteoporosis;osteoarthritis;hand or arm pain,nan,nan,nan
+P601,11_2022,Yes,63,Male,Right,190.5,128.25,441.78,53.28,19.5,8.7,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,hand or arm pain,nan,cook and brick layer,broke thumb twice
+P602,1_2023,Yes,63,Female,Right,152.4,47.7,269.06,53.28,17.5,8.5,White,nan,nan,nan,nan,,None of these fully describe me,nan,Osteoporosis;Malnutrition or malabsorption syndromes;Vitamin D deficiency;Rheumatoid arthritis,osteoarthritis,"many, many years ago.  With that said, everyday activities require hand strength, such as wringing water out of clothing and dish clothes. ","Registered Nurse, Home Education Teacher",nan
+P603,9_2023,No,63,Male,Right,172.72,96.75,540.79,128.76,20,10,White,nan,nan,nan,nan,,English;German;Polish;Russian,nan,nan,hand or arm pain,Bicycle riding Bicycle repairing,Is manufacturing sale support,nan
+P604,1_2023,No,63,Male,Right,175.26,126,261.52,53.28,16.5,9.8,White,nan,nan,nan,nan,,English,nan,Osteoarthritis;Diabetes,osteoarthritis,nan,securty,nan
+P605,1_2024,No,64,Female,Right,170.18,76.5,365.86,79.92,18,8.5,"Hispanic, Latino, or Spanish",nan,nan,Chilean,nan,,nan,nan,Osteoarthritis,osteoarthritis,Pickleball ,Administrative assistant ,nan
+P606,1_2024,Yes,64,Female,Right,162.56,103.5,219.78,66.6,16.6,7.4,White,nan,nan,nan,nan,,English,nan,Vitamin D deficiency;Gastric surgery,No,"crocheting, sewing",office computer work,nan
+P607,4_2022,No,64,Male,Right,177.8,90.45,18.2,26.64,19.5,8.2,White,nan,nan,nan,nan,,English,nan,Diabetes,No,nan,Operating room RN  (scrub & circulate),nan
+P608,10_2022,No,65,Male,Right,175.26,87.75,817.4,142.08,18.7,8.8,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,Drive bus daily ,Transportable ,nan
+P609,1_2024,Yes,65,Female,Right,160.02,78.75,184.7,66.6,16.2,7.6,White,nan,nan,nan,nan,,Irish;Scottish,nan,Osteoarthritis,osteoporosis;osteoarthritis,video games,RN,nan
+P610,7_1957,Yes,65,Female,Right,165.1,69.75,173.6,55.5,17,8.5,White,nan,nan,nan,nan,,None of these fully describe me,nan,Osteoporosis;Osteoarthritis;Vitamin D deficiency,osteoporosis;osteoarthritis;hand or arm pain,"kayaking, bike ridingRN",nan,"pin in shoulder, broke metacarpals 1,2, and 3."
+P611,1_2023,Yes,65,Female,Right,167.64,67.5,344.99,79.92,18.3,7,White,nan,nan,nan,nan,,English;German,nan,nan,hand or arm pain,"house cleaning , yard work",retired,nan
+P612,1_2023,Yes,65,Female,Right,162.56,72,369.85,84.36,18,8.5,"Hispanic, Latino, or Spanish",nan,nan,Colombian,nan,,nan,nan,nan,No,reading and teaching ,pool monitor  and retired CDL Driver,nan
+P613,10_2022,Yes,65,Male,Right,177.8,102.15,413.36,117.22,21.5,8,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,nan,No,"weight lighting, mechanic",computer analyst,stiff hands and pointer finger stiffness
+P614,1_2024,Yes,66,Male,Right,182.88,81,517.7,137.64,19.1,8.5,White,nan,nan,nan,nan,,English,nan,Osteoarthritis,osteoarthritis;hand or arm pain,computer  clinical procedures,nurse,nan
+P615,1_2024,No,66,Female,Right,137.16,70.65,240.65,48.84,18.3,8,White,nan,nan,nan,nan,,English,nan,nan,osteoarthritis,nan,Epidemiology ,Missing portion of distal thumb
+P616,nan,No,66,Male,Right,182.88,92.25,429.79,99.9,18.8,9.5,White,nan,nan,nan,nan,,French,nan,nan,No,"fishing, woodworker",woods workers,nan
+P617,1_2023,Yes,66,Female,Right,154.305,87.75,163.84,71.04,18,7.5,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,Diabetes,No,beading,Sr. Library Specualist,nan
+P618,11_2022,Yes,66,Female,Right,152.4,46.8,173.16,53.28,14.5,7.5,Asian,Chinese,nan,nan,nan,,nan,nan,Osteoarthritis,osteoporosis,nan,care taker,nan
+P619,8_2022,Yes,66,Female,Right,160.02,62.1,355.64,79.92,17.5,7.2,White,nan,nan,nan,nan,,English;German;Irish;Scottish,nan,nan,osteoporosis;osteoarthritis,"Piano , violin, sculpture, gardening,","Artist, sculptor,  teacher, office work",nan
+P620,11_2022,Yes,66,Female,Right,165.1,146.25,89.69,28.86,17.5,8.5,Prefer not to answer,nan,nan,nan,nan,,nan,nan,Gastric surgery,osteoarthritis,"guitar,crochet, whittling, road bike,work with needles ","RN, almost 30 years",nan
+P621,1_2023,Yes,67,Female,Right,175.26,74.25,180.71,44.4,18.5,7.5,White,nan,nan,nan,nan,,French,nan,nan,osteoporosis,pickleball  cycling  sewing,"Library Media Specialist, teacher, instructional technology",nan
+P622,nan,No,67,Female,Right,160.02,89.1,182.48,48.84,15,7.5,"Hispanic, Latino, or Spanish",nan,nan,None of these fully describe me,nan,,nan,nan,Osteoarthritis,osteoarthritis,aquaclasses,"retired, clerical work, Apperal chain employee",nan
+P623,nan,No,68,Female,Right,152.4,47.7,131.87,48.84,16.1,7.5,White,nan,nan,nan,nan,,Irish,nan,Osteoarthritis,osteoarthritis,yardwork,"secretarial, desk type jobs",nan
+P624,1_2023,Yes,68,Female,Right,162.56,67.5,229.1,57.72,17.4,8.2,White,nan,nan,nan,nan,,Polish,nan,Osteoarthritis;Vitamin D deficiency,osteoarthritis,"Pickleball , painting",claims adjuster,had injection that morning to help scar tissue of ganglian cyst that was removed in December 
+P625,1_2023,Yes,68,Female,Right,149.86,76.5,291.26,73.26,19.6,8.8,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,Osteoarthritis;Gastric surgery,osteoarthritis;hand or arm pain,exercises and walking,retired,nan
+P626,8_2022,Yes,68,Female,Right,165.1,58.5,304.58,84.36,18,8.1,White,nan,nan,nan,nan,,Irish;Scottish,nan,nan,No,"Gardening, pickleball",Professor emerita physical therapy and rehabilitation science,nan
+P627,12_2023,No,68,Female,Right,165.1,53.1,288.16,66.6,18.5,7.5,White,nan,nan,nan,nan,,English,nan,nan,No,nan,none,nan
+P628,12_2023,No,69,Male,Right,177.8,78.75,498.17,97.68,19.6,9.3,White,nan,nan,nan,nan,,English;Irish,nan,nan,No,nan,retired,nan
+P629,1522-01-01,Yes,69,Male,Right,186.69,83.25,196.69,71.04,19.5,8.5,Native American,nan,nan,nan,nan,,nan,Iroquois,Osteoarthritis,osteoarthritis,nan, CUSTODIALWORKERKITCHEN,nan
+P630,11_2022,Yes,69,Female,Right,165.1,54,188.7,44.4,18.2,8,White,nan,nan,nan,nan,,English,nan,nan,osteoarthritis,"gardening, sew, build, refinish furniture, cook","RN, church secretary, stay at home mom",nan
+P631,1_2023,Yes,69,Female,Right,175.26,61.2,236.21,71.04,20.1,7.9,White,nan,nan,nan,nan,,English,nan,Osteoarthritis,osteoporosis,Tennis,School helper in classroom,osteopenia
+P632,11_2022,Yes,69,Female,Right,171.45,58.5,212.23,44.4,19,7.5,White,nan,nan,nan,nan,,English,nan,Osteoporosis,osteoporosis,"calisthenics,  cooking, reading, ",retired RN,nan
+P633,3_2025,No,69,Female,Right,160.02,87.75,245.98,84.36,18.7,8.9,White,nan,nan,nan,nan,,not listed;Polish;Russian,nan,nan,No,quilting sewing knitting GARDENING TODDLER CARE COOKING BAKING INDEPENDANt life ,wife mother insurance underwriter MATH TEACHER MATH TUTOR INSURANCE ACCOUNTing ,nan
+P634,3_2025,Yes,69,Intersex,Right,165.1,54.45,231.32,68.82,17.6,7.3,White,nan,nan,nan,nan,,German,nan,nan,No,"pickleball, rock climbing",technical project manager,nan
+P635,3_2025,Yes,70,Male,Right,180.34,90.45,441.34,93.24,19,9.2,White,nan,nan,nan,nan,,English;Irish,nan,nan,No,Pickleball,Retired,nan
+P636,11_2022,Yes,71,Female,Right,175.26,78.75,288.16,66.6,19.4,8.8,White,nan,nan,nan,nan,,English;Irish;Norwegian,nan,nan,hand or arm pain,"jungle, bike bounce a ball ","life guard, swim teacher, baby sitter, waitress,teacher h.s. math, physical therapist, business associate manager",osteopenia
+P637,1_2023,Yes,71,Female,Right,162.56,59.4,256.19,57.72,16.5,7,White,nan,nan,nan,nan,,German,nan,Osteoarthritis,osteoarthritis;hand or arm pain,"golf, bowling, tennis",homemaker,nan
+P638,2_2023,Yes,71,Female,Right,162.56,83.25,242.87,71.04,19,8.5,"Black, African American, or African",nan,African American,nan,nan,,nan,nan,Diabetes,hand or arm pain,nan,caregiver,nan
+P639,8_2022,Yes,72,Male,Right,162.56,58.5,325.45,73.26,19,8.5,Asian,Asian Indian,nan,nan,nan,,nan,nan,Diabetes,No,Yoga,Professor,nan
+P640,1_2023,Yes,72,Male,Right,172.72,76.5,446.22,79.92,20,10.5,White,nan,nan,nan,nan,,Italian;Polish,nan,nan,hand or arm pain,weight training,retired,nan
+P641,9_2023,Yes,72,Female,Right,160.02,66.6,259.74,57.72,18.9,9,White,nan,nan,nan,nan,,German;Polish,nan,nan,No,golfing biking ,CPA,nan
+P642,1_2024,No,72,Female,Left,162.56,68.4,208.24,37.74,17.8,7.9,White,nan,nan,nan,nan,,Irish,nan,Osteoporosis,osteoporosis,walking reading swimming,RN,nan
+P643,11_2022,No,72,Male,Right,172.72,74.25,390.72,71.93,18.8,9.5,White,nan,nan,nan,nan,,English;Irish,nan,Osteoarthritis,osteoporosis;osteoarthritis;hand or arm pain,"video games, wood working, carpentry",RN,arthritis
+P644,2_2023,No,72,Female,Right,162.56,68.4,193.58,53.28,17.5,8,White,nan,nan,nan,nan,,None of these fully describe me,nan,Vitamin D deficiency,osteoarthritis,knittong,retired RN,"bilateral carpal tunnel repair, surgical repair of fracture right wrist lower arm "
+P645,9_2023,Yes,73,Male,Right,180.34,92.25,316.57,79.92,21,10,White,nan,nan,nan,nan,,German,nan,nan,No,nan,nan,nan
+P646,11_2022,Yes,73,Female,Right,157.48,70.2,188.7,53.28,17.3,8.5,Prefer not to answer,nan,nan,nan,nan,,nan,nan,Diabetes,No,none,retired,nan
+P647,nan,No,73,Female,Left,170.18,49.5,261.52,66.6,19.4,7.5,White,nan,nan,nan,nan,,English;Irish;Scottish,nan,Osteoporosis;Osteoarthritis,osteoporosis;osteoarthritis;hand or arm pain,nan,Bank employee  bookkeeper  attorney  volunteer,nan
+P648,9_2023,No,73,Prefer not to answer,Right,177.8,83.25,371.63,84.36,20,9.5,Prefer not to answer,nan,nan,nan,nan,,nan,nan,Osteoarthritis,osteoarthritis,nan,nan,nan
+P649,11_2022,No,74,Male,Right,165.1,74.25,298.81,82.14,18,9.2,White,nan,nan,nan,nan,,English,nan,nan,No,piano/organ,retired,carpet tunnel sydrome
+P650,1_2023,Yes,74,Female,Right,160.02,54,219.78,57.72,17.3,8,White,nan,nan,nan,nan,,English,nan,nan,hand or arm pain,"painting, stained glass",science librarian,nan
+P651,1_2023,Yes,74,Male,Right,185.42,72.45,519.04,91.02,19.1,9.6,White,nan,nan,nan,nan,,not listed,nan,nan,osteoarthritis,stained glass  golf  trumpet  ,scientist,nan
+P652,11_2022,Yes,74,Intersex,Right,162.56,89.1,198.91,39.96,18.5,8.7,White,nan,nan,nan,nan,,English;French;Irish;Scottish,nan,Diabetes,osteoporosis;osteoarthritis,"crafts,   sewing    ",accountant  CNA                ,nan
+P653,1_2023,Yes,74,Female,Right,162.56,103.5,215.34,66.6,18.3,8.4,White,nan,nan,nan,nan,,not listed;Polish;None of these fully describe me,nan,nan,No,no,Realtor  teacher  home renovations,nan
+P654,nan,No,75,Female,Right,170.18,124.65,229.1,62.16,18.6,8.5,White,nan,nan,nan,nan,,Dutch;English;French;German;Irish;None of these fully describe me,nan,Osteoporosis;Diabetes;Aneroxia nervosa;Chronic liver disease;Vitamin D deficiency;Calcium deficiency;Gastric surgery,osteoarthritis;hand or arm pain,"floristry, gardening, crafts",nan,nan
+P655,11_2022,Yes,75,Male,Right,172.72,74.25,424.46,124.32,18.7,9,White,nan,nan,nan,nan,,Scottish,nan,nan,osteoarthritis,rracquetball,engineer,nan
+P656,11_2022,No,75,Male,Right,167.64,91.8,408.04,95.46,21.5,9.5,White,nan,nan,nan,nan,,English,nan,Rheumatoid arthritis,hand or arm pain,none ,nan,slight tremor in dominant hand
+P657,nan,No,75,Male,Right,172.72,86.4,479.96,88.8,18.6,9,White,nan,nan,nan,nan,,French,nan,nan,No,classical guitar player,welder,nan
+P658,11_2022,Yes,75,Male,Right,175.26,81,408.92,88.8,17.5,9,White,nan,nan,nan,nan,,English,nan,Diabetes,hand or arm pain,"Fishing, woodwork.","Soldier, Construction.",nan
+P659,nan,No,75,Female,Right,157.48,49.5,169.16,48.84,16.8,9.5,Asian,Filipino,nan,nan,nan,,nan,nan,nan,No,nan,"Retired, R.N., In restaurant business for 30 yrs. certified food manager",nan
+P660,nan,No,76,Female,Right,170.18,54.9,214.9,95.46,17.2,7.8,White;Native American,nan,nan,nan,nan,,German;Irish,Prefer not to answer,Osteoarthritis;Diabetes;Gastric surgery,osteoarthritis;hand or arm pain,"crochet, sew, garden, sports, cheerleader",nan,nan
+P661,11_2022,Yes,76,Male,Right,172.72,83.25,282.38,62.16,19,7.5,"Hispanic, Latino, or Spanish",nan,nan,None of these fully describe me,nan,,nan,nan,nan,No,"reading, walking          ","prison chaplain, airline reservation trainer                      ",nan
+P662,nan,No,76,Male,Right,167.64,0,249.97,66.6,18,9.5,White,nan,nan,nan,nan,,Prefer not to answer,nan,nan,No,nan,"Carpenter, electrician",nan
+P663,2_2023,Yes,76,Female,Right,162.56,45,182.04,46.62,18.5,7.5,White,nan,nan,nan,nan,,English,nan,nan,osteoarthritis,watercolor painting,"physical therapist, college professor",nan
+P664,1_2023,No,77,Female,Right,170.18,55.35,174.05,42.18,19.6,7.8,White,nan,nan,nan,nan,,English;Irish,nan,nan,No,"sewing, gardening, quilting",Teacher,nan
+P665,nan,No,77,Female,Left,165.1,63,148.3,14.21,18.3,8.3,White;Native American,nan,nan,nan,nan,,None of these fully describe me,Choctaw,Osteoarthritis,osteoarthritis,"crocheting, knitting, quilting, sewing, crafts","Retired, accounting, CNA",nan
+P666,nan,No,78,Female,Right,157.48,112.5,310.8,55.5,17.5,8.4,White,nan,nan,nan,nan,,German;Irish;Norwegian,nan,nan,nan,"Pokemon Go, Cornhole, shuffle board, holding music, lego building, bicycling","retired, architectural drafting, keyboarding",Diabetic neuropathy
+P667,nan,No,78,Male,Right,182.88,84.6,280.61,84.36,19,10.5,White,nan,nan,nan,nan,,German;None of these fully describe me,nan,nan,osteoarthritis;hand or arm pain,Gardening,agricultural chemist,nan
+P668,nan,No,78,Female,Right,154.94,73.8,235.32,48.84,18.2,8.1,White,nan,nan,nan,nan,,None of these fully describe me,nan,Osteoporosis,nan,"tennis, painting","bankworker, teacher",nan
+P669,11_2022,Yes,79,Female,Right,157.48,68.4,180.26,39.96,16,8,White,nan,nan,nan,nan,,English,nan,Vitamin D deficiency,osteoporosis,nan,nurse,Osteopenia 
+P670,2_2023,No,80,Female,Right,160.02,85.5,213.56,48.84,19.5,8.5,White,nan,nan,nan,nan,,English,nan,Vitamin D deficiency;Calcium deficiency,osteoporosis;osteoarthritis;hand or arm pain,"writing, cooking ","registered nurse ,all patient care , raising family played clarinet",nan
+P671,11_2022,Yes,80,Female,Right,152.4,70.2,172.72,48.84,15,8,White,nan,nan,nan,nan,,English,nan,Osteoporosis,osteoporosis,nan,deli clerk,"trigger finger, cmc osteoarthritis, recovered stroke on non-dominant side"
+P672,2_2023,Yes,80,Female,Right,162.56,53.1,137.2,55.5,17,7.5,White,nan,nan,nan,nan,,English,nan,Vitamin D deficiency,osteoarthritis,"playing guitar, piano, knitting, sewing ","school psychologist,  teacher",nan
+P673,11_2022,Yes,80,Female,Right,167.64,76.5,270.4,51.06,18,8.5,nan,nan,nan,nan,nan,,nan,nan,Osteoporosis;Osteoarthritis,osteoporosis;osteoarthritis,"sewing,knitting,crocheting",elementary teacher,nan
+P674,nan,No,80,Female,Right,170.18,59.85,203.8,48.84,17,7,White,nan,nan,nan,nan,,nan,nan,nan,No,"crochet, knitting, swimming",Bank manager,nan
+P675,nan,No,81,Male,Left,165.1,77.4,252.64,62.16,19.5,10,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,nan,"tennis, table tennis","expert witness, realtor, writer","Subject claims bi-dextrous. Grip from right hand was 65.9, pinch from right hand 20."
+P676,11_2022,Yes,81,Female,Right,160.02,50.85,246.42,48.84,18,8,White,nan,nan,nan,nan,,Irish,nan,Osteoporosis;Osteoarthritis,osteoporosis;osteoarthritis;hand or arm pain,"gardening, golf","currently retired, airline Staff Assistant to Medical Director,  staff assistant Renal Transplant",nan
+P677,nan,No,82,Female,Right,167.64,70.65,226.44,44.4,19,9,"Black, African American, or African;Native American",nan,African American,nan,nan,,nan,None of these fully describe me,nan,hand or arm pain,maidwork,maidwork,nan
+P678,11_2022,Yes,82,Male,Right,162.56,63,261.96,66.6,20.1,8.4,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,nan,professor of biology,nan
+P679,2_2023,Yes,82,Male,Right,177.8,76.5,202.46,44.4,19,9,White,nan,nan,nan,nan,,English,nan,nan,No,golf w a liking bridge,engineering managemdnt,salon patch for possible cmc oa
+P680,2_2023,Yes,82,Female,Right,157.48,60.75,109.22,48.84,16.2,7.8,White,nan,nan,nan,nan,,English,nan,Osteoarthritis,osteoarthritis;hand or arm pain,"tennis, pickleball, crochet, video games ",pharmacist,nan
+P681,nan,No,82,Female,Right,162.56,72,220.67,62.16,19.3,7.5,White,nan,nan,nan,nan,,Irish,nan,Osteoporosis;Osteoarthritis,osteoporosis;osteoarthritis;hand or arm pain,nan,nan,nan
+P682,11_2022,Yes,83,Male,Right,175.26,75.6,243.76,62.16,19.5,8,White,nan,nan,nan,nan,,English,nan,Osteoarthritis,osteoarthritis;hand or arm pain,"gardening, carpentry",retired,nan
+P683,11_2022,Yes,84,Male,Left,175.26,63,391.61,51.06,19.9,9.5,White,nan,nan,nan,nan,,English;Irish;Scottish,nan,nan,No,strength training cardio c  by,health and wellness coach,nan
+P684,1_2023,No,84,Male,Right,182.88,83.25,284.6,71.04,19,10,White,nan,nan,nan,nan,,Prefer not to answer,nan,nan,No,g0lf,Aut0 dealer,nan
+P685,nan,No,84,Male,Right,177.8,63,271.73,66.6,19,8.2,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,Write,Physician (Nuerology),nan
+P686,nan,No,85,Male,Left,170.18,81,266.4,66.6,18,8.2,White,nan,nan,nan,nan,,English,nan,Diabetes,No,computer,"Army Officer, Middle Management",nan
+P687,nan,No,86,Male,Right,187.96,78.75,272.62,71.04,20.2,8.5,White,nan,nan,nan,nan,,not listed,nan,nan,No,"piano, driving, computer key board","retired, research chemist",nan
+P688,2_2023,Yes,87,Female,Right,165.1,58.5,253.08,37.74,18,7.5,White,nan,nan,nan,nan,,English;German;Scottish,nan,nan,osteoporosis,"boxing, ",RETIRED ,osteopenia
+P689,nan,No,87,Female,Right,177.8,99,204.68,48.84,19.7,9.5,White,nan,nan,nan,nan,,English;Scottish,nan,nan,No,"Piano, violin, taught violin for 62 years","Retired, taught music",Fell off horse and broke middle finger when young
+P690,nan,No,87,Female,Right,163.83,56.25,141.64,31.08,18,8.5,White,nan,nan,nan,nan,,English;German,nan,nan,No,"I can no longer paint, sew, or pottery","ceramics teacher, illustrator",nan
+P691,nan,No,87,Female,Right,157.48,51.75,204.68,54.17,16,7.6,"Hispanic, Latino, or Spanish",nan,nan,nan,nan,,nan,nan,nan,nan,nan,nan,nan
+P692,11_2022,No,87,Female,Right,170.18,60.75,174.49,57.72,18.2,7.5,White,nan,nan,nan,nan,,English,nan,Vitamin D deficiency,No,sewing,cHecker in grocery storer I o,"previously broke wrist, carpal tunnel both years ago"
+P693,nan,No,88.5,Female,Right,152.4,85.5,163.84,44.4,17.6,7.5,White,nan,nan,nan,nan,,English;Irish;None of these fully describe me,nan,Osteoporosis;Osteoarthritis,osteoarthritis,"card games, gardening",teaching,Injured capal bon in car accident in 1960s was fused
+P694,nan,No,89,Male,Right,177.8,58.5,292.15,62.16,19,9.5,White,nan,nan,nan,nan,,None of these fully describe me,nan,nan,No,nan,security analyst,nan
+P695,1_2023,Yes,91,Male,Right,175.26,72,263.29,39.96,19.5,10.1,White,nan,nan,nan,nan,,English,nan,Diabetes,hand or arm pain,"golf, fishing","retired service manager, air force ",nan
+P696,3_2022,Yes,,Female,nan,,,,,,,Middle Eastern or North African,nan,nan,nan,Jordanian,,nan,nan,Vitamin D deficiency,No,nan,nan,nan
