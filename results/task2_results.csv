@@ -1,16 +1,7 @@
 features,model,R2_mean,R2_std,RMSE_N
-body,Linear regression,0.594,0.05,80.079
-body,Random Forest,0.549,0.062,84.492
-body,Gradient boosting,0.583,0.054,81.239
-body,k-NN,0.604,0.074,78.94
-body,MLP,0.631,0.052,76.334
-body+key_hand,Linear regression,0.624,0.062,76.843
-body+key_hand,Random Forest,0.601,0.08,79.059
-body+key_hand,Gradient boosting,0.59,0.071,80.29
-body+key_hand,k-NN,0.602,0.101,78.743
-body+key_hand,MLP,0.64,0.051,75.432
-body+all_hand,Linear regression,0.593,0.063,79.969
-body+all_hand,Random Forest,0.609,0.067,78.295
-body+all_hand,Gradient boosting,0.596,0.071,79.654
-body+all_hand,k-NN,0.453,0.079,92.623
-body+all_hand,MLP,0.526,0.085,86.134
+body,ridge,0.594,0.05,80.081
+body,random_forest,0.549,0.062,84.449
+body+key_hand,ridge,0.624,0.063,76.847
+body+key_hand,random_forest,0.6,0.08,79.141
+body+all_hand,ridge,0.62,0.062,77.283
+body+all_hand,random_forest,0.61,0.068,78.248
