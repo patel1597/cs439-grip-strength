@@ -1,0 +1,10 @@
+task,target,setting,features,model,R2,RMSE_N
+Task 1,grip,NHANES 5-fold CV,body,Gradient boosting,0.697,62.7
+Task 1,grip,"Train NHANES, test BHaM",body,MLP,0.603,79.3
+Task 2,grip,BHaM 5-fold CV,body,MLP,0.624,77.1
+Task 2,grip,BHaM 5-fold CV,body+key_hand,MLP,0.625,76.8
+Task 2,grip,BHaM 5-fold CV,body+all_hand,Random Forest,0.61,78.2
+Task 3,grip,NHANES 5-fold CV,body + non-dominant grip,Linear regression,0.889,37.9
+Task 4,pinch,BHaM 5-fold CV,body,MLP,0.526,15.7
+Task 4,pinch,BHaM 5-fold CV,body+key_hand,MLP,0.513,15.9
+Task 4,pinch,BHaM 5-fold CV,body+all_hand,Random Forest,0.518,15.9
