@@ -4,13 +4,16 @@ body,Random Forest,0.426,0.097,17.269
 body,Gradient boosting,0.472,0.077,16.595
 body,k-NN,0.484,0.078,16.416
 body,MLP,0.526,0.076,15.719
+body,Mean baseline,-0.006,0.007,23.063
 body+key_hand,Linear regression,0.506,0.077,16.053
 body+key_hand,Random Forest,0.495,0.091,16.193
 body+key_hand,Gradient boosting,0.503,0.102,16.037
 body+key_hand,k-NN,0.492,0.091,16.248
 body+key_hand,MLP,0.513,0.096,15.885
+body+key_hand,Mean baseline,-0.006,0.007,23.063
 body+all_hand,Linear regression,0.425,0.068,17.405
 body+all_hand,Random Forest,0.518,0.063,15.876
 body+all_hand,Gradient boosting,0.509,0.061,16.029
 body+all_hand,k-NN,0.367,0.05,18.239
 body+all_hand,MLP,0.241,0.113,19.909
+body+all_hand,Mean baseline,-0.006,0.007,23.063
