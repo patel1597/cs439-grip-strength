@@ -81,5 +81,5 @@ requirements.txt  Python packages
 
 ## Sources
 
--NHANES 2011-2012: National Center for Health Statistics, CDC. Demographics (DEMO_G), Body Measures (BMX_G) and Muscle Strength - Grip Test (MGX_G), https://wwwn.cdc.gov/nchs/nhanes/. Grip procedures: NHANES Muscle Strength Procedures Manual (CDC).
+- NHANES 2011-2012: National Center for Health Statistics, CDC. Demographics (DEMO_G), Body Measures (BMX_G) and Muscle Strength - Grip Test (MGX_G), https://wwwn.cdc.gov/nchs/nhanes/. Grip procedures: NHANES Muscle Strength Procedures Manual (CDC).
 - BHaM: BHaM Biomechanics Hand Modeling dataset, Kaggle, https://doi.org/10.34740/kaggle/ds/7895310 (CC BY 4.0). Dataset paper: bioRxiv, https://doi.org/10.1101/2025.08.21.671503.
