@@ -22,7 +22,7 @@ pip install -r requirements.txt
 
 There are two options to run our project. 
 **Option A - VS Code/Jupyter Lab:** Open each notebook inside `notebooks/` in numbered order (01 to 08), select the .venv interpreter as the kernel, and choose Restart kernel and Run All.
-**Option B - command line (to run all eight notebooks in order):**
+**Option B - command line (to run all nine notebooks in order):**
 ```bash
 cd notebooks
 for nb in 0*.ipynb; do
@@ -56,8 +56,9 @@ Run the notebooks in this order (each one reads the files written by the earlier
 | 06 | `06_task4_pinch_prediction.ipynb` | Task 4: pinch strength from body + hand dimensions (BHaM) | Hannah |
 | 07 | `07_ttest_nhanes_vs_bham.ipynb` | Welch t-tests of NHANES vs BHaM grip, overall and by age/sex | Hannah |
 | 08 | `08_combined_results.ipynb` | Combines Tasks 1-4 into one table and an R² heatmap | Rahil |
+| 09 | `09_model_improvements.ipynb` | Tuned and regularized models vs defaults (Tasks 1 and 2) | Rahil |
 
-The order to run: run 01 and 02 first (either order). 03 to 07 need both and can run in any order. 08 must run after 03 to 06.
+The order to run: run 01 and 02 first (either order). 03 to 07 need both and can run in any order. 08 must run after 03 to 06. Lastly, run 09 after 03.
 
 ## Conventions
 
@@ -86,5 +87,5 @@ requirements.txt  Python packages
 
 ## Results
 
-The final combined results are in 'results/combined_best_by_setting.csv' and the R^2 heatmap is is in 'figures/'.
-Smaller sub-task figures are in the figures folder as well, and the results are saved in the 'results/' folder.
+The final combined results are in `results/combined_best_by_setting.csv` and the R^2 heatmap is in `figures/`.
+Smaller sub-task figures are in the figures folder as well, and the results are saved in the `results/` folder.
