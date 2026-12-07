@@ -21,7 +21,7 @@ pip install -r requirements.txt
 ```
 
 There are two options to run our project. 
-**Option A - VS Code/Jupyter Lab:** Open all the notebooks inside `notebooks/`, select the .venv interpreter as the kernel, and choose Restart kernel and Run All.
+**Option A - VS Code/Jupyter Lab:** Open each notebook inside `notebooks/` in numbered order (01 to 08), select the .venv interpreter as the kernel, and choose Restart kernel and Run All.
 **Option B - command line (to run all eight notebooks in order):**
 ```bash
 cd notebooks
@@ -63,7 +63,7 @@ The order to run: run 01 and 02 first (either order). 03 to 07 need both and can
 
 - Force in newtons (N), height in cm, weight in kg, age in years, hand dimensions in cm.
 - Sex is coded M/F in all processed tables.
-- Adults only (age 18 and over). NHANES ages are top-coded at 80.
+- Adults only (age 18 and over). Task one does not consider NHANES individuals over the age of 80.
 - Grip is taken as the dominant-hand maximum: best of up to three maximal trials in NHANES, the single maximal trial in BHaM.
 - Cross-validation: 5 folds, shuffled, `random_state=42`. The scaling is done within scikit-learn pipelines, so it is fit only to the training folds.
 - Evaluation: RMSE (N) and R^2, compared against the published benchmark R^2 = 0.67.
@@ -83,3 +83,8 @@ requirements.txt  Python packages
 
 - NHANES 2011-2012: National Center for Health Statistics, CDC. Demographics (DEMO_G), Body Measures (BMX_G) and Muscle Strength - Grip Test (MGX_G), https://wwwn.cdc.gov/nchs/nhanes/. Grip procedures: NHANES Muscle Strength Procedures Manual (CDC).
 - BHaM: BHaM Biomechanics Hand Modeling dataset, Kaggle, https://doi.org/10.34740/kaggle/ds/7895310 (CC BY 4.0). Dataset paper: bioRxiv, https://doi.org/10.1101/2025.08.21.671503.
+
+## Results
+
+The final combined results are in 'results/combined_best_by_setting.csv' and the R^2 heatmap is is in 'figures/'.
+Smaller sub-task figures are in the figures folder as well, and the results are saved in the 'results/' folder.
