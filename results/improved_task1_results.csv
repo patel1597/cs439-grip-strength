@@ -1,0 +1,6 @@
+model,best_params,NHANES_CV_R2,BHaM_R2,BHaM_RMSE_N,BHaM_bias_N,default_BHaM_R2,default_BHaM_RMSE_N,delta_BHaM_R2
+Linear regression + engineered features,{},0.694,0.583,81.275,-10.942,0.579,81.639,0.004
+Random Forest,"{'max_depth': 8, 'min_samples_leaf': 20}",0.695,0.603,79.265,-11.31,0.575,82.046,0.028
+Gradient boosting,"{'learning_rate': 0.1, 'max_depth': 2, 'n_estimators': 100}",0.7,0.605,79.118,-9.491,0.599,79.691,0.006
+k-NN,"{'m__n_neighbors': 40, 'm__weights': 'uniform'}",0.693,0.599,79.733,-11.175,0.582,81.384,0.017
+MLP,"{'m__alpha': 1.0, 'm__hidden_layer_sizes': (64, 32)}",0.695,0.601,79.491,-12.578,0.603,79.281,-0.002

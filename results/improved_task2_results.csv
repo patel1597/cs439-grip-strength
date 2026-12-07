@@ -1,0 +1,15 @@
+features,model,compared_with,R2_mean,R2_std,RMSE_N,default_R2_mean,delta_R2,paired_p
+body+key_hand,Ridge (CV alpha),Linear regression,0.624,0.063,76.852,0.624,-0.0,0.744
+body+key_hand,Lasso (CV alpha),Linear regression,0.624,0.062,76.851,0.624,-0.0,0.649
+body+key_hand,"Elastic net (CV alpha, l1 ratio)",Linear regression,0.624,0.063,76.847,0.624,-0.0,0.813
+body+key_hand,Random Forest (tuned),Random Forest,0.611,0.071,78.119,0.6,0.011,0.121
+body+key_hand,Gradient boosting (tuned),Gradient boosting,0.617,0.068,77.657,0.589,0.027,0.022
+body+key_hand,k-NN (tuned),k-NN,0.602,0.102,78.701,0.602,0.0,0.75
+body+key_hand,MLP (tuned),MLP,0.643,0.051,74.97,0.625,0.018,0.055
+body+all_hand,Ridge (CV alpha),Linear regression,0.624,0.063,76.846,0.593,0.031,0.045
+body+all_hand,Lasso (CV alpha),Linear regression,0.623,0.063,76.934,0.593,0.03,0.036
+body+all_hand,"Elastic net (CV alpha, l1 ratio)",Linear regression,0.62,0.063,77.271,0.593,0.027,0.039
+body+all_hand,Random Forest (tuned),Random Forest,0.598,0.06,79.625,0.61,-0.012,0.212
+body+all_hand,Gradient boosting (tuned),Gradient boosting,0.625,0.067,76.846,0.596,0.028,0.01
+body+all_hand,k-NN (tuned),k-NN,0.432,0.088,94.23,0.453,-0.021,0.417
+body+all_hand,MLP (tuned),MLP,0.355,0.104,100.579,0.544,-0.189,0.001
