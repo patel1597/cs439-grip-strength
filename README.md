@@ -62,7 +62,7 @@ The order to run: run 01 and 02 first (either order). 03 to 07 need both and can
 ## Conventions
 
 - Force in newtons (N), height in cm, weight in kg, age in years, hand dimensions in cm.
-- Sex coded M/F in the NHANES tables. BHaM tables currently use 1/2 (to be aligned before Task 1).
+- Sex is coded M/F in all processed tables.
 - Adults only (age 18 and over). NHANES ages are top-coded at 80.
 - Grip is taken as the dominant-hand maximum: best of up to three maximal trials in NHANES, the single maximal trial in BHaM.
 - Cross-validation: 5 folds, shuffled, `random_state=42`. The scaling is done within scikit-learn pipelines, so it is fit only to the training folds.
