@@ -21,7 +21,7 @@ pip install -r requirements.txt
 ```
 
 There are two options to run our project. 
-**Option A - VS Code/Jupyter Lab:** Open each notebook inside `notebooks/` in numbered order (01 to 08), select the .venv interpreter as the kernel, and choose Restart kernel and Run All.
+**Option A - VS Code/Jupyter Lab:** Open each notebook inside `notebooks/` in numbered order (01 to 09), select the .venv interpreter as the kernel, and choose Restart kernel and Run All.
 **Option B - command line (to run all nine notebooks in order):**
 ```bash
 cd notebooks
