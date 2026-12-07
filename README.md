@@ -4,12 +4,13 @@ CS 439 Fall 2026 - Rahil Patel and Hannah Melner
 
 Predicts grip strength for prosthetic applications from body and hand measurements.
 Models are trained on NHANES 2011-2012 (about 5,500 adults) and tested on the BHaM dataset (about 700 adults).
+We have five models that run on every task (linear regression, random forest, gradient boosting, k-NN, MLP).
 
 All code is in Jupyter notebooks in `notebooks/`. Run them **in numbered order**.
 
 ## Setup
 
-Tested with Python 3.12.
+Tested with Python 3.12. However, any recent Python 3 should work. 
 
 ```bash
 git clone https://github.com/patel1597/cs439-grip-strength.git
@@ -19,19 +20,27 @@ source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-Then open the notebooks in VS Code (select the `.venv` interpreter as the kernel) or run `jupyter lab` from the repo folder.
-Open each notebook from inside `notebooks/` - paths are relative (`../data/...`).
+There are two options to run our project. 
+**Option A - VS Code/Jupyter Lab:** Open all the notebooks inside `notebooks/`, select the .venv interpreter as the kernel, and choose Restart kernel and Run All.
+**Option B - command line (to run all eight notebooks in order):**
+```bash
+cd notebooks
+for nb in 0*.ipynb; do
+  jupyter nbconvert --to notebook --execute --inplace "$nb" || break
+done
+```
+The full run should take a few minutes. Also, something to note is that the notebooks use relative paths (`../data/...`), so they must run with `notebooks/` as the working directory. 
 
 ## Data
 
-Everything needed is already in the repo, so nothing has to be downloaded.
+Everything needed is already in the repo, so nothing needs to be downloaded.
 
 | Dataset | Files in `data/raw/` | Source |
 |---|---|---|
 | NHANES 2011-2012 | `DEMO_G.xpt`, `BMX_G.xpt`, `MGX_G.xpt` | CDC NHANES (free download) |
 | BHaM | `Demographics.csv`, `HandImageMeasurements.csv` | Kaggle: BHaM Biomechanics Hand Modeling Dataset |
 
-Cleaned tables are written to `data/processed/`, model results to `results/`, and figures to `figures/`.
+For the BHaM, we used only the two provided CSVs, not the hand images, since the full download is about 59 GB. The raw files are the original unmodified copies. Cleaned tables are written to `data/processed/`, model results to `results/`, and figures to `figures/`.
 
 ## How to run
 
@@ -40,30 +49,24 @@ Run the notebooks in this order (each one reads the files written by the earlier
 | # | Notebook | What it does | Owner |
 |---|---|---|---|
 | 01 | `01_nhanes_pipeline.ipynb` | Cleans NHANES, writes `nhanes_participants.csv` and `nhanes_grip_trials.csv` | Rahil |
-| 02 | `task2_bham.ipynb` (BHaM pipeline) | Cleans BHaM, writes `bham_participants.csv` and `bham_hand_dimensions.csv` | Hannah |
-| 03 | Task 1: train on NHANES, test on BHaM | Not yet written | Rahil |
-| 04 | `task2_body_vs_hand.ipynb` | Task 2: body-only vs body + hand-dimension models (BHaM) | Hannah |
+| 02 | `02_bham_pipeline.ipynb` | Cleans BHaM, writes `bham_participants.csv` and `bham_hand_dimensions.csv` | Hannah |
+| 03 | `03_task1_cross_dataset.ipynb` | Task 1: train on NHANES, test on BHaM; bias by sex and Welch t-test on residuals | Rahil |
+| 04 | `04_task2_body_vs_hand.ipynb` | Task 2: body-only vs body + hand-dimension models (BHaM) | Hannah |
 | 05 | `05_task3_dominant_hand.ipynb` | Task 3: dominant-hand grip from non-dominant grip + body (NHANES) | Rahil |
-| 06 | `task4_pinch_prediction.ipynb` | Task 4: pinch strength from body + hand dimensions (BHaM) | Hannah |
+| 06 | `06_task4_pinch_prediction.ipynb` | Task 4: pinch strength from body + hand dimensions (BHaM) | Hannah |
+| 07 | `07_ttest_nhanes_vs_bham.ipynb` | Welch t-tests of NHANES vs BHaM grip, overall and by age/sex | Hannah |
+| 08 | `08_combined_results.ipynb` | Combines Tasks 1-4 into one table and an R² heatmap | Rahil |
 
-Hannah's notebooks will be renamed to the numbered scheme (02, 04, 06) in a later update.
-Notebooks 01 and 02 can be run in either order; both must run before 03.
-
-Every notebook should run top to bottom with *Restart kernel and Run All*. Saved outputs are kept in the notebooks.
+The order to run: run 01 and 02 first (either order). 03 to 07 need both and can run in any order. 08 must run after 03 to 06.
 
 ## Conventions
 
 - Force in newtons (N), height in cm, weight in kg, age in years, hand dimensions in cm.
 - Sex coded M/F in the NHANES tables. BHaM tables currently use 1/2 (to be aligned before Task 1).
 - Adults only (age 18 and over). NHANES ages are top-coded at 80.
-- Cross-validation: 5 folds, `random_state=42`.
+- Grip is taken as the dominant-hand maximum: best of up to three maximal trials in NHANES, the single maximal trial in BHaM.
+- Cross-validation: 5 folds, shuffled, `random_state=42`. The scaling is done within scikit-learn pipelines, so it is fit only to the training folds.
 - Evaluation: RMSE (N) and R^2, compared against the published benchmark R^2 = 0.67.
-
-## Assumptions and notes
-
-- NHANES grip: "hand 1" is taken to be the hand the test started with (`MGATHAND`); the CDC documentation does not map hand 1/2 to right/left explicitly.
-- NHANES trials flagged as questionable effort are dropped. Each person's grip per hand is their maximum remaining trial.
-- Task 3 drops people who reported using both hands equally, or who were not tested on both hands.
 
 ## Repository layout
 
@@ -76,11 +79,7 @@ figures/          saved figures (PNG)
 requirements.txt  Python packages
 ```
 
-## Status
+## Sources
 
-- [x] NHANES pipeline (01)
-- [x] BHaM pipeline (02)
-- [ ] Task 1: NHANES to BHaM grip prediction (03)
-- [x] Task 2, Task 3, Task 4 first versions
-- [ ] NHANES vs BHaM statistical test
-- [ ] Final report and video
+-NHANES 2011-2012: National Center for Health Statistics, CDC. Demographics (DEMO_G), Body Measures (BMX_G) and Muscle Strength - Grip Test (MGX_G), https://wwwn.cdc.gov/nchs/nhanes/. Grip procedures: NHANES Muscle Strength Procedures Manual (CDC).
+- BHaM: BHaM Biomechanics Hand Modeling dataset, Kaggle, https://doi.org/10.34740/kaggle/ds/7895310 (CC BY 4.0). Dataset paper: bioRxiv, https://doi.org/10.1101/2025.08.21.671503.
