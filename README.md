@@ -92,8 +92,6 @@ Smaller sub-task figures are in the figures folder as well, and the results are 
 
 ## References
 
-References
-
 - National Center for Health Statistics, CDC. NHANES 2011-2012: Demographics (DEMO_G), Body Measures (BMX_G), Muscle Strength - Grip Test (MGX_G). https://wwwn.cdc.gov/nchs/nhanes/
 NHANES Muscle Strength Procedures Manual, CDC.
 - BHaM Biomechanics Hand Modeling dataset, Kaggle. https://doi.org/10.34740/kaggle/ds/7895310 (CC BY 4.0)
