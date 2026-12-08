@@ -107,3 +107,4 @@ NHANES Muscle Strength Procedures Manual, CDC.
 - scikit-learn, common pitfalls (data leakage and pipelines). https://scikit-learn.org/stable/common_pitfalls.html
 - SciPy, Welch's t-test (ttest_ind, equal_var=False). https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html
 - SciPy, paired t-test (ttest_rel). https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_rel.html
+- Machine Learning Principles Textbook: https://darajat.ly/wp-content/uploads/2024/06/Machine-Learning-With-PyTorch-and-Scikit-Learn.pdf
