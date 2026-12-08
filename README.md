@@ -89,3 +89,23 @@ requirements.txt  Python packages
 
 The final combined results are in `results/combined_best_by_setting.csv` and the R^2 heatmap is in `figures/`.
 Smaller sub-task figures are in the figures folder as well, and the results are saved in the `results/` folder.
+
+## References
+
+References
+
+- National Center for Health Statistics, CDC. NHANES 2011-2012: Demographics (DEMO_G), Body Measures (BMX_G), Muscle Strength - Grip Test (MGX_G). https://wwwn.cdc.gov/nchs/nhanes/
+NHANES Muscle Strength Procedures Manual, CDC.
+- BHaM Biomechanics Hand Modeling dataset, Kaggle. https://doi.org/10.34740/kaggle/ds/7895310 (CC BY 4.0)
+- BHaM dataset paper, bioRxiv. https://doi.org/10.1101/2025.08.21.671503
+- Sayadizadeh, M., Daliri, M., Rahimi, M., Salehipour, P., Sadeghi, M., Khaje Mozafari, J., Moradi, A. (2024). Grip and pinch strength prediction models based on hand anthropometric parameters: an analytic cross-sectional study. BMC Musculoskeletal Disorders, 25, 809. https://doi.org/10.1186/s12891-024-07914-z
+- scikit-learn user guide, ensemble methods (random forest, gradient boosting). https://scikit-learn.org/stable/modules/ensemble.html
+- scikit-learn user guide, nearest neighbors. https://scikit-learn.org/stable/modules/neighbors.html
+- scikit-learn user guide, linear models (ridge, lasso, elastic net). https://scikit-learn.org/stable/modules/linear_model.html
+- scikit-learn user guide, neural network models (MLP). https://scikit-learn.org/stable/modules/neural_networks_supervised.html
+- scikit-learn user guide, tuning hyperparameters (GridSearchCV). https://scikit-learn.org/stable/modules/grid_search.html
+- scikit-learn example, nested versus non-nested cross-validation. https://scikit-learn.org/stable/auto_examples/model_selection/plot_nested_cross_validation_iris.html
+- scikit-learn user guide, permutation feature importance. https://scikit-learn.org/stable/modules/permutation_importance.html
+- scikit-learn, common pitfalls (data leakage and pipelines). https://scikit-learn.org/stable/common_pitfalls.html
+- SciPy, Welch's t-test (ttest_ind, equal_var=False). https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html
+- SciPy, paired t-test (ttest_rel). https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_rel.html
