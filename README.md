@@ -108,5 +108,5 @@ NHANES Muscle Strength Procedures Manual, CDC.
 - SciPy, Welch's t-test (ttest_ind, equal_var=False). https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html
 - SciPy, paired t-test (ttest_rel). https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_rel.html
 - Machine Learning Principles Textbook: https://darajat.ly/wp-content/uploads/2024/06/Machine-Learning-With-PyTorch-and-Scikit-Learn.pdf
-- ECE 472 article: Krizhevsky, A., Sutskever, I., & Hinton, G. E. (2012). ImageNet classification with deep convolutional neural networks. Advances in Neural Information Processing Systems, 25, 1097–1105.
-- ECE 472 supplementary textbook: Glassner, A. (2021). Deep Learning: A Visual Approach. No Starch Press.
+- ECE 472 article: Krizhevsky, A., Sutskever, I., & Hinton, G. E. (2012). ImageNet classification with deep convolutional neural networks. Advances in Neural Information Processing Systems, 25, 1097–1105. (ReLU, fully connected layers, and backpropagation behind our MLP) https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html
+- ECE 472 supplementary textbook: Glassner, A. (2021). Deep Learning: A Visual Approach. No Starch Press. (Ch. 13 Neural Networks, Ch. 14 Backpropagation) https://nostarch.com/deep-learning-visual-approach
