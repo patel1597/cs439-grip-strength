@@ -56,7 +56,7 @@ Run the notebooks in this order (each one reads the files written by the earlier
 | 06 | `06_task4_pinch_prediction.ipynb` | Task 4: pinch strength from body + hand dimensions (BHaM) | Hannah |
 | 07 | `07_ttest_nhanes_vs_bham.ipynb` | Welch t-tests of NHANES vs BHaM grip, overall and by age/sex | Hannah |
 | 08 | `08_combined_results.ipynb` | Combines Tasks 1-4 into one table and an R² heatmap | Rahil |
-| 09 | `09_model_improvements.ipynb` | Tuned and regularized models vs defaults (Tasks 1 and 2) | Rahil |
+| 09 | `09_model_improvements.ipynb` | Tuned and regularized models vs defaults (Tasks 1 and 2) | Both |
 
 The order to run: run 01 and 02 first (either order). 03 to 07 need both and can run in any order. 08 must run after 03 to 06. Lastly, run 09 after 03.
 
