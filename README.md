@@ -108,6 +108,6 @@ Smaller sub-task figures are in the figures folder as well, and the results are 
 - scikit-learn, common pitfalls (data leakage and pipelines). https://scikit-learn.org/stable/common_pitfalls.html
 - SciPy, Welch's t-test (ttest_ind, equal_var=False). https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html
 - SciPy, paired t-test (ttest_rel). https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_rel.html
-- - Raschka, S., Liu, Y. (H.), & Mirjalili, V. (2022). Machine Learning with PyTorch and Scikit-Learn. Packt Publishing. ISBN 978-1801819312.
+- Raschka, S., Liu, Y. (H.), & Mirjalili, V. (2022). Machine Learning with PyTorch and Scikit-Learn. Packt Publishing. ISBN 978-1801819312.
 - ECE 472 article: Krizhevsky, A., Sutskever, I., & Hinton, G. E. (2012). ImageNet classification with deep convolutional neural networks. Advances in Neural Information Processing Systems, 25, 1097–1105. (ReLU, fully connected layers, and backpropagation behind our MLP) https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html
 - ECE 472 supplementary textbook: Glassner, A. (2021). Deep Learning: A Visual Approach. No Starch Press. (Ch. 13 Neural Networks, Ch. 14 Backpropagation) https://nostarch.com/deep-learning-visual-approach
