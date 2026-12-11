@@ -10,7 +10,7 @@ All code is in Jupyter notebooks in `notebooks/`. Run them **in numbered order**
 
 ## Setup
 
-Tested with Python 3.12. However, any recent Python 3 should work. 
+Tested with Python 3.11+ (tested on 3.12).
 
 ```bash
 git clone https://github.com/patel1597/cs439-grip-strength.git
@@ -22,6 +22,7 @@ pip install -r requirements.txt
 
 There are two options to run our project. 
 **Option A - VS Code/Jupyter Lab:** Open each notebook inside `notebooks/` in numbered order (01 to 09), select the .venv interpreter as the kernel, and choose Restart kernel and Run All.
+
 **Option B - command line (to run all nine notebooks in order):**
 ```bash
 cd notebooks
@@ -64,7 +65,7 @@ The order to run: run 01 and 02 first (either order). 03 to 07 need both and can
 
 - Force in newtons (N), height in cm, weight in kg, age in years, hand dimensions in cm.
 - Sex is coded M/F in all processed tables.
-- Adults only (age 18 and over). Task one does not consider NHANES individuals over the age of 80.
+- Adults only (age 18 and over). NHANES records ages above 80 as 80, so for Task 1 we also drop BHaM participants over 80 to match.
 - Grip is taken as the dominant-hand maximum: best of up to three maximal trials in NHANES, the single maximal trial in BHaM.
 - Cross-validation: 5 folds, shuffled, `random_state=42`. The scaling is done within scikit-learn pipelines, so it is fit only to the training folds.
 - Evaluation: RMSE (N) and R^2, compared against the published benchmark R^2 = 0.67.
@@ -92,8 +93,8 @@ Smaller sub-task figures are in the figures folder as well, and the results are 
 
 ## References
 
-- National Center for Health Statistics, CDC. NHANES 2011-2012: Demographics (DEMO_G), Body Measures (BMX_G), Muscle Strength - Grip Test (MGX_G). https://wwwn.cdc.gov/nchs/nhanes/
-NHANES Muscle Strength Procedures Manual, CDC.
+- National Center for Health Statistics, CDC. NHANES 2011-2012: Demographics (DEMO_G), Body Measures (BMX_G), Muscle Strength
+- Grip Test (MGX_G). https://wwwn.cdc.gov/nchs/nhanes/NHANES Muscle Strength Procedures Manual, CDC.
 - BHaM Biomechanics Hand Modeling dataset, Kaggle. https://doi.org/10.34740/kaggle/ds/7895310 (CC BY 4.0)
 - BHaM dataset paper, bioRxiv. https://doi.org/10.1101/2025.08.21.671503
 - Sayadizadeh, M., Daliri, M., Rahimi, M., Salehipour, P., Sadeghi, M., Khaje Mozafari, J., Moradi, A. (2024). Grip and pinch strength prediction models based on hand anthropometric parameters: an analytic cross-sectional study. BMC Musculoskeletal Disorders, 25, 809. https://doi.org/10.1186/s12891-024-07914-z
