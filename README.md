@@ -93,8 +93,8 @@ Smaller sub-task figures are in the figures folder as well, and the results are 
 
 ## References
 
-- National Center for Health Statistics, CDC. NHANES 2011-2012: Demographics (DEMO_G), Body Measures (BMX_G), Muscle Strength
-- Grip Test (MGX_G). https://wwwn.cdc.gov/nchs/nhanes/NHANES Muscle Strength Procedures Manual, CDC.
+- National Center for Health Statistics, CDC. NHANES 2011-2012: Demographics (DEMO_G), Body Measures (BMX_G), Muscle Strength - Grip Test (MGX_G). https://wwwn.cdc.gov/nchs/nhanes/
+- NHANES Muscle Strength Procedures Manual, CDC.
 - BHaM Biomechanics Hand Modeling dataset, Kaggle. https://doi.org/10.34740/kaggle/ds/7895310 (CC BY 4.0)
 - BHaM dataset paper, bioRxiv. https://doi.org/10.1101/2025.08.21.671503
 - Sayadizadeh, M., Daliri, M., Rahimi, M., Salehipour, P., Sadeghi, M., Khaje Mozafari, J., Moradi, A. (2024). Grip and pinch strength prediction models based on hand anthropometric parameters: an analytic cross-sectional study. BMC Musculoskeletal Disorders, 25, 809. https://doi.org/10.1186/s12891-024-07914-z
@@ -108,6 +108,6 @@ Smaller sub-task figures are in the figures folder as well, and the results are 
 - scikit-learn, common pitfalls (data leakage and pipelines). https://scikit-learn.org/stable/common_pitfalls.html
 - SciPy, Welch's t-test (ttest_ind, equal_var=False). https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html
 - SciPy, paired t-test (ttest_rel). https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_rel.html
-- Machine Learning Principles Textbook: https://darajat.ly/wp-content/uploads/2024/06/Machine-Learning-With-PyTorch-and-Scikit-Learn.pdf
+- Raschka, S., Liu, Y., Mirjalili, V., & Dzhulgakov, D. (2022). Machine Learning with PyTorch and Scikit-Learn. Packt Publishing.
 - ECE 472 article: Krizhevsky, A., Sutskever, I., & Hinton, G. E. (2012). ImageNet classification with deep convolutional neural networks. Advances in Neural Information Processing Systems, 25, 1097–1105. (ReLU, fully connected layers, and backpropagation behind our MLP) https://papers.nips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html
 - ECE 472 supplementary textbook: Glassner, A. (2021). Deep Learning: A Visual Approach. No Starch Press. (Ch. 13 Neural Networks, Ch. 14 Backpropagation) https://nostarch.com/deep-learning-visual-approach
